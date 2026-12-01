@@ -39,7 +39,11 @@ export function About() {
       .catch(() => setError(true));
   }, []);
 
-  const days = [...(about?.auto?.days ?? []), ...(about?.track_record.days ?? [])];
+  const [showAll, setShowAll] = useState(false);
+  const autoDays = about?.auto?.days ?? [];
+  const days = [...autoDays, ...(about?.track_record.days ?? [])];
+  const AUTO_SHOWN = 10; // the list grows every day; show the latest automatic scores, rest on request
+  const shown = showAll ? days : [...autoDays.slice(0, AUTO_SHOWN), ...(about?.track_record.days ?? [])];
   const unverified = about?.auto?.unverified ?? 0;
   const n = (r: Result) => days.filter((d) => d.result === r).length;
   const wrong = n("missed") + n("false_alarm");
@@ -144,8 +148,13 @@ export function About() {
               {unverified > 0 && <> {unverified} recent coast {unverified === 1 ? "day isn't" : "days aren't"} scored
               because nothing was reported either way, and water on the boardwalk is rarely reported.</>}</p>
             <div className="list">
-              {days.map((d) => <TrackRow key={d.date + d.title} d={d} />)}
+              {shown.map((d) => <TrackRow key={d.date + d.title} d={d} />)}
             </div>
+            {!showAll && autoDays.length > AUTO_SHOWN && (
+              <button type="button" className="chip" onClick={() => setShowAll(true)}>
+                Show all {autoDays.length} automatic scores
+              </button>
+            )}
             <div className="panel stack-8">
               <strong className="body-15">Every forecast is saved before the event</strong>
               <p className="fine">Since Nov 13, 2026 a computer saves each new forecast twice a day, before anything happens,

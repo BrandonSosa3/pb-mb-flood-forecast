@@ -21,6 +21,8 @@ Usage: python pipeline/verify_forecasts.py
 
 from __future__ import annotations
 
+import re
+
 import warnings
 from datetime import datetime, timezone
 
@@ -75,7 +77,15 @@ def summary_table(pairs: pd.DataFrame, by: list[str]) -> pd.DataFrame:
     }).round(2)
 
 
+MIN_HOURS_BETWEEN = 20  # once a day is plenty: each check opens ~66 large CDIP nowcast files
+
+
 def main() -> None:
+    if OUT_MD.exists():
+        m = re.search(r"on (\d{4}-\d{2}-\d{2} \d{2}:\d{2}) UTC", OUT_MD.read_text())
+        if m and pd.Timestamp.now(tz="UTC") - pd.Timestamp(m.group(1), tz="UTC") < pd.Timedelta(hours=MIN_HOURS_BETWEEN):
+            print(f"Wave check ran less than {MIN_HOURS_BETWEEN} h ago; skipping (be gentle with CDIP).")
+            return
     snaps = snapshots()
     first = min(i for i, _ in snaps) - pd.Timedelta(hours=3)
     now_df = nowcast(first, pd.Timestamp.now(tz="UTC"))

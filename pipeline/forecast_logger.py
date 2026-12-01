@@ -35,10 +35,14 @@ from __future__ import annotations
 
 import json
 import re
+import shutil
 import sys
+import tempfile
+import time
 import traceback
 import warnings
 from datetime import datetime, timedelta, timezone
+from pathlib import Path
 
 import pandas as pd
 import requests
@@ -60,6 +64,10 @@ MISSION_BAY = "9410196"
 # Pacific Beach near Tourmaline (D0425). Each sits at ~10 m water depth.
 MOP_POINTS = range(360, 426)
 MOP_URL = "https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/model/MOP_alongshore/D{:04d}_{}.nc"
+# Forecast files are small (~90 KB): download each whole with one plain request and our User-Agent, instead of
+# OPeNDAP (several requests per file, generic User-Agent). CDIP refused the bot 3 times in Nov 2026 for that.
+MOP_FILE_URL = "https://thredds.cdip.ucsd.edu/thredds/fileServer/cdip/model/MOP_alongshore/D{:04d}_{}.nc"
+MOP_PAUSE_S = 0.3
 MOP_MODELS = {
     "forecast": "CDIP MOP driven by NOAA WaveWatch III",
     "ecmwf_fc": "CDIP MOP driven by ECMWF wave model",
@@ -151,10 +159,13 @@ def log_waves(now: datetime) -> tuple[pd.DataFrame, dict]:
     """CDIP MOP wave forecast at every point along the study coast, both models."""
     frames, issued = [], {}
     warnings.filterwarnings("ignore")  # netCDF chatter
+    session = requests.Session()
+    session.headers.update(HTTP_HEADERS)
+    tmp = Path(tempfile.mkdtemp())
     for model in MOP_MODELS:
         for point in MOP_POINTS:
             label = f"D{point:04d}"
-            ds = xr.open_dataset(MOP_URL.format(point, model))
+            ds = xr.open_dataset(fetch_mop(session, MOP_FILE_URL.format(point, model), tmp / f"{label}_{model}.nc"))
             # CDIP times are UTC but stored without a timezone label, so compare without one.
             start, end = (now - timedelta(hours=3)).replace(tzinfo=None), (now + HORIZON).replace(tzinfo=None)
             window = ds[list(WAVE_VARS)].sel(waveTime=slice(start, end))
@@ -169,7 +180,21 @@ def log_waves(now: datetime) -> tuple[pd.DataFrame, dict]:
             frames.append(frame)
             issued.setdefault(model, ds.attrs.get("date_issued"))
             ds.close()
+    shutil.rmtree(tmp, ignore_errors=True)
     return pd.concat(frames).round(3), issued
+
+
+def fetch_mop(session: requests.Session, url: str, path: Path) -> Path:
+    """Download one MOP file politely: short pause between files, one patient retry if refused or busy."""
+    for attempt in range(2):
+        time.sleep(MOP_PAUSE_S if attempt == 0 else 60)
+        r = session.get(url, timeout=60)
+        if r.status_code in (403, 429, 503) and attempt == 0:
+            continue
+        r.raise_for_status()
+        path.write_bytes(r.content)
+        return path
+    raise RuntimeError(f"CDIP refused {url}")
 
 
 def log_alerts() -> list[dict]:

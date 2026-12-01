@@ -8,9 +8,13 @@ import {
 export function Home({ forecast }: { forecast: Forecast }) {
   const areas = forecast.areas.map((a) => ({ ...a, days: upcoming(a.days) }));
   const dates = areas[0]?.days.slice(0, 4).map((d) => d.date) ?? [];
-  const worstOn = (date: string): Risk =>
-    areas.reduce<Risk>((w, a) => worse(w, a.days.find((d) => d.date === date)?.risk ?? "Low"), "Low");
-  const alerts = forecast.nws_alerts.filter((a) => /coastal flood|high surf/i.test(a.event));
+  // Worst of every coast area AND every neighborhood's rain rating, so the strip never says "Low" on a rainy day.
+  const worstOn = (date: string): Risk => {
+    const coast = areas.reduce<Risk>((w, a) => worse(w, a.days.find((d) => d.date === date)?.risk ?? "Low"), "Low");
+    return (forecast.rain?.areas ?? []).reduce<Risk>(
+      (w, a) => worse(w, a.days.find((d) => d.date === date)?.level ?? "Low"), coast);
+  };
+  const alerts = forecast.nws_alerts.filter((a) => /flood|high surf/i.test(a.event));
 
   return (
     <main className="screen">
@@ -50,7 +54,7 @@ export function Home({ forecast }: { forecast: Forecast }) {
 
       <div className="home-foot">
       <div className="stack-8">
-      <div className="section-label">Next {dates.length} days, all areas</div>
+      <div className="section-label">Next {dates.length} days, all areas (tide, waves and rain)</div>
       <div className="days">
         {dates.map((date) => {
           const r = worstOn(date);
