@@ -1,0 +1,32 @@
+[
+  {
+    "event": "Flood Watch",
+    "severity": "Severe",
+    "headline": "Flood Watch issued November 30 at 3:27PM PST until December 2 at 4:00AM PST by NWS San Diego CA",
+    "onset": "2026-12-01T08:00:00-08:00",
+    "ends": "2026-12-02T04:00:00-08:00",
+    "expires": "2026-11-30T23:30:00-08:00",
+    "sent": "2026-11-30T15:27:00-08:00",
+    "description": "* WHAT...Flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...A portion of Southwest California, including the following\nareas, Coachella Valley, San Diego County Coastal Areas, San Diego\nCounty Deserts, San Diego County Mountains and San Diego County\nValleys.\n\n* WHEN...From Tuesday morning through late Tuesday night.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nFlooding may occur in poor drainage and urban areas. Extensive\nstreet flooding and flooding of creeks and rivers are possible.\n\n\n* ADDITIONAL DETAILS...\n-   - Peak hourly rainfall rates to 1 inch, locally higher in\nthunderstorms. Some bands of shower and thunderstorms may track\nrepeatedly across the same areas at times, where very heavy\nrainfall occurs over short periods of time leading to rapid\nrunoff and flash flooding.\n\n- For Tuesday and Tuesday night for San Diego County from the coast\nto the mountains, rainfall will generally range from 3.5 to 4.5\ninches over northern portions of the county to 2.5 to 3.5 inches\nacross southern portions of the county. For the lower deserts,\nrainfall will range from 1 to 2 inches.\n\n- Https://www.weather.gov/safety/flood"
+  },
+  {
+    "event": "High Surf Advisory",
+    "severity": "Minor",
+    "headline": "High Surf Advisory issued November 30 at 11:52AM PST until December 2 at 10:00PM PST by NWS San Diego CA",
+    "onset": "2026-12-01T04:00:00-08:00",
+    "ends": "2026-12-02T22:00:00-08:00",
+    "expires": "2026-11-30T22:15:00-08:00",
+    "sent": "2026-11-30T11:52:00-08:00",
+    "description": "* WHAT...Large breaking waves of 4 to 8 feet with local sets to 10\nfeet. Tidal overflow from large breaking waves combined with\nelevated sea levels and strong onshore winds.\n\n* WHERE...San Diego County Coastal Areas and Orange County\nCoastal Areas.\n\n* WHEN...From 4 AM Tuesday to 10 PM PST Wednesday.\n\n* IMPACTS...Dangerous swimming and surfing conditions and\nlocalized beach erosion. Minor coastal flooding. Dangerous\nconditions for all beach goers.\n\n* ADDITIONAL DETAILS...Surf will peak Tuesday, decreasing slightly\nfor but remaining elevated for most beaches Wednesday. Strong\nlow pressure and onshore winds will push waves farther up the\nbeach than usual. There is a chance for thunderstorms all day\nTuesday, which would bring dangerous lightning and potentially\nwaterspouts."
+  },
+  {
+    "event": "Wind Advisory",
+    "severity": "Moderate",
+    "headline": "Wind Advisory issued November 30 at 11:08AM PST until December 1 at 7:00PM PST by NWS San Diego CA",
+    "onset": "2026-12-01T01:00:00-08:00",
+    "ends": "2026-12-01T19:00:00-08:00",
+    "expires": "2026-11-30T22:00:00-08:00",
+    "sent": "2026-11-30T11:08:00-08:00",
+    "description": "* WHAT...South winds 20 to 30 mph with gusts 35 to 45 mph expected.\nLocal gusts over 50 mph possible at the coast.\n\n* WHERE...Orange County Coastal and Inland Areas, San Diego County\nCoastal and Inland Valleys.\n\n* WHEN...From 1 AM to 7 PM PST Tuesday.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result."
+  }
+]

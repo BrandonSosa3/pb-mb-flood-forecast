@@ -1,0 +1,82 @@
+{
+  "issued_at_utc": "2026-12-01T04:37:00+00:00",
+  "horizon_hours": 96.0,
+  "sources": {
+    "tides": "NOAA CO-OPS API (water_level + predictions, MLLW, feet, 6-min)",
+    "waves": {
+      "url": "https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/model/MOP_alongshore/D0000_<model>.nc",
+      "models": {
+        "forecast": "CDIP MOP driven by NOAA WaveWatch III",
+        "ecmwf_fc": "CDIP MOP driven by ECMWF wave model"
+      },
+      "model_issued_utc": {
+        "forecast": "2026-12-01T01:05:04Z",
+        "ecmwf_fc": "2026-12-01T03:30:09Z"
+      },
+      "points": "D0360-D0425"
+    },
+    "alerts": "https://api.weather.gov/alerts/active?zone=CAZ043",
+    "weather": {
+      "forecast": "https://api.weather.gov/gridpoints/SGX/54,17",
+      "observed": "https://api.weather.gov/stations/KSAN/observations (San Diego airport)",
+      "units": "inches, mph, hPa; rain totals split evenly over each NWS time span"
+    },
+    "rain_areas": {
+      "forecast": {
+        "La Jolla": [
+          "https://api.weather.gov/gridpoints/SGX/54,19",
+          "https://api.weather.gov/gridpoints/SGX/54,20",
+          "https://api.weather.gov/gridpoints/SGX/54,21"
+        ],
+        "Pacific Beach": [
+          "https://api.weather.gov/gridpoints/SGX/54,18"
+        ],
+        "Mission Beach": [
+          "https://api.weather.gov/gridpoints/SGX/54,17"
+        ]
+      },
+      "rule": "wettest grid square each hour; rain split evenly over NWS spans"
+    },
+    "surf": "https://api.weather.gov/products/types/SRF/locations/SGX (zone CAZ043)"
+  },
+  "errors": {},
+  "tides": {
+    "9410230": {
+      "name": "La Jolla (Scripps Pier)",
+      "side": "ocean",
+      "last_observation_utc": "2026-12-01 04:30:00+00:00",
+      "latest_observed_ft": 1.631,
+      "extra_water_25h_ft": 1.212,
+      "peak_still_water_ft": 6.745,
+      "peak_time_utc": "2026-12-04 13:42:00+00:00"
+    },
+    "9410170": {
+      "name": "San Diego (Broadway Pier)",
+      "side": "san_diego_bay",
+      "last_observation_utc": "2026-12-01 04:30:00+00:00",
+      "latest_observed_ft": 1.774,
+      "extra_water_25h_ft": 1.293,
+      "peak_still_water_ft": 7.315,
+      "peak_time_utc": "2026-12-04 13:48:00+00:00"
+    },
+    "9410196": {
+      "name": "Mission Bay (Campland), predictions only",
+      "side": "mission_bay",
+      "extra_water_25h_ft": 1.212,
+      "extra_water_from": "9410230",
+      "peak_still_water_ft": 6.988,
+      "peak_time_utc": "2026-12-04 13:54:00+00:00"
+    }
+  },
+  "active_alerts": [
+    "Flood Watch",
+    "High Surf Advisory",
+    "Wind Advisory"
+  ],
+  "weather": {
+    "grid_updated_utc": "2026-11-30T20:29:07+00:00",
+    "rain_next_4_days_in": 2.94,
+    "max_rain_chance_pct": 100,
+    "max_gust_mph": 49.5
+  }
+}
