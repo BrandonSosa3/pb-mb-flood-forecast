@@ -1,0 +1,12 @@
+[
+  {
+    "event": "High Surf Advisory",
+    "severity": "Minor",
+    "headline": "High Surf Advisory issued December 2 at 1:33AM PST until December 2 at 10:00PM PST by NWS San Diego CA",
+    "onset": "2026-12-02T01:33:00-08:00",
+    "ends": "2026-12-02T22:00:00-08:00",
+    "expires": "2026-12-02T14:30:00-08:00",
+    "sent": "2026-12-02T01:33:00-08:00",
+    "description": "* WHAT...Large breaking waves of 4 to 8 feet with sets to 10 feet.\nTidal overflow from large breaking waves combined with elevated\nsea levels.\n\n* WHERE...San Diego County Coastal Areas and Orange County\nCoastal Areas.\n\n* WHEN...Through 10 PM today.\n\n* IMPACTS...Dangerous swimming and surfing conditions and\nlocalized beach erosion. Minor coastal flooding. Dangerous\nconditions for all beach goers."
+  }
+]
