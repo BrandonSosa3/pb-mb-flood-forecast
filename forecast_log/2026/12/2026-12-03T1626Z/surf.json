@@ -1,0 +1,15 @@
+{
+  "issued_utc": "2026-12-03T09:07:00+00:00",
+  "zone": "CAZ043",
+  "product_url": "https://api.weather.gov/products/d42bb183-4a29-4504-b144-782f6dc02eaa",
+  "days": [
+    {
+      "label": "Today",
+      "surf": "3 to 5 feet. Sets to 6 feet."
+    },
+    {
+      "label": "Friday",
+      "surf": "3 to 5 feet. Sets to 6 feet."
+    }
+  ]
+}
