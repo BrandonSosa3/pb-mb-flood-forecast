@@ -1,5 +1,59 @@
 [
  {
+  "key": "2026-12-03|coast|Pacific Beach",
+  "date": "2026-12-03",
+  "label": "Thu Dec 3, 2026",
+  "side": "waves",
+  "how": "auto",
+  "title": "Coast: Pacific Beach",
+  "happened": "Mission Bay peaked at 6.7 ft. No flooding reported from Pacific Beach to the City, NWS or local news.",
+  "we_said": "Minor (waves), published Wed Dec 2, 3:32 pm.",
+  "result": "unverified",
+  "observed": "No reports",
+  "forecast": "Minor",
+  "final": false,
+  "weak": true,
+  "note": "Preliminary: City reports can still come in. Not scored: no reports either way, and water on the boardwalk is almost never reported. NWS High Surf Advisory was in effect.",
+  "sources": [],
+  "scored_utc": "2026-12-04T21:56+00:00"
+ },
+ {
+  "key": "2026-12-03|coast|Mission Beach",
+  "date": "2026-12-03",
+  "label": "Thu Dec 3, 2026",
+  "side": "bay",
+  "how": "auto",
+  "title": "Coast: Mission Beach",
+  "happened": "Mission Bay peaked at 6.7 ft. No flooding reported from Mission Beach to the City, NWS or local news.",
+  "we_said": "Minor (bay water and waves), published Wed Dec 2, 3:32 pm.",
+  "result": "unverified",
+  "observed": "No reports",
+  "forecast": "Minor",
+  "final": false,
+  "weak": true,
+  "note": "Preliminary: City reports can still come in. Not scored: no reports either way, and water on the boardwalk is almost never reported. NWS High Surf Advisory was in effect.",
+  "sources": [],
+  "scored_utc": "2026-12-04T21:56+00:00"
+ },
+ {
+  "key": "2026-12-03|coast|Crown Point",
+  "date": "2026-12-03",
+  "label": "Thu Dec 3, 2026",
+  "side": "bay",
+  "how": "auto",
+  "title": "Coast: Crown Point",
+  "happened": "Mission Bay peaked at 6.7 ft. No flooding reported from Crown Point to the City, NWS or local news.",
+  "we_said": "Low, published Wed Dec 2, 3:32 pm.",
+  "result": "unverified",
+  "observed": "No reports",
+  "forecast": "Low",
+  "final": false,
+  "weak": true,
+  "note": "Preliminary: City reports can still come in. Not scored: no reports either way, and water on the boardwalk is almost never reported. NWS High Surf Advisory was in effect.",
+  "sources": [],
+  "scored_utc": "2026-12-04T21:56+00:00"
+ },
+ {
   "key": "2026-12-02|rain|Pacific Beach",
   "date": "2026-12-02",
   "label": "Wed Dec 2, 2026",
@@ -20,7 +74,7 @@
     "url": "https://data.sandiego.gov/datasets/get-it-done-311/"
    }
   ],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-12-02|rain|Mission Beach",
@@ -43,7 +97,7 @@
     "url": "https://data.sandiego.gov/datasets/get-it-done-311/"
    }
   ],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-12-02|rain|La Jolla",
@@ -52,7 +106,7 @@
   "side": "rain",
   "how": "auto",
   "title": "Rain: La Jolla",
-  "happened": "0.30 in of rain at San Diego airport (heaviest 6 hours 0.20 in). 1 City flood report in La Jolla.",
+  "happened": "0.30 in of rain at San Diego airport (heaviest 6 hours 0.20 in). 2 City flood reports in La Jolla.",
   "we_said": "Low (forecast heaviest 6 hours 0.16 in), published Tue Dec 1, 12:42 pm, before the rain began around 12:00 am.",
   "result": "close",
   "observed": "Minor",
@@ -66,7 +120,7 @@
     "url": "https://data.sandiego.gov/datasets/get-it-done-311/"
    }
   ],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-12-02|coast|Pacific Beach",
@@ -84,7 +138,7 @@
   "weak": true,
   "note": "Preliminary: City reports can still come in. Not scored: no reports either way, and water on the boardwalk is almost never reported. NWS High Surf Advisory was in effect.",
   "sources": [],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-12-02|coast|Mission Beach",
@@ -102,7 +156,7 @@
   "weak": true,
   "note": "Preliminary: City reports can still come in. Not scored: no reports either way, and water on the boardwalk is almost never reported. NWS High Surf Advisory was in effect.",
   "sources": [],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-12-02|coast|Crown Point",
@@ -120,7 +174,7 @@
   "weak": true,
   "note": "Preliminary: City reports can still come in. Not scored: no reports either way, and water on the boardwalk is almost never reported. NWS High Surf Advisory was in effect.",
   "sources": [],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-12-01|rain|Pacific Beach",
@@ -134,9 +188,9 @@
   "result": "right",
   "observed": "Moderate",
   "forecast": "Moderate",
-  "final": false,
+  "final": true,
   "weak": false,
-  "note": "Preliminary: City reports can still come in. ",
+  "note": "",
   "sources": [
    {
     "name": "FOX 5 San Diego: Pacific Beach residents kayak, skimboard and surf on flooded streets amid storm",
@@ -151,7 +205,7 @@
     "url": "https://data.sandiego.gov/datasets/get-it-done-311/"
    }
   ],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-12-01|rain|Mission Beach",
@@ -165,9 +219,9 @@
   "result": "right",
   "observed": "Moderate",
   "forecast": "Moderate",
-  "final": false,
+  "final": true,
   "weak": false,
-  "note": "Preliminary: City reports can still come in. ",
+  "note": "",
   "sources": [
    {
     "name": "FOX 5 San Diego: SeaWorld, Legoland and Belmont Park close during the Southern California storm",
@@ -182,7 +236,7 @@
     "url": "https://data.sandiego.gov/datasets/get-it-done-311/"
    }
   ],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-12-01|rain|La Jolla",
@@ -196,16 +250,16 @@
   "result": "close",
   "observed": "Minor",
   "forecast": "Moderate",
-  "final": false,
+  "final": true,
   "weak": false,
-  "note": "Preliminary: City reports can still come in. ",
+  "note": "",
   "sources": [
    {
     "name": "City Get It Done reports",
     "url": "https://data.sandiego.gov/datasets/get-it-done-311/"
    }
   ],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-12-01|coast|Pacific Beach",
@@ -219,9 +273,9 @@
   "result": "close",
   "observed": "Minor",
   "forecast": "Low",
-  "final": false,
+  "final": true,
   "weak": false,
-  "note": "Preliminary: City reports can still come in. NWS High Surf Advisory was in effect.",
+  "note": "NWS High Surf Advisory was in effect.",
   "sources": [
    {
     "name": "FOX 5 San Diego: Pacific Beach residents kayak, skimboard and surf on flooded streets amid storm",
@@ -232,7 +286,7 @@
     "url": "https://www.10news.com/news/local-news/san-diego-news/san-diego-storm-floods-mission-pacific-beach-streets-but-surfers-and-bar-crowds-carry-on"
    }
   ],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-12-01|coast|Mission Beach",
@@ -246,9 +300,9 @@
   "result": "close",
   "observed": "Minor",
   "forecast": "Low",
-  "final": false,
+  "final": true,
   "weak": false,
-  "note": "Preliminary: City reports can still come in. NWS High Surf Advisory was in effect.",
+  "note": "NWS High Surf Advisory was in effect.",
   "sources": [
    {
     "name": "FOX 5 San Diego: SeaWorld, Legoland and Belmont Park close during the Southern California storm",
@@ -259,7 +313,7 @@
     "url": "https://www.10news.com/news/local-news/san-diego-news/san-diego-storm-floods-mission-pacific-beach-streets-but-surfers-and-bar-crowds-carry-on"
    }
   ],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-12-01|coast|Crown Point",
@@ -273,9 +327,9 @@
   "result": "close",
   "observed": "Minor",
   "forecast": "Low",
-  "final": false,
+  "final": true,
   "weak": false,
-  "note": "Preliminary: City reports can still come in. NWS High Surf Advisory was in effect.",
+  "note": "NWS High Surf Advisory was in effect.",
   "sources": [
    {
     "name": "FOX 5 San Diego: Pacific Beach residents kayak, skimboard and surf on flooded streets amid storm",
@@ -286,7 +340,7 @@
     "url": "https://www.10news.com/news/local-news/san-diego-news/san-diego-storm-floods-mission-pacific-beach-streets-but-surfers-and-bar-crowds-carry-on"
    }
   ],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-11-30|rain|Pacific Beach",
@@ -317,7 +371,7 @@
     "url": "https://data.sandiego.gov/datasets/get-it-done-311/"
    }
   ],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-11-30|rain|Mission Beach",
@@ -348,7 +402,7 @@
     "url": "https://data.sandiego.gov/datasets/get-it-done-311/"
    }
   ],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-11-30|rain|La Jolla",
@@ -371,7 +425,7 @@
     "url": "https://data.sandiego.gov/datasets/get-it-done-311/"
    }
   ],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-11-30|coast|Pacific Beach",
@@ -398,7 +452,7 @@
     "url": "https://www.10news.com/news/local-news/san-diego-news/san-diego-storm-floods-mission-pacific-beach-streets-but-surfers-and-bar-crowds-carry-on"
    }
   ],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-11-30|coast|Mission Beach",
@@ -425,7 +479,7 @@
     "url": "https://www.10news.com/news/local-news/san-diego-news/san-diego-storm-floods-mission-pacific-beach-streets-but-surfers-and-bar-crowds-carry-on"
    }
   ],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-11-30|coast|Crown Point",
@@ -452,7 +506,7 @@
     "url": "https://www.10news.com/news/local-news/san-diego-news/san-diego-storm-floods-mission-pacific-beach-streets-but-surfers-and-bar-crowds-carry-on"
    }
   ],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-11-29|coast|Mission Beach",
@@ -470,7 +524,7 @@
   "weak": true,
   "note": "Not scored: no reports either way, and water on the boardwalk is almost never reported. ",
   "sources": [],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-11-28|coast|Pacific Beach",
@@ -488,7 +542,7 @@
   "weak": true,
   "note": "Not scored: no reports either way, and water on the boardwalk is almost never reported. ",
   "sources": [],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-11-28|coast|Mission Beach",
@@ -506,7 +560,7 @@
   "weak": true,
   "note": "Not scored: no reports either way, and water on the boardwalk is almost never reported. ",
   "sources": [],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-11-27|coast|Pacific Beach",
@@ -524,7 +578,7 @@
   "weak": true,
   "note": "Not scored: no reports either way, and water on the boardwalk is almost never reported. NWS Coastal Flood Warning and High Surf Advisory was in effect.",
   "sources": [],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-11-27|coast|Mission Beach",
@@ -542,7 +596,7 @@
   "weak": true,
   "note": "Not scored: no reports either way, and water on the boardwalk is almost never reported. NWS Coastal Flood Warning and High Surf Advisory was in effect.",
   "sources": [],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-11-27|coast|Crown Point",
@@ -565,7 +619,7 @@
     "url": "https://data.sandiego.gov/datasets/get-it-done-311/"
    }
   ],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-11-26|coast|Pacific Beach",
@@ -588,7 +642,7 @@
     "url": "https://data.sandiego.gov/datasets/get-it-done-311/"
    }
   ],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-11-26|coast|Mission Beach",
@@ -615,7 +669,7 @@
     "url": "https://data.sandiego.gov/datasets/get-it-done-311/"
    }
   ],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-11-26|coast|Crown Point",
@@ -638,7 +692,7 @@
     "url": "https://data.sandiego.gov/datasets/get-it-done-311/"
    }
   ],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-11-25|coast|Pacific Beach",
@@ -681,7 +735,7 @@
     "url": "https://data.sandiego.gov/datasets/get-it-done-311/"
    }
   ],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-11-25|coast|Mission Beach",
@@ -724,7 +778,7 @@
     "url": "https://data.sandiego.gov/datasets/get-it-done-311/"
    }
   ],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-11-25|coast|Crown Point",
@@ -763,7 +817,7 @@
     "url": "https://www.nbcsandiego.com/news/local/fast-moving-storm-targets-san-diego-county/4104096/"
    }
   ],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-11-24|coast|Pacific Beach",
@@ -806,7 +860,7 @@
     "url": "https://data.sandiego.gov/datasets/get-it-done-311/"
    }
   ],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-11-24|coast|Mission Beach",
@@ -849,7 +903,7 @@
     "url": "https://www.nbcsandiego.com/news/local/port-closes-2-trails-along-san-diego-bay-ahead-of-expected-high-tides/4104636/"
    }
   ],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-11-24|coast|Crown Point",
@@ -888,7 +942,7 @@
     "url": "https://www.nbcsandiego.com/news/local/fast-moving-storm-targets-san-diego-county/4104096/"
    }
   ],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-11-23|coast|Pacific Beach",
@@ -911,7 +965,7 @@
     "url": "https://data.sandiego.gov/datasets/get-it-done-311/"
    }
   ],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-11-23|coast|Mission Beach",
@@ -938,7 +992,7 @@
     "url": "https://fox5sandiego.com/news/local-news/coastal/king-tide-flooding-san-diego-mission-beach/"
    }
   ],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-11-23|coast|Crown Point",
@@ -956,7 +1010,7 @@
   "weak": true,
   "note": "Not scored: no reports either way, and water on the boardwalk is almost never reported. NWS Coastal Flood Advisory and Coastal Flood Watch was in effect.",
   "sources": [],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-11-22|coast|Pacific Beach",
@@ -983,7 +1037,7 @@
     "url": "https://data.sandiego.gov/datasets/get-it-done-311/"
    }
   ],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-11-22|coast|Mission Beach",
@@ -1001,7 +1055,7 @@
   "weak": true,
   "note": "Not scored: no reports either way, and water on the boardwalk is almost never reported. NWS Coastal Flood Advisory and Coastal Flood Watch was in effect.",
   "sources": [],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-11-22|coast|Crown Point",
@@ -1024,7 +1078,7 @@
     "url": "https://fox5sandiego.com/news/local-news/coastal-flood-warning-pacific-beach/"
    }
   ],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-11-21|coast|Pacific Beach",
@@ -1047,7 +1101,7 @@
     "url": "https://fox5sandiego.com/news/local-news/coastal-flood-warning-pacific-beach/"
    }
   ],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-11-21|coast|Mission Beach",
@@ -1065,7 +1119,7 @@
   "weak": true,
   "note": "Not scored: no reports either way, and water on the boardwalk is almost never reported. NWS Coastal Flood Advisory and Coastal Flood Watch was in effect.",
   "sources": [],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-11-21|coast|Crown Point",
@@ -1088,7 +1142,7 @@
     "url": "https://fox5sandiego.com/news/local-news/coastal-flood-warning-pacific-beach/"
    }
   ],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-11-20|coast|Mission Beach",
@@ -1106,7 +1160,7 @@
   "weak": true,
   "note": "Not scored: no reports either way, and water on the boardwalk is almost never reported. ",
   "sources": [],
-  "scored_utc": "2026-12-04T02:40+00:00"
+  "scored_utc": "2026-12-04T21:56+00:00"
  },
  {
   "key": "2026-11-19|rain|Pacific Beach",
