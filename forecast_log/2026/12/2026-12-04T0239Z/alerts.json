@@ -1,0 +1,12 @@
+[
+  {
+    "event": "Beach Hazards Statement",
+    "severity": "Moderate",
+    "headline": "Beach Hazards Statement issued December 3 at 6:11PM PST until December 5 at 3:00PM PST by NWS San Diego CA",
+    "onset": "2026-12-03T18:11:00-08:00",
+    "ends": "2026-12-05T15:00:00-08:00",
+    "expires": "2026-12-04T06:00:00-08:00",
+    "sent": "2026-12-03T18:11:00-08:00",
+    "description": "* WHAT...Elevated surf of 4 to 6 feet with sets to 7 feet\nexpected.\n\n* WHERE...San Diego County Coastal Areas and Orange County\nCoastal Areas.\n\n* WHEN...Through Saturday afternoon.\n\n* IMPACTS...Strong rip currents and hazardous swimming\nconditions.\n\n* ADDITIONAL DETAILS...A northwest swell from 290 will generate\nelevated surf. Tides will begin to increase this weekend,\npeaking Monday and Tuesday."
+  }
+]
