@@ -1,6 +1,6 @@
 # Automatic scorecard
 
-_Rewritten by `pipeline/auto_verify.py` on 2026-12-05 09:56 UTC. Do not edit by hand._
+_Rewritten by `pipeline/auto_verify.py` on 2026-12-05 21:51 UTC. Do not edit by hand._
 
 Every saved forecast is compared with what happened, using evidence collected automatically: measured rain and water level, City Get It Done flood reports, NWS storm reports and local news. Rules are in the script.
 
@@ -10,7 +10,7 @@ Every saved forecast is compared with what happened, using evidence collected au
 |---|---|---|---|---|---|
 | 2026-12-04 | Rain: Pacific Beach | Low | Low | right (prelim.) | 0.21 in of rain at San Diego airport (heaviest 6 hours 0.21 in). No flood reports from Pacific Beach to the City, NWS or local news. |
 | 2026-12-04 | Rain: Mission Beach | Low | Minor | close (prelim.) | 0.21 in of rain at San Diego airport (heaviest 6 hours 0.21 in). 1 City flood report in Mission Beach. |
-| 2026-12-04 | Rain: La Jolla | Low | Minor | close (prelim.) | 0.21 in of rain at San Diego airport (heaviest 6 hours 0.21 in). 1 City flood report in La Jolla. |
+| 2026-12-04 | Rain: La Jolla | Low | Minor | close (prelim.) | 0.21 in of rain at San Diego airport (heaviest 6 hours 0.21 in). 1 City flood report in La Jolla, 1 news story. |
 | 2026-12-04 | Coast: Mission Beach | Minor | No reports | unverified (prelim.) | Mission Bay peaked at 7.0 ft. No flooding reported from Mission Beach to the City, NWS or local news. |
 | 2026-12-03 | Coast: Pacific Beach | Minor | No reports | unverified (prelim.) | Mission Bay peaked at 6.7 ft. No flooding reported from Pacific Beach to the City, NWS or local news. |
 | 2026-12-03 | Coast: Mission Beach | Minor | No reports | unverified (prelim.) | Mission Bay peaked at 6.7 ft. No flooding reported from Mission Beach to the City, NWS or local news. |

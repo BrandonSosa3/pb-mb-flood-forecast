@@ -1,0 +1,12 @@
+[
+  {
+    "event": "Beach Hazards Statement",
+    "severity": "Moderate",
+    "headline": "Beach Hazards Statement issued December 5 at 1:31PM PST until December 9 at 11:00AM PST by NWS San Diego CA",
+    "onset": "2026-12-05T13:31:00-08:00",
+    "ends": "2026-12-09T11:00:00-08:00",
+    "expires": "2026-12-05T21:45:00-08:00",
+    "sent": "2026-12-05T13:31:00-08:00",
+    "description": "* WHAT...Elevated surf of 3 to 5 feet with sets to 6 feet expected\nthrough this afternoon. Minor tidal overflow expected during\nmorning high tides through Wednesday.\n\n* WHERE...San Diego County Coastal Areas and Orange County\nCoastal Areas.\n\n* WHEN...Through Wednesday morning.\n\n* IMPACTS...Strong rip currents and hazardous swimming\nconditions. Low-lying parking lots and boardwalks may flood\nduring morning high tides.\n\n* ADDITIONAL DETAILS...Morning high tides may reach 7.0 ft MLLW as\nearly as today, peaking around 7.0-7.1 ft MLLW Monday and\nTuesday. Surf will wane by this evening, falling to 2 to 4 feet\nwith occasional sets to 5-6 feet for most beaches."
+  }
+]
