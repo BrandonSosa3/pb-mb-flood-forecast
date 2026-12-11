@@ -322,6 +322,16 @@ def main() -> int:
         waves[0].to_csv(run_dir / "waves.csv.gz")
         meta["sources"]["waves"] = {"url": MOP_URL.format(0, "<model>"), "models": MOP_MODELS,
                                     "model_issued_utc": waves[1], "points": f"D{MOP_POINTS[0]:04d}-D{MOP_POINTS[-1]:04d}"}
+    else:
+        # CDIP sometimes blocks GitHub's shared runners for a while (HTTP 403). Reuse the latest wave forecast
+        # from the last 24 h (it still covers the next days), say so in meta.json, and keep the site updating.
+        prev = [d for d in sorted(LOG_DIR.glob("*/*/*Z")) if d != run_dir and (d / "waves.csv.gz").exists()
+                and now - datetime.strptime(d.name, "%Y-%m-%dT%H%MZ").replace(tzinfo=timezone.utc) <= timedelta(hours=24)]
+        if prev:
+            shutil.copy(prev[-1] / "waves.csv.gz", run_dir / "waves.csv.gz")
+            meta["sources"]["waves"] = {"reused_from_snapshot": prev[-1].name,
+                                        "why": "CDIP unavailable this run; wave forecast from the previous run"}
+            print(f"  reused waves from {prev[-1].name}")
 
     print("NWS alerts ...")
     alerts = attempt("alerts", log_alerts)

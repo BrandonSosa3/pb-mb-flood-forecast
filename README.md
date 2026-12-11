@@ -39,7 +39,13 @@ saves every forecast twice a day *before* the event (`forecast_log/`), and **sco
 news headlines, against the forecast the site published before the day began. Results: [`docs/evidence/auto/scorecard.md`](docs/evidence/auto/scorecard.md).
 
 ## How good is it?
-**Track record (scored against news, NWS storm reports and eyewitness photos, 18 days):** 9 right, 3 close, 6 missed.
+**Live forecasts, scored automatically** (since Nov 17, 2026; as of Dec 11): **13 right, 28 close, 1 missed,
+0 false alarms**, plus 42 coast days left unscored because nothing was reported either way
+([live scorecard](docs/evidence/auto/scorecard.md)). Example: for the **Dec 1, 2026 storm** (2.16 in of rain, NWS
+Flood Watch), the site published **Moderate** rain-flooding risk the evening before. City flood reports and news
+confirmed Moderate in Pacific Beach and Mission Beach; La Jolla was one level lower (close).
+
+**Hand-checked backtest and early live days (18 days):** 9 right, 3 close, 6 missed.
 Every miss is listed on the site's *How it works* page and in [`docs/evidence/`](docs/evidence/). The main lessons:
 - **The berm is the biggest unknown.** There's no berm in summer (Jul 14 and Aug 11, 2026 flooded while the model
   assumed one), and it leaked at about 7.9 ft. Both are now built into the ratings, and the "if the berm fails"

@@ -56,8 +56,8 @@ export function About() {
       <div className="stack-8">
         <div className="eyebrow">PB &amp; MB Flood Forecast</div>
         <h1>How this forecast works</h1>
-        <p className="lead">A free, independent forecast of where ocean and bay water may reach in Pacific Beach and
-          Mission Beach, street by street, for the next few days.</p>
+        <p className="lead">A free, independent forecast of where ocean, bay and rain water may reach in Mission Beach,
+          Pacific Beach and La Jolla, street by street, for the next few days.</p>
         <div className="notice">This is not an official warning. For official alerts,{" "}
           <a href={NWS_URL}>check the National Weather Service</a>.</div>
         <p className="fine">Built by Brandon Sosa. Code, data sources and the full track record are on{" "}
