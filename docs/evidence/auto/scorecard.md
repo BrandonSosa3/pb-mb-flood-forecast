@@ -1,6 +1,6 @@
 # Automatic scorecard
 
-_Rewritten by `pipeline/auto_verify.py` on 2026-12-14 16:32 UTC. Do not edit by hand._
+_Rewritten by `pipeline/auto_verify.py` on 2026-12-15 11:20 UTC. Do not edit by hand._
 
 Every saved forecast is compared with what happened, using evidence collected automatically: measured rain and water level, City Get It Done flood reports, NWS storm reports and local news. Rules are in the script.
 
@@ -9,7 +9,7 @@ Every saved forecast is compared with what happened, using evidence collected au
 | Day | What | We said | Observed | Result | Evidence |
 |---|---|---|---|---|---|
 | 2026-12-13 | Coast: Mission Beach | Minor | No reports | unverified (prelim.) | Mission Bay peaked at 6.0 ft. No flooding reported from Mission Beach to the City, NWS or local news. |
-| 2026-12-12 | Coast: Mission Beach | Minor | No reports | unverified (prelim.) | Mission Bay peaked at 6.7 ft. No flooding reported from Mission Beach to the City, NWS or local news. |
+| 2026-12-12 | Coast: Mission Beach | Minor | No reports | unverified | Mission Bay peaked at 6.7 ft. No flooding reported from Mission Beach to the City, NWS or local news. |
 | 2026-12-11 | Coast: Mission Beach | Minor | No reports | unverified | Mission Bay peaked at 6.9 ft. No flooding reported from Mission Beach to the City, NWS or local news. |
 | 2026-12-10 | Coast: Pacific Beach | Minor | No reports | unverified | Mission Bay peaked at 7.1 ft. No flooding reported from Pacific Beach to the City, NWS or local news. |
 | 2026-12-10 | Coast: Mission Beach | Minor | No reports | unverified | Mission Bay peaked at 7.1 ft. No flooding reported from Mission Beach to the City, NWS or local news. |
