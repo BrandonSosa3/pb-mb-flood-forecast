@@ -1,10 +1,10 @@
 # Wave check: logged forecasts vs what happened
 
-_Rewritten by `pipeline/verify_forecasts.py` on 2026-12-15 11:21 UTC. Do not edit by hand._
+_Rewritten by `pipeline/verify_forecasts.py` on 2026-12-16 12:59 UTC. Do not edit by hand._
 
 "What happened" = CDIP MOP nowcast (same model and points, driven by measured buoys).
-62 forecast snapshots, 61 with results so far, 244,596 matched
-point-hours, Fri Nov 13 4 PM – Tue Dec 15 1 AM PT. Heights are significant wave height at ~10 m depth, feet.
+65 forecast snapshots, 64 with results so far, 252,780 matched
+point-hours, Fri Nov 13 4 PM – Wed Dec 16 1 AM PT. Heights are significant wave height at ~10 m depth, feet.
 
 - **bias**: average forecast minus actual (negative = forecast too small)
 - **ratio**: forecast as a percent of actual (100% = right on average)
@@ -13,26 +13,26 @@ point-hours, Fri Nov 13 4 PM – Tue Dec 15 1 AM PT. Heights are significant wav
 ## Overall
 | model_name | pairs | bias_ft | ratio_pct | error_ft | period_bias_s |
 |---|---|---|---|---|---|
-| ECMWF-driven | 122298 | 0.02 | 100.41 | 0.43 | -0.43 |
-| NOAA-driven | 122298 | -1.29 | 71.33 | 1.32 | -0.09 |
+| ECMWF-driven | 126390 | 0.01 | 100.32 | 0.43 | -0.46 |
+| NOAA-driven | 126390 | -1.27 | 71.18 | 1.3 | -0.1 |
 
-## Bigger-wave hours only (top quarter of actual heights, ≥ 5.6 ft)
+## Bigger-wave hours only (top quarter of actual heights, ≥ 5.5 ft)
 | model_name | pairs | bias_ft | ratio_pct | error_ft | period_bias_s |
 |---|---|---|---|---|---|
-| ECMWF-driven | 30584 | -0.22 | 96.85 | 0.66 | 0.14 |
-| NOAA-driven | 30584 | -1.54 | 77.66 | 1.62 | 0.04 |
+| ECMWF-driven | 31603 | -0.21 | 96.98 | 0.65 | 0.14 |
+| NOAA-driven | 31603 | -1.53 | 77.66 | 1.62 | 0.04 |
 
 ## By how far ahead the forecast was made
 | model_name | lead | pairs | bias_ft | ratio_pct | error_ft | period_bias_s |
 |---|---|---|---|---|---|---|
-| ECMWF-driven | 0–12 h | 16104 | 0.13 | 102.85 | 0.38 | -0.43 |
-| ECMWF-driven | 12–24 h | 15972 | 0.09 | 101.88 | 0.35 | -0.35 |
-| ECMWF-driven | 1–2 days | 31152 | 0.06 | 101.26 | 0.4 | -0.23 |
-| ECMWF-driven | 2–4 days | 59070 | -0.05 | 98.85 | 0.49 | -0.55 |
-| NOAA-driven | 0–12 h | 16104 | -1.31 | 72.07 | 1.32 | -0.24 |
-| NOAA-driven | 12–24 h | 15972 | -1.31 | 71.47 | 1.33 | -0.28 |
-| NOAA-driven | 1–2 days | 31152 | -1.28 | 71.09 | 1.29 | -0.09 |
-| NOAA-driven | 2–4 days | 59070 | -1.28 | 71.2 | 1.33 | -0.01 |
+| ECMWF-driven | 0–12 h | 16698 | 0.12 | 102.71 | 0.38 | -0.46 |
+| ECMWF-driven | 12–24 h | 16434 | 0.08 | 101.83 | 0.35 | -0.38 |
+| ECMWF-driven | 1–2 days | 32076 | 0.05 | 101.17 | 0.39 | -0.28 |
+| ECMWF-driven | 2–4 days | 61182 | -0.05 | 98.77 | 0.48 | -0.58 |
+| NOAA-driven | 0–12 h | 16698 | -1.29 | 71.84 | 1.3 | -0.24 |
+| NOAA-driven | 12–24 h | 16434 | -1.29 | 71.34 | 1.31 | -0.28 |
+| NOAA-driven | 1–2 days | 32076 | -1.27 | 70.94 | 1.28 | -0.09 |
+| NOAA-driven | 2–4 days | 61182 | -1.27 | 71.07 | 1.31 | -0.01 |
 
 ## Caveats
 - Very little data yet (logging started 2026-11-13); this becomes meaningful after a few weeks and
