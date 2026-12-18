@@ -1,0 +1,15 @@
+{
+  "issued_utc": "2026-12-17T19:03:00+00:00",
+  "zone": "CAZ043",
+  "product_url": "https://api.weather.gov/products/fb8e2489-1aab-44ce-9a19-e89adc047cb3",
+  "days": [
+    {
+      "label": "This Afternoon Through Friday",
+      "surf": "4 to 8 feet."
+    },
+    {
+      "label": "Saturday",
+      "surf": "4 to 7 feet. Sets to 8 feet."
+    }
+  ]
+}

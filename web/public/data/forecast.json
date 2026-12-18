@@ -1,25 +1,25 @@
 {
- "issued_at": "2026-12-17T10:55:00-08:00",
- "snapshot": "2026-12-17T1855Z",
- "built_at": "2026-12-17T18:56:18+00:00",
- "extra_water_ft": 1.082,
+ "issued_at": "2026-12-17T23:27:00-08:00",
+ "snapshot": "2026-12-18T0727Z",
+ "built_at": "2026-12-18T07:29:17+00:00",
+ "extra_water_ft": 1.114,
  "nws_alerts": [
-  {
-   "event": "Coastal Flood Watch",
-   "severity": "Moderate",
-   "headline": "Coastal Flood Watch issued December 17 at 10:29AM PST until December 24 at 3:00PM PST by NWS San Diego CA",
-   "onset": "2026-12-22T04:00:00-08:00",
-   "ends": "2026-12-24T15:00:00-08:00",
-   "expires": "2026-12-18T06:00:00-08:00",
-   "sent": "2026-12-17T10:29:00-08:00",
-   "description": "* WHAT...For the High Surf Advisory, large breaking waves of 6-8\nfeet. For the Coastal Flood Advisory, minor to locally moderate\ncoastal flooding expected. For the Coastal Flood Watch, moderate\nto locally significant coastal flooding possible.\n\n* WHERE...San Diego County Coastal Areas.\n\n* WHEN...For the High Surf Advisory, from 9 PM this evening to 9\nAM PST Sunday. For the Coastal Flood Advisory, from 4 AM\nSaturday to 4 AM PST Tuesday. For the Coastal Flood Watch, from\n4 AM PST Tuesday through Thursday afternoon.\n\n* IMPACTS...Numerous roads may be closed. Low lying property\nincluding homes, businesses, and some critical infrastructure\nmay be inundated. Some shoreline erosion may occur. Dangerous\nswimming and surfing conditions.\n\n* ADDITIONAL DETAILS...A west swell from 280-290 degrees with a\nperiod of 17-19 seconds. High tide on Saturday will be 6.38 ft\nMLLW and 6.88 ft MLLW on Sunday. Elevated surf, increased\nonshore winds, and increasing tides will continue coastal flood\nthreat Monday and Tuesday. By Tuesday, tides are expected to be\nover 7.5 ft MLLW. Tides are expected to peak Thu Dec 24, but\ntides over 8 ft MLLW possible Wednesday through Friday Dec 25.\nTides have been corrected based on current trends."
-  },
   {
    "event": "High Surf Advisory",
    "severity": "Minor",
    "headline": "High Surf Advisory issued December 17 at 10:29AM PST until December 20 at 9:00AM PST by NWS San Diego CA",
    "onset": "2026-12-17T21:00:00-08:00",
    "ends": "2026-12-20T09:00:00-08:00",
+   "expires": "2026-12-18T06:00:00-08:00",
+   "sent": "2026-12-17T10:29:00-08:00",
+   "description": "* WHAT...For the High Surf Advisory, large breaking waves of 6-8\nfeet. For the Coastal Flood Advisory, minor to locally moderate\ncoastal flooding expected. For the Coastal Flood Watch, moderate\nto locally significant coastal flooding possible.\n\n* WHERE...San Diego County Coastal Areas.\n\n* WHEN...For the High Surf Advisory, from 9 PM this evening to 9\nAM PST Sunday. For the Coastal Flood Advisory, from 4 AM\nSaturday to 4 AM PST Tuesday. For the Coastal Flood Watch, from\n4 AM PST Tuesday through Thursday afternoon.\n\n* IMPACTS...Numerous roads may be closed. Low lying property\nincluding homes, businesses, and some critical infrastructure\nmay be inundated. Some shoreline erosion may occur. Dangerous\nswimming and surfing conditions.\n\n* ADDITIONAL DETAILS...A west swell from 280-290 degrees with a\nperiod of 17-19 seconds. High tide on Saturday will be 6.38 ft\nMLLW and 6.88 ft MLLW on Sunday. Elevated surf, increased\nonshore winds, and increasing tides will continue coastal flood\nthreat Monday and Tuesday. By Tuesday, tides are expected to be\nover 7.5 ft MLLW. Tides are expected to peak Thu Dec 24, but\ntides over 8 ft MLLW possible Wednesday through Friday Dec 25.\nTides have been corrected based on current trends."
+  },
+  {
+   "event": "Coastal Flood Watch",
+   "severity": "Moderate",
+   "headline": "Coastal Flood Watch issued December 17 at 10:29AM PST until December 24 at 3:00PM PST by NWS San Diego CA",
+   "onset": "2026-12-22T04:00:00-08:00",
+   "ends": "2026-12-24T15:00:00-08:00",
    "expires": "2026-12-18T06:00:00-08:00",
    "sent": "2026-12-17T10:29:00-08:00",
    "description": "* WHAT...For the High Surf Advisory, large breaking waves of 6-8\nfeet. For the Coastal Flood Advisory, minor to locally moderate\ncoastal flooding expected. For the Coastal Flood Watch, moderate\nto locally significant coastal flooding possible.\n\n* WHERE...San Diego County Coastal Areas.\n\n* WHEN...For the High Surf Advisory, from 9 PM this evening to 9\nAM PST Sunday. For the Coastal Flood Advisory, from 4 AM\nSaturday to 4 AM PST Tuesday. For the Coastal Flood Watch, from\n4 AM PST Tuesday through Thursday afternoon.\n\n* IMPACTS...Numerous roads may be closed. Low lying property\nincluding homes, businesses, and some critical infrastructure\nmay be inundated. Some shoreline erosion may occur. Dangerous\nswimming and surfing conditions.\n\n* ADDITIONAL DETAILS...A west swell from 280-290 degrees with a\nperiod of 17-19 seconds. High tide on Saturday will be 6.38 ft\nMLLW and 6.88 ft MLLW on Sunday. Elevated surf, increased\nonshore winds, and increasing tides will continue coastal flood\nthreat Monday and Tuesday. By Tuesday, tides are expected to be\nover 7.5 ft MLLW. Tides are expected to peak Thu Dec 24, but\ntides over 8 ft MLLW possible Wednesday through Friday Dec 25.\nTides have been corrected based on current trends."
@@ -51,257 +51,34 @@
      "risk_if_berm_fails": "Low",
      "cause": "none",
      "rain_ponding": false,
-     "rain_day_in": 0.0,
+     "rain_day_in": null,
      "rain_near_tide_in": 0.0,
      "rain_chance_pct": 0,
      "rain_hourly": [
-      [
-       "2026-12-17T10:00:00-08:00",
-       0.0,
-       0
-      ],
-      [
-       "2026-12-17T11:00:00-08:00",
-       0.0,
-       0
-      ],
-      [
-       "2026-12-17T12:00:00-08:00",
-       0.0,
-       0
-      ],
-      [
-       "2026-12-17T13:00:00-08:00",
-       0.0,
-       0
-      ],
-      [
-       "2026-12-17T14:00:00-08:00",
-       0.0,
-       0
-      ],
-      [
-       "2026-12-17T15:00:00-08:00",
-       0.0,
-       0
-      ],
-      [
-       "2026-12-17T16:00:00-08:00",
-       0.0,
-       0
-      ],
-      [
-       "2026-12-17T17:00:00-08:00",
-       0.0,
-       0
-      ],
-      [
-       "2026-12-17T18:00:00-08:00",
-       0.0,
-       0
-      ],
-      [
-       "2026-12-17T19:00:00-08:00",
-       0.0,
-       0
-      ],
-      [
-       "2026-12-17T20:00:00-08:00",
-       0.0,
-       0
-      ],
-      [
-       "2026-12-17T21:00:00-08:00",
-       0.0,
-       0
-      ],
-      [
-       "2026-12-17T22:00:00-08:00",
-       0.0,
-       0
-      ],
       [
        "2026-12-17T23:00:00-08:00",
        0.0,
        0
       ]
      ],
-     "worst_time": "2026-12-17T14:48:00-08:00",
-     "bay_peak_ft": 4.3,
-     "bay_peak_time": "2026-12-17T14:48:00-08:00",
+     "worst_time": "2026-12-17T23:54:00-08:00",
+     "bay_peak_ft": 3.6,
+     "bay_peak_time": "2026-12-17T23:54:00-08:00",
      "berm_up": true,
      "berm_may_leak": false,
      "berm_overtopped": false,
      "properties_below_water": 0,
      "properties_reached": 0,
      "properties_if_berm_fails": 0,
-     "stretches_reach_top": 0,
-     "stretches_over": 0,
+     "stretches_reach_top": null,
+     "stretches_over": null,
      "stretches_reach_top_upper": 0,
-     "wave_height_ft": [
-      1.6,
-      3.9
-     ],
-     "wave_period_s": [
-      11,
-      25
-     ],
-     "surf_ft": [
-      5,
-      6
-     ],
-     "nws_surf": "4 to 7 feet",
+     "wave_height_ft": null,
+     "wave_period_s": null,
+     "surf_ft": null,
+     "nws_surf": "4 to 8 feet",
      "places_to_watch": [],
-     "stretches": {
-      "D0365": [
-       9.5,
-       "2026-12-17T16:00:00-08:00"
-      ],
-      "D0366": [
-       5.5,
-       "2026-12-17T16:00:00-08:00"
-      ],
-      "D0367": [
-       7.4,
-       "2026-12-17T23:00:00-08:00"
-      ],
-      "D0368": [
-       5.9,
-       "2026-12-17T16:00:00-08:00"
-      ],
-      "D0369": [
-       7.9,
-       "2026-12-17T23:00:00-08:00"
-      ],
-      "D0370": [
-       5.3,
-       "2026-12-17T16:00:00-08:00"
-      ],
-      "D0371": [
-       4.8,
-       "2026-12-17T16:00:00-08:00"
-      ],
-      "D0372": [
-       5.1,
-       "2026-12-17T16:00:00-08:00"
-      ],
-      "D0373": [
-       6.8,
-       "2026-12-17T16:00:00-08:00"
-      ],
-      "D0374": [
-       5.8,
-       "2026-12-17T16:00:00-08:00"
-      ],
-      "D0375": [
-       5.2,
-       "2026-12-17T16:00:00-08:00"
-      ],
-      "D0376": [
-       8.3,
-       "2026-12-17T16:00:00-08:00"
-      ],
-      "D0377": [
-       4.8,
-       "2026-12-17T16:00:00-08:00"
-      ],
-      "D0378": [
-       5.8,
-       "2026-12-17T16:00:00-08:00"
-      ],
-      "D0379": [
-       6.7,
-       "2026-12-17T16:00:00-08:00"
-      ],
-      "D0380": [
-       6.0,
-       "2026-12-17T16:00:00-08:00"
-      ],
-      "D0381": [
-       4.8,
-       "2026-12-17T15:00:00-08:00"
-      ],
-      "D0382": [
-       5.5,
-       "2026-12-17T16:00:00-08:00"
-      ],
-      "D0383": [
-       6.8,
-       "2026-12-17T16:00:00-08:00"
-      ],
-      "D0384": [
-       8.0,
-       "2026-12-17T23:00:00-08:00"
-      ],
-      "D0385": [
-       7.0,
-       "2026-12-17T16:00:00-08:00"
-      ],
-      "D0386": [
-       5.9,
-       "2026-12-17T23:00:00-08:00"
-      ],
-      "D0387": [
-       5.2,
-       "2026-12-17T16:00:00-08:00"
-      ],
-      "D0388": [
-       6.1,
-       "2026-12-17T16:00:00-08:00"
-      ],
-      "D0389": [
-       7.0,
-       "2026-12-17T15:00:00-08:00"
-      ],
-      "D0390": [
-       7.3,
-       "2026-12-17T16:00:00-08:00"
-      ],
-      "D0391": [
-       7.0,
-       "2026-12-17T16:00:00-08:00"
-      ],
-      "D0392": [
-       7.1,
-       "2026-12-17T15:00:00-08:00"
-      ],
-      "D0393": [
-       6.4,
-       "2026-12-17T15:00:00-08:00"
-      ],
-      "D0394": [
-       5.6,
-       "2026-12-17T15:00:00-08:00"
-      ],
-      "D0395": [
-       4.2,
-       "2026-12-17T15:00:00-08:00"
-      ],
-      "D0396": [
-       4.4,
-       "2026-12-17T15:00:00-08:00"
-      ],
-      "D0397": [
-       5.1,
-       "2026-12-17T15:00:00-08:00"
-      ],
-      "D0398": [
-       6.8,
-       "2026-12-17T15:00:00-08:00"
-      ],
-      "D0399": [
-       10.1,
-       "2026-12-17T16:00:00-08:00"
-      ],
-      "D0400": [
-       8.2,
-       "2026-12-17T23:00:00-08:00"
-      ],
-      "D0401": [
-       7.4,
-       "2026-12-17T23:00:00-08:00"
-      ]
-     }
+     "stretches": {}
     },
     {
      "date": "2026-12-18",
@@ -436,7 +213,7 @@
       ]
      ],
      "worst_time": "2026-12-18T04:00:00-08:00",
-     "bay_peak_ft": 5.96,
+     "bay_peak_ft": 6.0,
      "bay_peak_time": "2026-12-18T04:06:00-08:00",
      "berm_up": true,
      "berm_may_leak": false,
@@ -449,7 +226,7 @@
      "stretches_reach_top_upper": 1,
      "wave_height_ft": [
       3.3,
-      5.6
+      5.8
      ],
      "wave_period_s": [
       16,
@@ -459,12 +236,12 @@
       7,
       8
      ],
-     "nws_surf": "6 to 8 feet, sets to 9 feet",
+     "nws_surf": null,
      "places_to_watch": [
       {
        "point": "D0395",
        "near": "San Rafael Pl",
-       "margin_ft": 1.9,
+       "margin_ft": 1.8,
        "over": false,
        "lon": -117.25444,
        "lat": 32.78753
@@ -472,7 +249,7 @@
      ],
      "stretches": {
       "D0365": [
-       7.2,
+       7.1,
        "2026-12-18T04:00:00-08:00"
       ],
       "D0366": [
@@ -480,11 +257,11 @@
        "2026-12-18T04:00:00-08:00"
       ],
       "D0367": [
-       4.5,
+       4.4,
        "2026-12-18T04:00:00-08:00"
       ],
       "D0368": [
-       4.0,
+       3.9,
        "2026-12-18T04:00:00-08:00"
       ],
       "D0369": [
@@ -492,11 +269,11 @@
        "2026-12-18T04:00:00-08:00"
       ],
       "D0370": [
-       3.3,
+       3.2,
        "2026-12-18T04:00:00-08:00"
       ],
       "D0371": [
-       2.8,
+       2.7,
        "2026-12-18T04:00:00-08:00"
       ],
       "D0372": [
@@ -504,7 +281,7 @@
        "2026-12-18T04:00:00-08:00"
       ],
       "D0373": [
-       4.8,
+       4.7,
        "2026-12-18T04:00:00-08:00"
       ],
       "D0374": [
@@ -516,43 +293,43 @@
        "2026-12-18T04:00:00-08:00"
       ],
       "D0376": [
-       5.9,
+       5.8,
        "2026-12-18T04:00:00-08:00"
       ],
       "D0377": [
-       2.8,
-       "2026-12-18T04:00:00-08:00"
-      ],
-      "D0378": [
-       3.8,
-       "2026-12-18T04:00:00-08:00"
-      ],
-      "D0379": [
-       4.3,
-       "2026-12-18T04:00:00-08:00"
-      ],
-      "D0380": [
-       3.9,
-       "2026-12-18T04:00:00-08:00"
-      ],
-      "D0381": [
        2.7,
        "2026-12-18T04:00:00-08:00"
       ],
+      "D0378": [
+       3.7,
+       "2026-12-18T04:00:00-08:00"
+      ],
+      "D0379": [
+       4.2,
+       "2026-12-18T04:00:00-08:00"
+      ],
+      "D0380": [
+       3.8,
+       "2026-12-18T04:00:00-08:00"
+      ],
+      "D0381": [
+       2.6,
+       "2026-12-18T04:00:00-08:00"
+      ],
       "D0382": [
-       3.1,
+       3.0,
        "2026-12-18T04:00:00-08:00"
       ],
       "D0383": [
-       4.4,
+       4.3,
        "2026-12-18T04:00:00-08:00"
       ],
       "D0384": [
-       5.0,
+       4.9,
        "2026-12-18T04:00:00-08:00"
       ],
       "D0385": [
-       4.7,
+       4.6,
        "2026-12-18T04:00:00-08:00"
       ],
       "D0386": [
@@ -560,15 +337,15 @@
        "2026-12-18T04:00:00-08:00"
       ],
       "D0387": [
-       3.1,
+       3.0,
        "2026-12-18T04:00:00-08:00"
       ],
       "D0388": [
-       3.6,
+       3.5,
        "2026-12-18T04:00:00-08:00"
       ],
       "D0389": [
-       4.7,
+       4.6,
        "2026-12-18T04:00:00-08:00"
       ],
       "D0390": [
@@ -580,7 +357,7 @@
        "2026-12-18T04:00:00-08:00"
       ],
       "D0392": [
-       4.7,
+       4.6,
        "2026-12-18T04:00:00-08:00"
       ],
       "D0393": [
@@ -592,11 +369,11 @@
        "2026-12-18T04:00:00-08:00"
       ],
       "D0395": [
-       1.9,
+       1.8,
        "2026-12-18T04:00:00-08:00"
       ],
       "D0396": [
-       2.2,
+       2.1,
        "2026-12-18T04:00:00-08:00"
       ],
       "D0397": [
@@ -604,19 +381,19 @@
        "2026-12-18T04:00:00-08:00"
       ],
       "D0398": [
-       4.8,
+       4.7,
        "2026-12-18T04:00:00-08:00"
       ],
       "D0399": [
-       7.8,
+       7.7,
        "2026-12-18T04:00:00-08:00"
       ],
       "D0400": [
-       5.2,
+       5.1,
        "2026-12-18T04:00:00-08:00"
       ],
       "D0401": [
-       4.4,
+       4.3,
        "2026-12-18T04:00:00-08:00"
       ]
      }
@@ -754,7 +531,7 @@
       ]
      ],
      "worst_time": "2026-12-19T04:48:00-08:00",
-     "bay_peak_ft": 6.5,
+     "bay_peak_ft": 6.54,
      "bay_peak_time": "2026-12-19T04:48:00-08:00",
      "berm_up": true,
      "berm_may_leak": false,
@@ -766,8 +543,8 @@
      "stretches_over": 0,
      "stretches_reach_top_upper": 0,
      "wave_height_ft": [
-      2.9,
-      5.1
+      2.8,
+      5.2
      ],
      "wave_period_s": [
       14,
@@ -777,39 +554,39 @@
       7,
       7
      ],
-     "nws_surf": null,
+     "nws_surf": "4 to 7 feet. Sets to 8 feet",
      "places_to_watch": [],
      "stretches": {
       "D0365": [
-       7.4,
+       7.3,
        "2026-12-19T05:00:00-08:00"
       ],
       "D0366": [
-       3.4,
+       3.3,
        "2026-12-19T05:00:00-08:00"
       ],
       "D0367": [
-       4.6,
+       4.5,
        "2026-12-19T05:00:00-08:00"
       ],
       "D0368": [
-       4.3,
+       4.2,
        "2026-12-19T05:00:00-08:00"
       ],
       "D0369": [
-       4.9,
+       4.8,
        "2026-12-19T05:00:00-08:00"
       ],
       "D0370": [
-       3.5,
+       3.4,
        "2026-12-19T05:00:00-08:00"
       ],
       "D0371": [
-       3.0,
+       2.9,
        "2026-12-19T05:00:00-08:00"
       ],
       "D0372": [
-       3.3,
+       3.2,
        "2026-12-19T05:00:00-08:00"
       ],
       "D0373": [
@@ -817,35 +594,35 @@
        "2026-12-19T05:00:00-08:00"
       ],
       "D0374": [
-       4.0,
-       "2026-12-19T05:00:00-08:00"
+       3.8,
+       "2026-12-19T04:00:00-08:00"
       ],
       "D0375": [
        3.3,
        "2026-12-19T05:00:00-08:00"
       ],
       "D0376": [
-       6.1,
+       6.0,
        "2026-12-19T05:00:00-08:00"
       ],
       "D0377": [
-       3.0,
+       2.9,
        "2026-12-19T05:00:00-08:00"
       ],
       "D0378": [
-       4.2,
+       4.1,
        "2026-12-19T05:00:00-08:00"
       ],
       "D0379": [
-       4.6,
+       4.5,
        "2026-12-19T05:00:00-08:00"
       ],
       "D0380": [
-       4.2,
+       4.1,
        "2026-12-19T05:00:00-08:00"
       ],
       "D0381": [
-       3.2,
+       3.1,
        "2026-12-19T05:00:00-08:00"
       ],
       "D0382": [
@@ -853,11 +630,11 @@
        "2026-12-19T05:00:00-08:00"
       ],
       "D0383": [
-       4.9,
+       4.7,
        "2026-12-19T05:00:00-08:00"
       ],
       "D0384": [
-       5.2,
+       5.1,
        "2026-12-19T05:00:00-08:00"
       ],
       "D0385": [
@@ -865,7 +642,7 @@
        "2026-12-19T05:00:00-08:00"
       ],
       "D0386": [
-       3.1,
+       3.0,
        "2026-12-19T05:00:00-08:00"
       ],
       "D0387": [
@@ -873,31 +650,31 @@
        "2026-12-19T05:00:00-08:00"
       ],
       "D0388": [
-       3.8,
+       3.7,
        "2026-12-19T05:00:00-08:00"
       ],
       "D0389": [
+       4.7,
+       "2026-12-19T04:00:00-08:00"
+      ],
+      "D0390": [
        5.0,
        "2026-12-19T05:00:00-08:00"
       ],
-      "D0390": [
-       5.1,
-       "2026-12-19T05:00:00-08:00"
-      ],
       "D0391": [
-       5.2,
-       "2026-12-19T05:00:00-08:00"
-      ],
-      "D0392": [
        4.9,
        "2026-12-19T05:00:00-08:00"
       ],
+      "D0392": [
+       4.7,
+       "2026-12-19T04:00:00-08:00"
+      ],
       "D0393": [
-       4.2,
+       4.1,
        "2026-12-19T04:00:00-08:00"
       ],
       "D0394": [
-       3.8,
+       3.7,
        "2026-12-19T05:00:00-08:00"
       ],
       "D0395": [
@@ -905,27 +682,27 @@
        "2026-12-19T04:00:00-08:00"
       ],
       "D0396": [
-       2.7,
+       2.6,
        "2026-12-19T05:00:00-08:00"
       ],
       "D0397": [
-       3.0,
-       "2026-12-19T06:00:00-08:00"
+       3.4,
+       "2026-12-19T05:00:00-08:00"
       ],
       "D0398": [
-       4.7,
-       "2026-12-19T06:00:00-08:00"
+       5.2,
+       "2026-12-19T05:00:00-08:00"
       ],
       "D0399": [
-       8.0,
+       7.9,
        "2026-12-19T05:00:00-08:00"
       ],
       "D0400": [
-       5.4,
+       5.3,
        "2026-12-19T05:00:00-08:00"
       ],
       "D0401": [
-       4.6,
+       4.5,
        "2026-12-19T05:00:00-08:00"
       ]
      }
@@ -1063,7 +840,7 @@
       ]
      ],
      "worst_time": "2026-12-20T05:30:00-08:00",
-     "bay_peak_ft": 7.06,
+     "bay_peak_ft": 7.09,
      "bay_peak_time": "2026-12-20T05:30:00-08:00",
      "berm_up": true,
      "berm_may_leak": false,
@@ -1076,7 +853,7 @@
      "stretches_reach_top_upper": 2,
      "wave_height_ft": [
       3.0,
-      4.9
+      5.0
      ],
      "wave_period_s": [
       15,
@@ -1091,7 +868,7 @@
       {
        "point": "D0395",
        "near": "San Rafael Pl",
-       "margin_ft": 1.5,
+       "margin_ft": 1.4,
        "over": false,
        "lon": -117.25444,
        "lat": 32.78753
@@ -1099,7 +876,7 @@
       {
        "point": "D0396",
        "near": "Santa Rita Pl",
-       "margin_ft": 1.8,
+       "margin_ft": 1.7,
        "over": false,
        "lon": -117.25475,
        "lat": 32.78901
@@ -1119,7 +896,7 @@
        "2026-12-20T05:00:00-08:00"
       ],
       "D0368": [
-       3.5,
+       3.4,
        "2026-12-20T05:00:00-08:00"
       ],
       "D0369": [
@@ -1131,23 +908,23 @@
        "2026-12-20T05:00:00-08:00"
       ],
       "D0371": [
-       2.1,
+       2.0,
        "2026-12-20T05:00:00-08:00"
       ],
       "D0372": [
-       2.4,
+       2.3,
        "2026-12-20T05:00:00-08:00"
       ],
       "D0373": [
-       4.1,
+       4.0,
        "2026-12-20T05:00:00-08:00"
       ],
       "D0374": [
-       3.3,
+       3.0,
        "2026-12-20T05:00:00-08:00"
       ],
       "D0375": [
-       2.5,
+       2.4,
        "2026-12-20T05:00:00-08:00"
       ],
       "D0376": [
@@ -1155,11 +932,11 @@
        "2026-12-20T05:00:00-08:00"
       ],
       "D0377": [
-       2.0,
+       2.1,
        "2026-12-20T05:00:00-08:00"
       ],
       "D0378": [
-       3.3,
+       3.2,
        "2026-12-20T05:00:00-08:00"
       ],
       "D0379": [
@@ -1183,7 +960,7 @@
        "2026-12-20T05:00:00-08:00"
       ],
       "D0384": [
-       4.4,
+       4.3,
        "2026-12-20T05:00:00-08:00"
       ],
       "D0385": [
@@ -1199,15 +976,15 @@
        "2026-12-20T05:00:00-08:00"
       ],
       "D0388": [
-       3.0,
+       2.9,
        "2026-12-20T05:00:00-08:00"
       ],
       "D0389": [
-       4.3,
+       4.0,
        "2026-12-20T05:00:00-08:00"
       ],
       "D0390": [
-       4.2,
+       4.1,
        "2026-12-20T05:00:00-08:00"
       ],
       "D0391": [
@@ -1215,11 +992,11 @@
        "2026-12-20T05:00:00-08:00"
       ],
       "D0392": [
-       4.1,
+       4.0,
        "2026-12-20T05:00:00-08:00"
       ],
       "D0393": [
-       3.4,
+       3.3,
        "2026-12-20T05:00:00-08:00"
       ],
       "D0394": [
@@ -1227,15 +1004,15 @@
        "2026-12-20T05:00:00-08:00"
       ],
       "D0395": [
-       1.5,
+       1.4,
        "2026-12-20T05:00:00-08:00"
       ],
       "D0396": [
-       1.8,
+       1.7,
        "2026-12-20T05:00:00-08:00"
       ],
       "D0397": [
-       2.6,
+       2.5,
        "2026-12-20T05:00:00-08:00"
       ],
       "D0398": [
@@ -1243,7 +1020,7 @@
        "2026-12-20T05:00:00-08:00"
       ],
       "D0399": [
-       7.2,
+       7.1,
        "2026-12-20T05:00:00-08:00"
       ],
       "D0400": [
@@ -1268,173 +1045,34 @@
      "risk_if_berm_fails": "Low",
      "cause": "none",
      "rain_ponding": false,
-     "rain_day_in": 0.0,
+     "rain_day_in": null,
      "rain_near_tide_in": 0.0,
      "rain_chance_pct": 0,
      "rain_hourly": [
-      [
-       "2026-12-17T10:00:00-08:00",
-       0.0,
-       0
-      ],
-      [
-       "2026-12-17T11:00:00-08:00",
-       0.0,
-       0
-      ],
-      [
-       "2026-12-17T12:00:00-08:00",
-       0.0,
-       0
-      ],
-      [
-       "2026-12-17T13:00:00-08:00",
-       0.0,
-       0
-      ],
-      [
-       "2026-12-17T14:00:00-08:00",
-       0.0,
-       0
-      ],
-      [
-       "2026-12-17T15:00:00-08:00",
-       0.0,
-       0
-      ],
-      [
-       "2026-12-17T16:00:00-08:00",
-       0.0,
-       0
-      ],
-      [
-       "2026-12-17T17:00:00-08:00",
-       0.0,
-       0
-      ],
-      [
-       "2026-12-17T18:00:00-08:00",
-       0.0,
-       0
-      ],
-      [
-       "2026-12-17T19:00:00-08:00",
-       0.0,
-       0
-      ],
-      [
-       "2026-12-17T20:00:00-08:00",
-       0.0,
-       0
-      ],
-      [
-       "2026-12-17T21:00:00-08:00",
-       0.0,
-       0
-      ],
-      [
-       "2026-12-17T22:00:00-08:00",
-       0.0,
-       0
-      ],
       [
        "2026-12-17T23:00:00-08:00",
        0.0,
        0
       ]
      ],
-     "worst_time": "2026-12-17T14:48:00-08:00",
-     "bay_peak_ft": 4.3,
-     "bay_peak_time": "2026-12-17T14:48:00-08:00",
+     "worst_time": "2026-12-17T23:54:00-08:00",
+     "bay_peak_ft": 3.6,
+     "bay_peak_time": "2026-12-17T23:54:00-08:00",
      "berm_up": true,
      "berm_may_leak": false,
      "berm_overtopped": false,
      "properties_below_water": 0,
      "properties_reached": 0,
      "properties_if_berm_fails": 0,
-     "stretches_reach_top": 0,
-     "stretches_over": 0,
+     "stretches_reach_top": null,
+     "stretches_over": null,
      "stretches_reach_top_upper": 0,
-     "wave_height_ft": [
-      1.6,
-      3.7
-     ],
-     "wave_period_s": [
-      11,
-      25
-     ],
-     "surf_ft": [
-      5,
-      6
-     ],
-     "nws_surf": "4 to 7 feet",
+     "wave_height_ft": null,
+     "wave_period_s": null,
+     "surf_ft": null,
+     "nws_surf": "4 to 8 feet",
      "places_to_watch": [],
-     "stretches": {
-      "D0402": [
-       7.5,
-       "2026-12-17T16:00:00-08:00"
-      ],
-      "D0403": [
-       11.9,
-       "2026-12-17T23:00:00-08:00"
-      ],
-      "D0404": [
-       15.1,
-       "2026-12-17T23:00:00-08:00"
-      ],
-      "D0405": [
-       18.4,
-       "2026-12-17T16:00:00-08:00"
-      ],
-      "D0406": [
-       24.2,
-       "2026-12-17T15:00:00-08:00"
-      ],
-      "D0407": [
-       31.4,
-       "2026-12-17T16:00:00-08:00"
-      ],
-      "D0408": [
-       35.1,
-       "2026-12-17T15:00:00-08:00"
-      ],
-      "D0409": [
-       44.9,
-       "2026-12-17T15:00:00-08:00"
-      ],
-      "D0410": [
-       51.5,
-       "2026-12-17T15:00:00-08:00"
-      ],
-      "D0411": [
-       4.4,
-       "2026-12-17T16:00:00-08:00"
-      ],
-      "D0412": [
-       39.6,
-       "2026-12-17T16:00:00-08:00"
-      ],
-      "D0413": [
-       44.3,
-       "2026-12-17T16:00:00-08:00"
-      ],
-      "D0414": [
-       52.8,
-       "2026-12-17T16:00:00-08:00"
-      ],
-      "D0415": [
-       63.7,
-       "2026-12-17T16:00:00-08:00"
-      ],
-      "D0416": [
-       13.3,
-       "2026-12-17T15:00:00-08:00"
-      ],
-      "D0417": [
-       63.2,
-       "2026-12-17T15:00:00-08:00"
-      ]
-     }
+     "stretches": {}
     },
     {
      "date": "2026-12-18",
@@ -1569,7 +1207,7 @@
       ]
      ],
      "worst_time": "2026-12-18T04:06:00-08:00",
-     "bay_peak_ft": 5.96,
+     "bay_peak_ft": 6.0,
      "bay_peak_time": "2026-12-18T04:06:00-08:00",
      "berm_up": true,
      "berm_may_leak": false,
@@ -1581,8 +1219,8 @@
      "stretches_over": 0,
      "stretches_reach_top_upper": 0,
      "wave_height_ft": [
-      2.8,
-      5.9
+      2.7,
+      6.1
      ],
      "wave_period_s": [
       16,
@@ -1592,19 +1230,19 @@
       7,
       8
      ],
-     "nws_surf": "6 to 8 feet, sets to 9 feet",
+     "nws_surf": null,
      "places_to_watch": [],
      "stretches": {
       "D0402": [
-       5.3,
+       5.2,
        "2026-12-18T04:00:00-08:00"
       ],
       "D0403": [
-       8.9,
+       8.8,
        "2026-12-18T04:00:00-08:00"
       ],
       "D0404": [
-       12.1,
+       12.0,
        "2026-12-18T04:00:00-08:00"
       ],
       "D0405": [
@@ -1616,11 +1254,11 @@
        "2026-12-18T04:00:00-08:00"
       ],
       "D0407": [
-       29.1,
+       29.0,
        "2026-12-18T04:00:00-08:00"
       ],
       "D0408": [
-       32.6,
+       32.5,
        "2026-12-18T04:00:00-08:00"
       ],
       "D0409": [
@@ -1628,7 +1266,7 @@
        "2026-12-18T04:00:00-08:00"
       ],
       "D0410": [
-       49.3,
+       49.2,
        "2026-12-18T04:00:00-08:00"
       ],
       "D0411": [
@@ -1636,15 +1274,15 @@
        "2026-12-18T04:00:00-08:00"
       ],
       "D0412": [
-       37.3,
+       37.2,
        "2026-12-18T04:00:00-08:00"
       ],
       "D0413": [
-       42.1,
+       42.0,
        "2026-12-18T04:00:00-08:00"
       ],
       "D0414": [
-       50.6,
+       50.5,
        "2026-12-18T04:00:00-08:00"
       ],
       "D0415": [
@@ -1656,7 +1294,7 @@
        "2026-12-18T04:00:00-08:00"
       ],
       "D0417": [
-       60.8,
+       60.7,
        "2026-12-18T04:00:00-08:00"
       ]
      }
@@ -1794,7 +1432,7 @@
       ]
      ],
      "worst_time": "2026-12-19T04:48:00-08:00",
-     "bay_peak_ft": 6.5,
+     "bay_peak_ft": 6.54,
      "bay_peak_time": "2026-12-19T04:48:00-08:00",
      "berm_up": true,
      "berm_may_leak": false,
@@ -1806,8 +1444,8 @@
      "stretches_over": 0,
      "stretches_reach_top_upper": 0,
      "wave_height_ft": [
-      2.4,
-      5.3
+      2.7,
+      5.4
      ],
      "wave_period_s": [
       14,
@@ -1817,15 +1455,15 @@
       6,
       7
      ],
-     "nws_surf": null,
+     "nws_surf": "4 to 7 feet. Sets to 8 feet",
      "places_to_watch": [],
      "stretches": {
       "D0402": [
-       5.2,
+       5.1,
        "2026-12-19T05:00:00-08:00"
       ],
       "D0403": [
-       8.9,
+       8.8,
        "2026-12-19T05:00:00-08:00"
       ],
       "D0404": [
@@ -1833,27 +1471,27 @@
        "2026-12-19T05:00:00-08:00"
       ],
       "D0405": [
-       16.1,
-       "2026-12-19T04:00:00-08:00"
+       16.0,
+       "2026-12-19T05:00:00-08:00"
       ],
       "D0406": [
        22.1,
        "2026-12-19T05:00:00-08:00"
       ],
       "D0407": [
-       29.1,
+       29.0,
        "2026-12-19T05:00:00-08:00"
       ],
       "D0408": [
-       32.9,
+       32.8,
        "2026-12-19T04:00:00-08:00"
       ],
       "D0409": [
-       42.7,
+       42.6,
        "2026-12-19T05:00:00-08:00"
       ],
       "D0410": [
-       49.7,
+       49.5,
        "2026-12-19T05:00:00-08:00"
       ],
       "D0411": [
@@ -1861,7 +1499,7 @@
        "2026-12-19T05:00:00-08:00"
       ],
       "D0412": [
-       37.7,
+       37.6,
        "2026-12-19T05:00:00-08:00"
       ],
       "D0413": [
@@ -1873,7 +1511,7 @@
        "2026-12-19T05:00:00-08:00"
       ],
       "D0415": [
-       61.7,
+       61.6,
        "2026-12-19T05:00:00-08:00"
       ],
       "D0416": [
@@ -2019,7 +1657,7 @@
       ]
      ],
      "worst_time": "2026-12-20T05:00:00-08:00",
-     "bay_peak_ft": 7.06,
+     "bay_peak_ft": 7.09,
      "bay_peak_time": "2026-12-20T05:30:00-08:00",
      "berm_up": true,
      "berm_may_leak": false,
@@ -2032,7 +1670,7 @@
      "stretches_reach_top_upper": 1,
      "wave_height_ft": [
       2.6,
-      5.0
+      5.1
      ],
      "wave_period_s": [
       15,
@@ -2047,7 +1685,7 @@
       {
        "point": "D0411",
        "near": "Chalcedony St",
-       "margin_ft": 1.6,
+       "margin_ft": 1.5,
        "over": false,
        "lon": -117.25865,
        "lat": 32.80052
@@ -2055,19 +1693,19 @@
      ],
      "stretches": {
       "D0402": [
-       4.7,
+       4.6,
        "2026-12-20T05:00:00-08:00"
       ],
       "D0403": [
-       8.2,
+       8.1,
        "2026-12-20T05:00:00-08:00"
       ],
       "D0404": [
-       11.4,
+       11.3,
        "2026-12-20T05:00:00-08:00"
       ],
       "D0405": [
-       15.6,
+       15.5,
        "2026-12-20T05:00:00-08:00"
       ],
       "D0406": [
@@ -2083,15 +1721,15 @@
        "2026-12-20T05:00:00-08:00"
       ],
       "D0409": [
-       41.8,
+       41.7,
        "2026-12-20T05:00:00-08:00"
       ],
       "D0410": [
-       48.7,
+       48.6,
        "2026-12-20T05:00:00-08:00"
       ],
       "D0411": [
-       1.6,
+       1.5,
        "2026-12-20T05:00:00-08:00"
       ],
       "D0412": [
@@ -2099,7 +1737,7 @@
        "2026-12-20T05:00:00-08:00"
       ],
       "D0413": [
-       41.4,
+       41.3,
        "2026-12-20T05:00:00-08:00"
       ],
       "D0414": [
@@ -2111,7 +1749,7 @@
        "2026-12-20T05:00:00-08:00"
       ],
       "D0416": [
-       10.0,
+       9.9,
        "2026-12-20T05:00:00-08:00"
       ],
       "D0417": [
@@ -2132,84 +1770,19 @@
      "risk_if_berm_fails": "Low",
      "cause": "none",
      "rain_ponding": false,
-     "rain_day_in": 0.0,
+     "rain_day_in": null,
      "rain_near_tide_in": 0.0,
      "rain_chance_pct": 0,
      "rain_hourly": [
-      [
-       "2026-12-17T10:00:00-08:00",
-       0.0,
-       0
-      ],
-      [
-       "2026-12-17T11:00:00-08:00",
-       0.0,
-       0
-      ],
-      [
-       "2026-12-17T12:00:00-08:00",
-       0.0,
-       0
-      ],
-      [
-       "2026-12-17T13:00:00-08:00",
-       0.0,
-       0
-      ],
-      [
-       "2026-12-17T14:00:00-08:00",
-       0.0,
-       0
-      ],
-      [
-       "2026-12-17T15:00:00-08:00",
-       0.0,
-       0
-      ],
-      [
-       "2026-12-17T16:00:00-08:00",
-       0.0,
-       0
-      ],
-      [
-       "2026-12-17T17:00:00-08:00",
-       0.0,
-       0
-      ],
-      [
-       "2026-12-17T18:00:00-08:00",
-       0.0,
-       0
-      ],
-      [
-       "2026-12-17T19:00:00-08:00",
-       0.0,
-       0
-      ],
-      [
-       "2026-12-17T20:00:00-08:00",
-       0.0,
-       0
-      ],
-      [
-       "2026-12-17T21:00:00-08:00",
-       0.0,
-       0
-      ],
-      [
-       "2026-12-17T22:00:00-08:00",
-       0.0,
-       0
-      ],
       [
        "2026-12-17T23:00:00-08:00",
        0.0,
        0
       ]
      ],
-     "worst_time": "2026-12-17T14:48:00-08:00",
-     "bay_peak_ft": 4.3,
-     "bay_peak_time": "2026-12-17T14:48:00-08:00",
+     "worst_time": "2026-12-17T23:54:00-08:00",
+     "bay_peak_ft": 3.6,
+     "bay_peak_time": "2026-12-17T23:54:00-08:00",
      "berm_up": true,
      "berm_may_leak": false,
      "berm_overtopped": false,
@@ -2359,7 +1932,7 @@
       ]
      ],
      "worst_time": "2026-12-18T04:06:00-08:00",
-     "bay_peak_ft": 5.96,
+     "bay_peak_ft": 6.0,
      "bay_peak_time": "2026-12-18T04:06:00-08:00",
      "berm_up": true,
      "berm_may_leak": false,
@@ -2510,7 +2083,7 @@
       ]
      ],
      "worst_time": "2026-12-19T04:48:00-08:00",
-     "bay_peak_ft": 6.5,
+     "bay_peak_ft": 6.54,
      "bay_peak_time": "2026-12-19T04:48:00-08:00",
      "berm_up": true,
      "berm_may_leak": false,
@@ -2661,7 +2234,7 @@
       ]
      ],
      "worst_time": "2026-12-20T05:30:00-08:00",
-     "bay_peak_ft": 7.06,
+     "bay_peak_ft": 7.09,
      "bay_peak_time": "2026-12-20T05:30:00-08:00",
      "berm_up": true,
      "berm_may_leak": false,
@@ -2694,14 +2267,6 @@
     "name": "La Jolla",
     "days": [
      {
-      "date": "2026-12-17",
-      "level": "Low",
-      "max_6h_in": 0.0,
-      "heaviest_from": "2026-12-17T10:00:00-08:00",
-      "total_in": 0.0,
-      "chance_pct": 0
-     },
-     {
       "date": "2026-12-18",
       "level": "Low",
       "max_6h_in": 0.0,
@@ -2724,6 +2289,14 @@
       "heaviest_from": "2026-12-20T23:00:00-08:00",
       "total_in": 0.0,
       "chance_pct": 32
+     },
+     {
+      "date": "2026-12-21",
+      "level": "Low",
+      "max_6h_in": 0.06,
+      "heaviest_from": "2026-12-21T04:00:00-08:00",
+      "total_in": 0.1,
+      "chance_pct": 76
      }
     ]
    },
@@ -2731,14 +2304,6 @@
     "name": "Pacific Beach",
     "days": [
      {
-      "date": "2026-12-17",
-      "level": "Low",
-      "max_6h_in": 0.0,
-      "heaviest_from": "2026-12-17T10:00:00-08:00",
-      "total_in": 0.0,
-      "chance_pct": 0
-     },
-     {
       "date": "2026-12-18",
       "level": "Low",
       "max_6h_in": 0.0,
@@ -2761,6 +2326,14 @@
       "heaviest_from": "2026-12-20T23:00:00-08:00",
       "total_in": 0.0,
       "chance_pct": 30
+     },
+     {
+      "date": "2026-12-21",
+      "level": "Low",
+      "max_6h_in": 0.06,
+      "heaviest_from": "2026-12-21T04:00:00-08:00",
+      "total_in": 0.09,
+      "chance_pct": 76
      }
     ]
    },
@@ -2768,14 +2341,6 @@
     "name": "Mission Beach",
     "days": [
      {
-      "date": "2026-12-17",
-      "level": "Low",
-      "max_6h_in": 0.0,
-      "heaviest_from": "2026-12-17T10:00:00-08:00",
-      "total_in": 0.0,
-      "chance_pct": 0
-     },
-     {
       "date": "2026-12-18",
       "level": "Low",
       "max_6h_in": 0.0,
@@ -2798,6 +2363,14 @@
       "heaviest_from": "2026-12-20T23:00:00-08:00",
       "total_in": 0.0,
       "chance_pct": 30
+     },
+     {
+      "date": "2026-12-21",
+      "level": "Low",
+      "max_6h_in": 0.07,
+      "heaviest_from": "2026-12-21T04:00:00-08:00",
+      "total_in": 0.1,
+      "chance_pct": 76
      }
     ]
    }
