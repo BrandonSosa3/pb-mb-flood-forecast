@@ -1,0 +1,42 @@
+[
+  {
+    "event": "Wind Advisory",
+    "severity": "Moderate",
+    "headline": "Wind Advisory issued December 21 at 1:24PM PST until December 22 at 4:00AM PST by NWS San Diego CA",
+    "onset": "2026-12-21T13:24:00-08:00",
+    "ends": "2026-12-22T04:00:00-08:00",
+    "expires": "2026-12-21T22:15:00-08:00",
+    "sent": "2026-12-21T13:24:00-08:00",
+    "description": "* WHAT...Northwest winds 10 to 20 mph with gusts to 35 mph expected.\nGusts to 45 mph near the coast.\n\n* WHERE...Orange County Coastal Areas, San Diego County Coastal\nAreas, and San Diego County Valleys.\n\n* WHEN...Until 4 AM PST Tuesday.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Minor\ntree damage possible."
+  },
+  {
+    "event": "Coastal Flood Advisory",
+    "severity": "Minor",
+    "headline": "Coastal Flood Advisory issued December 21 at 12:44PM PST until December 22 at 4:00AM PST by NWS San Diego CA",
+    "onset": "2026-12-21T12:44:00-08:00",
+    "ends": "2026-12-22T04:00:00-08:00",
+    "expires": "2026-12-21T22:15:00-08:00",
+    "sent": "2026-12-21T12:44:00-08:00",
+    "description": "* WHAT...For the High Surf Advisory, large breaking waves 5 to 9\nfeet with local sets to 10 feet. For the Coastal Flood Advisory\nuntil early Tuesday morning, minor to locally moderate coastal\nflooding expected due to high tides and elevated to high surf.\nFor the Coastal Flood Watch, increased impacts with likely\nrecord high tides which may lead to moderate to locally\nsignificant coastal flooding.\n\n* WHERE...San Diego County Coastal Areas.\n\n* WHEN...For the High Surf Advisory, until 2 PM PST Tuesday. For\nthe Coastal Flood Advisory, until 4 AM PST Tuesday. For the\nCoastal Flood Watch, from 4 AM PST Tuesday through Thursday\nafternoon.\n\n* IMPACTS...Numerous roads may be closed. Low lying property\nincluding homes, businesses, and some critical infrastructure\nmay be inundated. Some shoreline erosion may occur. Dangerous\nswimming and surfing conditions.\n\n* ADDITIONAL DETAILS...Surf briefly decreases this morning, but\na high tide around 7.5 feet MLLW this morning will continue\nthe minor coastal flood threat. Surf quickly increases again\nalong with strong onshore winds for Monday afternoon into\nTuesday morning. This, along with a further increase in tides,\nwill exacerbate the coastal flood threat Tuesday. By Tuesday,\ntides are expected to be approaching 8.0 ft MLLW. While surf\nwill be minimal Wed- Thu, tides over 8.0 ft MLLW are expected\nWednesday Dec 23 through Friday Dec 25, peaking Thu Dec 24.\nTide predictions have been corrected based on current trends."
+  },
+  {
+    "event": "High Surf Advisory",
+    "severity": "Minor",
+    "headline": "High Surf Advisory issued December 21 at 12:44PM PST until December 22 at 2:00PM PST by NWS San Diego CA",
+    "onset": "2026-12-21T12:44:00-08:00",
+    "ends": "2026-12-22T14:00:00-08:00",
+    "expires": "2026-12-21T22:15:00-08:00",
+    "sent": "2026-12-21T12:44:00-08:00",
+    "description": "* WHAT...For the High Surf Advisory, large breaking waves 5 to 9\nfeet with local sets to 10 feet. For the Coastal Flood Advisory\nuntil early Tuesday morning, minor to locally moderate coastal\nflooding expected due to high tides and elevated to high surf.\nFor the Coastal Flood Watch, increased impacts with likely\nrecord high tides which may lead to moderate to locally\nsignificant coastal flooding.\n\n* WHERE...San Diego County Coastal Areas.\n\n* WHEN...For the High Surf Advisory, until 2 PM PST Tuesday. For\nthe Coastal Flood Advisory, until 4 AM PST Tuesday. For the\nCoastal Flood Watch, from 4 AM PST Tuesday through Thursday\nafternoon.\n\n* IMPACTS...Numerous roads may be closed. Low lying property\nincluding homes, businesses, and some critical infrastructure\nmay be inundated. Some shoreline erosion may occur. Dangerous\nswimming and surfing conditions.\n\n* ADDITIONAL DETAILS...Surf briefly decreases this morning, but\na high tide around 7.5 feet MLLW this morning will continue\nthe minor coastal flood threat. Surf quickly increases again\nalong with strong onshore winds for Monday afternoon into\nTuesday morning. This, along with a further increase in tides,\nwill exacerbate the coastal flood threat Tuesday. By Tuesday,\ntides are expected to be approaching 8.0 ft MLLW. While surf\nwill be minimal Wed- Thu, tides over 8.0 ft MLLW are expected\nWednesday Dec 23 through Friday Dec 25, peaking Thu Dec 24.\nTide predictions have been corrected based on current trends."
+  },
+  {
+    "event": "Coastal Flood Watch",
+    "severity": "Moderate",
+    "headline": "Coastal Flood Watch issued December 21 at 12:44PM PST until December 24 at 3:00PM PST by NWS San Diego CA",
+    "onset": "2026-12-22T04:00:00-08:00",
+    "ends": "2026-12-24T15:00:00-08:00",
+    "expires": "2026-12-21T22:15:00-08:00",
+    "sent": "2026-12-21T12:44:00-08:00",
+    "description": "* WHAT...For the High Surf Advisory, large breaking waves 5 to 9\nfeet with local sets to 10 feet. For the Coastal Flood Advisory\nuntil early Tuesday morning, minor to locally moderate coastal\nflooding expected due to high tides and elevated to high surf.\nFor the Coastal Flood Watch, increased impacts with likely\nrecord high tides which may lead to moderate to locally\nsignificant coastal flooding.\n\n* WHERE...San Diego County Coastal Areas.\n\n* WHEN...For the High Surf Advisory, until 2 PM PST Tuesday. For\nthe Coastal Flood Advisory, until 4 AM PST Tuesday. For the\nCoastal Flood Watch, from 4 AM PST Tuesday through Thursday\nafternoon.\n\n* IMPACTS...Numerous roads may be closed. Low lying property\nincluding homes, businesses, and some critical infrastructure\nmay be inundated. Some shoreline erosion may occur. Dangerous\nswimming and surfing conditions.\n\n* ADDITIONAL DETAILS...Surf briefly decreases this morning, but\na high tide around 7.5 feet MLLW this morning will continue\nthe minor coastal flood threat. Surf quickly increases again\nalong with strong onshore winds for Monday afternoon into\nTuesday morning. This, along with a further increase in tides,\nwill exacerbate the coastal flood threat Tuesday. By Tuesday,\ntides are expected to be approaching 8.0 ft MLLW. While surf\nwill be minimal Wed- Thu, tides over 8.0 ft MLLW are expected\nWednesday Dec 23 through Friday Dec 25, peaking Thu Dec 24.\nTide predictions have been corrected based on current trends."
+  }
+]
