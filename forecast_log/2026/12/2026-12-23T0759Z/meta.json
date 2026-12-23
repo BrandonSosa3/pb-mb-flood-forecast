@@ -1,0 +1,72 @@
+{
+  "issued_at_utc": "2026-12-23T07:59:00+00:00",
+  "horizon_hours": 96.0,
+  "sources": {
+    "tides": "NOAA CO-OPS API (water_level + predictions, MLLW, feet, 6-min)",
+    "waves": {
+      "url": "https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/model/MOP_alongshore/D0000_<model>.nc",
+      "models": {
+        "forecast": "CDIP MOP driven by NOAA WaveWatch III",
+        "ecmwf_fc": "CDIP MOP driven by ECMWF wave model"
+      },
+      "model_issued_utc": {
+        "forecast": "2026-12-23T07:03:19Z",
+        "ecmwf_fc": "2026-12-23T03:25:15Z"
+      },
+      "points": "D0360-D0425"
+    },
+    "alerts": "https://api.weather.gov/alerts/active?zone=CAZ043",
+    "rain_areas": {
+      "forecast": {
+        "La Jolla": [
+          "https://api.weather.gov/gridpoints/SGX/54,19",
+          "https://api.weather.gov/gridpoints/SGX/54,20",
+          "https://api.weather.gov/gridpoints/SGX/54,21"
+        ],
+        "Pacific Beach": [
+          "https://api.weather.gov/gridpoints/SGX/54,18"
+        ],
+        "Mission Beach": [
+          "https://api.weather.gov/gridpoints/SGX/54,17"
+        ]
+      },
+      "rule": "wettest grid square each hour; rain split evenly over NWS spans"
+    },
+    "surf": "https://api.weather.gov/products/types/SRF/locations/SGX (zone CAZ043)"
+  },
+  "errors": {
+    "weather": "Traceback (most recent call last):\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/urllib3/connectionpool.py\", line 540, in _make_request\n    response = conn.getresponse()\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/urllib3/connection.py\", line 664, in getresponse\n    httplib_response = super().getresponse()\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/http/client.py\", line 1478, in getresponse\n    response.begin()\n    ~~~~~~~~~~~~~~^^\nTimeoutError: The read operation timed out\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/adapters.py\", line 696, in send\n    resp = conn.urlopen(\n        method=request.method,\n    ...<9 lines>...\n        chunked=chunked,\n    )\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/urllib3/connectionpool.py\", line 837, in urlopen\n    retries = retries.increment(\n        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]\n    )\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/urllib3/util/retry.py\", line 519, in increment\n    raise reraise(type(error), error, _stacktrace)\n          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nurllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='api.weather.gov', port=443): Read timed out. (read timeout=30)\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/pb-mb-flood-forecast/pb-mb-flood-forecast/pipeline/forecast_logger.py\", line 306, in attempt\n    return fn()\n  File \"/home/runner/work/pb-mb-flood-forecast/pb-mb-flood-forecast/pipeline/forecast_logger.py\", line 344, in <lambda>\n    weather = attempt(\"weather\", lambda: log_weather(now))\n                                         ~~~~~~~~~~~^^^^^\n  File \"/home/runner/work/pb-mb-flood-forecast/pb-mb-flood-forecast/pipeline/forecast_logger.py\", line 233, in log_weather\n    r = requests.get(NWS_OBS_URL, headers=HTTP_HEADERS, timeout=30,\n                     params={\"start\": (now - timedelta(days=2)).isoformat()})\nrequests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api.weather.gov', port=443): Read timed out. (read timeout=30)\n"
+  },
+  "tides": {
+    "9410230": {
+      "name": "La Jolla (Scripps Pier)",
+      "side": "ocean",
+      "last_observation_utc": "2026-12-23 07:54:00+00:00",
+      "latest_observed_ft": 3.222,
+      "extra_water_25h_ft": 0.834,
+      "peak_still_water_ft": 7.932,
+      "peak_time_utc": "2026-12-24 16:24:00+00:00"
+    },
+    "9410170": {
+      "name": "San Diego (Broadway Pier)",
+      "side": "san_diego_bay",
+      "last_observation_utc": "2026-12-23 07:54:00+00:00",
+      "latest_observed_ft": 3.483,
+      "extra_water_25h_ft": 0.947,
+      "peak_still_water_ft": 8.506,
+      "peak_time_utc": "2026-12-24 16:30:00+00:00"
+    },
+    "9410196": {
+      "name": "Mission Bay (Campland), predictions only",
+      "side": "mission_bay",
+      "extra_water_25h_ft": 0.834,
+      "extra_water_from": "9410230",
+      "peak_still_water_ft": 8.135,
+      "peak_time_utc": "2026-12-24 16:24:00+00:00"
+    }
+  },
+  "active_alerts": [
+    "Coastal Flood Warning",
+    "Coastal Flood Watch"
+  ]
+}
