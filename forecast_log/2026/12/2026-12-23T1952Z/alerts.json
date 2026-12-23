@@ -1,0 +1,22 @@
+[
+  {
+    "event": "Coastal Flood Warning",
+    "severity": "Severe",
+    "headline": "Coastal Flood Warning issued December 23 at 1:18AM PST until December 25 at 3:00PM PST by NWS San Diego CA",
+    "onset": "2026-12-23T01:18:00-08:00",
+    "ends": "2026-12-25T15:00:00-08:00",
+    "expires": "2026-12-23T09:30:00-08:00",
+    "sent": "2026-12-23T01:18:00-08:00",
+    "description": "* WHAT...Moderate to locally significant coastal flooding.\n\n* WHERE...San Diego County Coastal Areas and Orange County\nCoastal Areas.\n\n* WHEN...Until 3 PM PST Friday.\n\n* IMPACTS...Numerous roads may be closed. Low lying property\nincluding homes, businesses, and some critical infrastructure\nwill be inundated. Some shoreline erosion will occur.\n\n* ADDITIONAL DETAILS...While surf will be minimal through midweek,\ntides over 8.0 ft MLLW are expected Wednesday Dec 23 through\nFriday Dec 25, peaking Thu Dec 24 (and likely re-breaking the\nrecord high tide). Tide predictions have been corrected based on\ncurrent trends. Surf likely increases to 3-6 feet Friday and\nSaturday."
+  },
+  {
+    "event": "Coastal Flood Watch",
+    "severity": "Moderate",
+    "headline": "The Coastal Flood Watch has been replaced. Please see the latest information from NWS San Diego CA on this developing situation.",
+    "onset": "2026-12-22T04:00:00-08:00",
+    "ends": "2026-12-24T15:00:00-08:00",
+    "expires": "2026-12-22T00:15:27-08:00",
+    "sent": "2026-12-22T00:00:00-08:00",
+    "description": "The Coastal Flood Watch has been replaced. Please see the latest information from NWS San Diego CA on this developing situation."
+  }
+]
