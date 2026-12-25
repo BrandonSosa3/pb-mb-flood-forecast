@@ -1,0 +1,22 @@
+[
+  {
+    "event": "Coastal Flood Advisory",
+    "severity": "Minor",
+    "headline": "Coastal Flood Advisory issued December 25 at 1:03AM PST until December 27 at 2:00PM PST by NWS San Diego CA",
+    "onset": "2026-12-25T15:00:00-08:00",
+    "ends": "2026-12-27T14:00:00-08:00",
+    "expires": "2026-12-25T12:00:00-08:00",
+    "sent": "2026-12-25T01:03:00-08:00",
+    "description": "* WHAT...For the Coastal Flood Warning, moderate coastal flooding\nthis morning due to high tides 7.5-7.75 ft MLLW. For the Coastal\nFlood Advisory, minor coastal flooding expected due to tides\n6-6.5 ft MLLW and elevated to high surf.\n\n* WHERE...San Diego County Coastal Areas and Orange County\nCoastal Areas.\n\n* WHEN...For the Coastal Flood Warning, until 3 PM PST Friday.\nFor the Coastal Flood Advisory, from 3 PM Friday to 2 PM PST\nSunday.\n\n* IMPACTS...Roads may be closed. Low lying property including\nhomes, businesses, and some critical infrastructure may be\ninundated. Some shoreline erosion will occur.\n\n* ADDITIONAL DETAILS...High tide this morning will occur around 9\nAM. Surf will increase on tonight into Saturday with surf of 3-\n6 ft. Sets to 7 ft expected in San Diego County. Surf is\nexpected to increase further into Sunday, with surf up to 7 ft\nin Orange County and 8-9 ft in San Diego County."
+  },
+  {
+    "event": "Coastal Flood Warning",
+    "severity": "Severe",
+    "headline": "Coastal Flood Warning issued December 25 at 1:03AM PST until December 25 at 3:00PM PST by NWS San Diego CA",
+    "onset": "2026-12-25T01:03:00-08:00",
+    "ends": "2026-12-25T15:00:00-08:00",
+    "expires": "2026-12-25T12:00:00-08:00",
+    "sent": "2026-12-25T01:03:00-08:00",
+    "description": "* WHAT...For the Coastal Flood Warning, moderate coastal flooding\nthis morning due to high tides 7.5-7.75 ft MLLW. For the Coastal\nFlood Advisory, minor coastal flooding expected due to tides\n6-6.5 ft MLLW and elevated to high surf.\n\n* WHERE...San Diego County Coastal Areas and Orange County\nCoastal Areas.\n\n* WHEN...For the Coastal Flood Warning, until 3 PM PST Friday.\nFor the Coastal Flood Advisory, from 3 PM Friday to 2 PM PST\nSunday.\n\n* IMPACTS...Roads may be closed. Low lying property including\nhomes, businesses, and some critical infrastructure may be\ninundated. Some shoreline erosion will occur.\n\n* ADDITIONAL DETAILS...High tide this morning will occur around 9\nAM. Surf will increase on tonight into Saturday with surf of 3-\n6 ft. Sets to 7 ft expected in San Diego County. Surf is\nexpected to increase further into Sunday, with surf up to 7 ft\nin Orange County and 8-9 ft in San Diego County."
+  }
+]
