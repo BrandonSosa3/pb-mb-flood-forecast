@@ -1,0 +1,22 @@
+[
+  {
+    "event": "High Surf Advisory",
+    "severity": "Minor",
+    "headline": "High Surf Advisory issued December 25 at 12:18PM PST until December 31 at 4:00PM PST by NWS San Diego CA",
+    "onset": "2026-12-27T04:00:00-08:00",
+    "ends": "2026-12-31T16:00:00-08:00",
+    "expires": "2026-12-26T06:15:00-08:00",
+    "sent": "2026-12-25T12:18:00-08:00",
+    "description": "* WHAT...For the Coastal Flood Advisory, minor coastal flooding\nexpected due to tides 6-6.5 ft MLLW and elevated to high surf.\nFor the High Surf Advisory, large breaking waves of 4-8 ft, with\nsets up to 10 ft.\n\n* WHERE...San Diego County Coastal Areas.\n\n* WHEN...For the Coastal Flood Warning, until 3 PM PST this\nafternoon. For the Coastal Flood Advisory, until 2 PM PST\nSunday. For the High Surf Advisory, from 4 AM Sunday to 4 PM\nPST Thursday.\n\n* IMPACTS...Roads may be closed. Low lying property including\nhomes, businesses, and some critical infrastructure will be\ninundated. Some shoreline erosion will occur. Dangerous swimming\nand surfing conditions and localized beach erosion.\n\n* ADDITIONAL DETAILS...Surf will increase into Saturday with surf\nof 3-6 ft with sets to 7 ft. Surf is expected to increase\nfurther into Sunday when sets up to 8-9 ft are expected. A brief\ndecrease in surf is expected on Monday before surf increases\nagain for Tuesday through at least Thursday. Sets up to 10 ft\npossible during this time period."
+  },
+  {
+    "event": "Coastal Flood Advisory",
+    "severity": "Minor",
+    "headline": "Coastal Flood Advisory issued December 25 at 12:18PM PST until December 27 at 2:00PM PST by NWS San Diego CA",
+    "onset": "2026-12-25T15:00:00-08:00",
+    "ends": "2026-12-27T14:00:00-08:00",
+    "expires": "2026-12-26T06:15:00-08:00",
+    "sent": "2026-12-25T12:18:00-08:00",
+    "description": "* WHAT...For the Coastal Flood Advisory, minor coastal flooding\nexpected due to tides 6-6.5 ft MLLW and elevated to high surf.\nFor the High Surf Advisory, large breaking waves of 4-8 ft, with\nsets up to 10 ft.\n\n* WHERE...San Diego County Coastal Areas.\n\n* WHEN...For the Coastal Flood Warning, until 3 PM PST this\nafternoon. For the Coastal Flood Advisory, until 2 PM PST\nSunday. For the High Surf Advisory, from 4 AM Sunday to 4 PM\nPST Thursday.\n\n* IMPACTS...Roads may be closed. Low lying property including\nhomes, businesses, and some critical infrastructure will be\ninundated. Some shoreline erosion will occur. Dangerous swimming\nand surfing conditions and localized beach erosion.\n\n* ADDITIONAL DETAILS...Surf will increase into Saturday with surf\nof 3-6 ft with sets to 7 ft. Surf is expected to increase\nfurther into Sunday when sets up to 8-9 ft are expected. A brief\ndecrease in surf is expected on Monday before surf increases\nagain for Tuesday through at least Thursday. Sets up to 10 ft\npossible during this time period."
+  }
+]
