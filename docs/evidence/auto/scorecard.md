@@ -1,18 +1,18 @@
 # Automatic scorecard
 
-_Rewritten by `pipeline/auto_verify.py` on 2026-12-28 08:59 UTC. Do not edit by hand._
+_Rewritten by `pipeline/auto_verify.py` on 2026-12-28 23:44 UTC. Do not edit by hand._
 
 Every saved forecast is compared with what happened, using evidence collected automatically: measured rain and water level, City Get It Done flood reports, NWS storm reports and local news. Rules are in the script.
 
-**14 right · 38 close · 1 missed · 0 false alarms**, plus 70 coast days not scored (no reports either way). 5 rain scores rest on zero City reports (weak evidence).
+**15 right · 39 close · 1 missed · 0 false alarms**, plus 68 coast days not scored (no reports either way). 5 rain scores rest on zero City reports (weak evidence).
 
 | Day | What | We said | Observed | Result | Evidence |
 |---|---|---|---|---|---|
 | 2026-12-27 | Coast: Pacific Beach | Low | No reports | unverified (prelim.) | Mission Bay peaked at 6.6 ft. No flooding reported from Pacific Beach to the City, NWS or local news. |
-| 2026-12-27 | Coast: Mission Beach | Minor | No reports | unverified (prelim.) | Mission Bay peaked at 6.6 ft. No flooding reported from Mission Beach to the City, NWS or local news. |
+| 2026-12-27 | Coast: Mission Beach | Minor | Minor | right (prelim.) | Mission Bay peaked at 6.6 ft. 0 City flood reports in Mission Beach on a high-tide day, 1 news story. |
 | 2026-12-27 | Coast: Crown Point | Low | No reports | unverified (prelim.) | Mission Bay peaked at 6.6 ft. No flooding reported from Crown Point to the City, NWS or local news. |
 | 2026-12-26 | Coast: Pacific Beach | Minor | No reports | unverified (prelim.) | Mission Bay peaked at 7.3 ft. No flooding reported from Pacific Beach to the City, NWS or local news. |
-| 2026-12-26 | Coast: Mission Beach | Moderate | No reports | unverified (prelim.) | Mission Bay peaked at 7.3 ft. No flooding reported from Mission Beach to the City, NWS or local news. |
+| 2026-12-26 | Coast: Mission Beach | Moderate | Minor | close (prelim.) | Mission Bay peaked at 7.3 ft. 0 City flood reports in Mission Beach on a high-tide day, 1 news story. |
 | 2026-12-26 | Coast: Crown Point | Low | No reports | unverified (prelim.) | Mission Bay peaked at 7.3 ft. No flooding reported from Crown Point to the City, NWS or local news. |
 | 2026-12-25 | Coast: Pacific Beach | Minor | No reports | unverified | Mission Bay peaked at 8.0 ft. No flooding reported from Pacific Beach to the City, NWS or local news. |
 | 2026-12-25 | Coast: Mission Beach | Minor | No reports | unverified | Mission Bay peaked at 8.0 ft. No flooding reported from Mission Beach to the City, NWS or local news. |
