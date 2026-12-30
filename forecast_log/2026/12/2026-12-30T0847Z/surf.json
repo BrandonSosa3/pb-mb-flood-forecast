@@ -1,0 +1,15 @@
+{
+  "issued_utc": "2026-12-30T08:34:00+00:00",
+  "zone": "CAZ043",
+  "product_url": "https://api.weather.gov/products/86b2b097-624f-4d80-8942-45062d355041",
+  "days": [
+    {
+      "label": "Today",
+      "surf": "4 to 6 feet with sets to 8 feet. Local sets to 10 feet on exposed west-facing beaches."
+    },
+    {
+      "label": "Thursday",
+      "surf": "5 to 7 feet with sets to 9 feet. Sets to 11 feet in the morning, lowering slightly in the afternoon."
+    }
+  ]
+}

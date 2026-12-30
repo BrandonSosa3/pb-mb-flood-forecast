@@ -1,19 +1,25 @@
 # Automatic scorecard
 
-_Rewritten by `pipeline/auto_verify.py` on 2026-12-29 08:56 UTC. Do not edit by hand._
+_Rewritten by `pipeline/auto_verify.py` on 2026-12-30 08:48 UTC. Do not edit by hand._
 
 Every saved forecast is compared with what happened, using evidence collected automatically: measured rain and water level, City Get It Done flood reports, NWS storm reports and local news. Rules are in the script.
 
-**15 right · 40 close · 1 missed · 0 false alarms**, plus 70 coast days not scored (no reports either way). 5 rain scores rest on zero City reports (weak evidence).
+**17 right · 41 close · 1 missed · 0 false alarms**, plus 73 coast days not scored (no reports either way). 7 rain scores rest on zero City reports (weak evidence).
 
 | Day | What | We said | Observed | Result | Evidence |
 |---|---|---|---|---|---|
+| 2026-12-29 | Rain: Pacific Beach | Low | Low | right (prelim.) | 0.32 in of rain at San Diego airport (heaviest 6 hours 0.32 in). No flood reports from Pacific Beach to the City, NWS or local news. |
+| 2026-12-29 | Rain: Mission Beach | Low | Minor | close (prelim.) | 0.32 in of rain at San Diego airport (heaviest 6 hours 0.32 in). 0 City flood reports in Mission Beach, 1 news story. |
+| 2026-12-29 | Rain: La Jolla | Low | Low | right (prelim.) | 0.32 in of rain at San Diego airport (heaviest 6 hours 0.32 in). No flood reports from La Jolla to the City, NWS or local news. |
+| 2026-12-29 | Coast: Pacific Beach | Low | No reports | unverified (prelim.) | Mission Bay peaked at 5.4 ft. No flooding reported from Pacific Beach to the City, NWS or local news. |
+| 2026-12-29 | Coast: Mission Beach | Low | No reports | unverified (prelim.) | Mission Bay peaked at 5.4 ft. No flooding reported from Mission Beach to the City, NWS or local news. |
+| 2026-12-29 | Coast: Crown Point | Low | No reports | unverified (prelim.) | Mission Bay peaked at 5.4 ft. No flooding reported from Crown Point to the City, NWS or local news. |
 | 2026-12-28 | Coast: Pacific Beach | Low | No reports | unverified (prelim.) | Mission Bay peaked at 6.0 ft. No flooding reported from Pacific Beach to the City, NWS or local news. |
 | 2026-12-28 | Coast: Mission Beach | Low | Minor | close (prelim.) | Mission Bay peaked at 6.0 ft. 0 City flood reports in Mission Beach on a high-tide day, 1 news story. |
 | 2026-12-28 | Coast: Crown Point | Low | No reports | unverified (prelim.) | Mission Bay peaked at 6.0 ft. No flooding reported from Crown Point to the City, NWS or local news. |
-| 2026-12-27 | Coast: Pacific Beach | Low | No reports | unverified (prelim.) | Mission Bay peaked at 6.6 ft. No flooding reported from Pacific Beach to the City, NWS or local news. |
-| 2026-12-27 | Coast: Mission Beach | Minor | Minor | right (prelim.) | Mission Bay peaked at 6.6 ft. 0 City flood reports in Mission Beach on a high-tide day, 2 news stories. |
-| 2026-12-27 | Coast: Crown Point | Low | No reports | unverified (prelim.) | Mission Bay peaked at 6.6 ft. No flooding reported from Crown Point to the City, NWS or local news. |
+| 2026-12-27 | Coast: Pacific Beach | Low | No reports | unverified | Mission Bay peaked at 6.6 ft. No flooding reported from Pacific Beach to the City, NWS or local news. |
+| 2026-12-27 | Coast: Mission Beach | Minor | Minor | right | Mission Bay peaked at 6.6 ft. 0 City flood reports in Mission Beach on a high-tide day, 2 news stories. |
+| 2026-12-27 | Coast: Crown Point | Low | No reports | unverified | Mission Bay peaked at 6.6 ft. No flooding reported from Crown Point to the City, NWS or local news. |
 | 2026-12-26 | Coast: Pacific Beach | Minor | No reports | unverified | Mission Bay peaked at 7.3 ft. No flooding reported from Pacific Beach to the City, NWS or local news. |
 | 2026-12-26 | Coast: Mission Beach | Moderate | Minor | close | Mission Bay peaked at 7.3 ft. 0 City flood reports in Mission Beach on a high-tide day, 1 news story. |
 | 2026-12-26 | Coast: Crown Point | Low | No reports | unverified | Mission Bay peaked at 7.3 ft. No flooding reported from Crown Point to the City, NWS or local news. |
