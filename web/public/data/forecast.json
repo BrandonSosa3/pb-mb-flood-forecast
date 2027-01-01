@@ -1,18 +1,38 @@
 {
- "issued_at": "2027-01-01T00:59:00-08:00",
- "snapshot": "2027-01-01T0859Z",
- "built_at": "2027-01-01T09:01:43+00:00",
- "extra_water_ft": 1.163,
+ "issued_at": "2027-01-01T13:15:00-08:00",
+ "snapshot": "2027-01-01T2115Z",
+ "built_at": "2027-01-01T21:16:08+00:00",
+ "extra_water_ft": 1.351,
  "nws_alerts": [
   {
-   "event": "Flood Watch",
-   "severity": "Severe",
-   "headline": "Flood Watch issued January 1 at 12:59AM PST until January 2 at 2:00PM PST by NWS San Diego CA",
-   "onset": "2027-01-01T18:44:00-08:00",
-   "ends": "2027-01-02T14:00:00-08:00",
-   "expires": "2027-01-01T11:00:00-08:00",
-   "sent": "2027-01-01T00:59:00-08:00",
-   "description": "...Forecast flooding changed from Unknown to Minor severity for the\nfollowing rivers in California...\n\nSanta Margarita River At Santa Margarita river at Ysidora affecting\nSan Diego County Coastal Areas zone.\n\nFor the Santa Margarita River...including Santa Margarita river at\nYsidora...flooding is possible.\n\n* WHAT...Flooding is possible. The river is forecasted to peak at\n13.6 feet late this afternoon. Action Stage expected to be reached\nby 1 pm today, with minor flooding expected by this afternoon. The\nriver will fall back to action stage by Saturday morning.\n\n* WHERE...Santa Margarita River at Santa Margarita river at Ysidora.\n\n* WHEN...From this evening to Saturday afternoon.\n\n* IMPACTS...At 12.5 feet, Minor flood stage, 8,000 cfs. Vandegrift\nRoad has begun to flood downstream of the gage. Stuart Mesa Road\nclosures can be expected.\n\n* ADDITIONAL DETAILS...\n- At 12:15 AM PST Friday the stage was 8.1 feet.\n- Forecast...Flood stage may be reached this afternoon.\n- Flood stage is 12.5 feet. Minor Flood is forecast to be reached\nat 3 pm this afternoon. The Santa Margarita River is expected to\ndrop below action stage of 10.85 feet around 1 pm Saturday.\n- https://www.weather.gov/safety/flood"
+   "event": "Wind Advisory",
+   "severity": "Moderate",
+   "headline": "Wind Advisory issued January 1 at 2:23AM PST until January 1 at 8:00PM PST by NWS San Diego CA",
+   "onset": "2027-01-01T04:00:00-08:00",
+   "ends": "2027-01-01T20:00:00-08:00",
+   "expires": "2027-01-01T14:15:00-08:00",
+   "sent": "2027-01-01T02:23:00-08:00",
+   "description": "* WHAT...South winds 15 to 25 mph with gusts up to 45 mph expected.\n\n* WHERE...Orange County Coastal Areas, Orange County Inland Areas,\nand San Diego County Coastal Areas.\n\n* WHEN...Until 8 PM PST this evening.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.\n\n* ADDITIONAL DETAILS...Isolated gusts of 50-60 mph or more are\npossible in thunderstorms."
+  },
+  {
+   "event": "Coastal Flood Advisory",
+   "severity": "Minor",
+   "headline": "Coastal Flood Advisory issued January 1 at 1:07AM PST until January 2 at 10:00AM PST by NWS San Diego CA",
+   "onset": "2027-01-01T01:07:00-08:00",
+   "ends": "2027-01-02T10:00:00-08:00",
+   "expires": "2027-01-01T14:15:00-08:00",
+   "sent": "2027-01-01T01:07:00-08:00",
+   "description": "* WHAT...For the High Surf Advisory, large breaking waves of 5-\n8 ft, with sets of 10 to 12 ft. Highest surf in Orange County\non Friday and San Diego County on Saturday. For the Coastal\nFlood Advisory, minor coastal flooding expected with morning\nhigh tides.\n\n* WHERE...San Diego County Coastal Areas and Orange County\nCoastal Areas.\n\n* WHEN...For the Coastal Flood Advisory, until 10 AM PST\nSaturday. For the High Surf Advisory, until 4 PM PST Saturday.\n\n* IMPACTS...Flooding of lots, parks, and roads with only\nisolated road closures expected. Dangerous swimming and\nsurfing conditions and localized beach erosion.\n\n* ADDITIONAL DETAILS...Large swells of 10 to 14 feet from the\nsouthwest and northwest will arrive Friday into Saturday, with\nthe potential to produce surf 10 to 12 ft and very strong rip\ncurrents. The combination of surf and astronomical high tides\ncould produce coastal flooding this morning and Saturday morning."
+  },
+  {
+   "event": "High Surf Advisory",
+   "severity": "Minor",
+   "headline": "High Surf Advisory issued January 1 at 1:07AM PST until January 2 at 4:00PM PST by NWS San Diego CA",
+   "onset": "2027-01-01T01:07:00-08:00",
+   "ends": "2027-01-02T16:00:00-08:00",
+   "expires": "2027-01-01T14:15:00-08:00",
+   "sent": "2027-01-01T01:07:00-08:00",
+   "description": "* WHAT...For the High Surf Advisory, large breaking waves of 5-\n8 ft, with sets of 10 to 12 ft. Highest surf in Orange County\non Friday and San Diego County on Saturday. For the Coastal\nFlood Advisory, minor coastal flooding expected with morning\nhigh tides.\n\n* WHERE...San Diego County Coastal Areas and Orange County\nCoastal Areas.\n\n* WHEN...For the Coastal Flood Advisory, until 10 AM PST\nSaturday. For the High Surf Advisory, until 4 PM PST Saturday.\n\n* IMPACTS...Flooding of lots, parks, and roads with only\nisolated road closures expected. Dangerous swimming and\nsurfing conditions and localized beach erosion.\n\n* ADDITIONAL DETAILS...Large swells of 10 to 14 feet from the\nsouthwest and northwest will arrive Friday into Saturday, with\nthe potential to produce surf 10 to 12 ft and very strong rip\ncurrents. The combination of surf and astronomical high tides\ncould produce coastal flooding this morning and Saturday morning."
   },
   {
    "event": "Flood Watch",
@@ -23,46 +43,6 @@
    "expires": "2027-01-01T14:00:00-08:00",
    "sent": "2027-01-01T00:52:00-08:00",
    "description": "* WHAT...Flash flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...A portion of Southwest California, including the following\nareas, Coachella Valley, Riverside County Mountains, San Diego\nCounty Coastal Areas, San Diego County Deserts, San Diego County\nMountains, San Diego County Valleys and San Gorgonio Pass near\nBanning.\n\n* WHEN...Through Saturday morning.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nExtensive street flooding and flooding of creeks and rivers are\npossible. Area creeks and streams are running high and could flood\nwith more heavy rain.\n\n* ADDITIONAL DETAILS...\n- An Atmospheric River will bring widespread moderate to heavy rain\nto the region into tonight, tapering off Saturday morning.\nRainfall rates up to 1 inch per hour are possible for the\nmountains westward, locally as high as 1.5-2 inches per hour in\nthunderstorms and along the coastal slopes of the mountains. Max\nrates will be closer to 0.50 inch per hour in the deserts.\nAdditional rainfall of 2.5-4 inches is expected in the lower\nelevations, 3-5 inches in the mountains, and 0.50-2 inches in the\nmountains, highest near the passes and foothills.\n- https://www.weather.gov/safety/flood"
-  },
-  {
-   "event": "Flood Watch",
-   "severity": "Severe",
-   "headline": "Flood Watch issued December 31 at 4:38PM PST until January 3 at 6:44AM PST by NWS San Diego CA",
-   "onset": "2027-01-01T15:32:00-08:00",
-   "ends": "2027-01-03T06:44:00-08:00",
-   "expires": "2027-01-01T04:00:00-08:00",
-   "sent": "2026-12-31T16:38:00-08:00",
-   "description": "...The Flood Watch is extended for the following rivers in\nCalifornia...\n\nSan Diego River At Fashion Valley affecting San Diego County\nValleys and San Diego County Coastal Areas zones.\n\nFor the San Diego River...including Fashion Valley...flooding is\npossible.\n\n* WHAT...Flooding is possible with a peak at 12.8 feet Friday\nevening. Action stage will be reached Friday midday and minor\nflooding will reach  Friday afternoon. The river flooding falls\nback to action Sunday morning and below action Sunday afternoon.\n\n* WHERE...San Diego River at Fashion Valley.\n\n* WHEN...From Friday afternoon to Sunday morning.\n\n* IMPACTS...At 7.5 feet, Action stage. The first real impacts are\nseen on the San Diego River at this level. Low lying roads in and\naround Fashion Valley Mall begin to take on water. Avenida Del Rio\nis the first road to begin flooding. At 9.0 feet, More extensive\nlow lying road flooding begins in and around Fashion Valley\nincluding Fashion Valley Road. Parking structures in and around\nFashion Valley Mall can begin to take on water at the lowest\nlevels. At 10.0 feet, More extensive flooding begins at this level,\nmore than just low lying areas. Fashion Valley Mall parking garage\nis taking on water at the lower levels, with 1 to 2 feet of water\nin the garage. Water on the Town and Country hotel parking lot\nadjacent to the river and USGS gage. At 11.0 feet, The parking\ngarages in Fashion Valley Mall can have up to 3 feet of water on\nthe lowest levels. Water may begin to surround area hotels such as\nthe River Leaf Inn. The Mission Trolley Station on Ward Road may\nbegin to flood. Flooding begins on Camino De La Reina (under\nHighway 163). At 12.0 feet, Even more extensive road flooding\noccurs in and around Mission Valley. Qualcomm Way, Camino Del Este,\nWard Road, and Mission Gorge Rd flooded. Mission Trolley Station\nflooded and may close due to flowing water. I-5 on and off ramps\nflooded at the San Diego River and Pacific Highway. Mission Center\nRoad may begin flooding with debris on railings. Fashion Valley\nTrolley Station surrounded by water. 2 feet of water flowing over\nFashion Valley Road across gates. Old golf course has been flooded\nat this level.\n\n* ADDITIONAL DETAILS...\n- At 4:15 PM PST Thursday the stage was 3.2 feet.\n- Forecast...The river is expected to exceed minor flood stage by\nFriday morning and peak at 12.8 feet Friday night.\n- Flood stage is 10.0 feet.\n- https://www.weather.gov/safety/flood"
-  },
-  {
-   "event": "Wind Advisory",
-   "severity": "Moderate",
-   "headline": "Wind Advisory issued December 31 at 2:37PM PST until January 1 at 8:00PM PST by NWS San Diego CA",
-   "onset": "2027-01-01T04:00:00-08:00",
-   "ends": "2027-01-01T20:00:00-08:00",
-   "expires": "2027-01-01T05:00:00-08:00",
-   "sent": "2026-12-31T14:37:00-08:00",
-   "description": "* WHAT...South winds 20 to 30 mph with gusts up to 50 mph expected.\nIsolated gusts to 60 mph.\n\n* WHERE...Orange County Coastal Areas, Orange County Inland Areas,\nand San Diego County Coastal Areas.\n\n* WHEN...From 4 AM to 8 PM PST Friday.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result."
-  },
-  {
-   "event": "Coastal Flood Advisory",
-   "severity": "Minor",
-   "headline": "Coastal Flood Advisory issued December 31 at 1:50PM PST until January 2 at 10:00AM PST by NWS San Diego CA",
-   "onset": "2026-12-31T13:50:00-08:00",
-   "ends": "2027-01-02T10:00:00-08:00",
-   "expires": "2026-12-31T22:00:00-08:00",
-   "sent": "2026-12-31T13:50:00-08:00",
-   "description": "* WHAT...For the High Surf Advisory, large breaking waves of 5-8\nft, with sets of 10 to 14 ft. Highest surf in Orange County on\nFriday and San Diego County on Saturday. For the Coastal Flood\nAdvisory, minor coastal flooding expected with morning high\ntides.\n\n* WHERE...San Diego County Coastal Areas and Orange County\nCoastal Areas.\n\n* WHEN...For the Coastal Flood Advisory, until 10 AM PST\nSaturday. For the High Surf Advisory, until 4 PM PST Saturday.\n\n* IMPACTS...Flooding of lots, parks, and roads with only\nisolated road closures expected. Dangerous swimming and\nsurfing conditions and localized beach erosion.\n\n* ADDITIONAL DETAILS...Large swells of 10 to 14 feet from the\nsouthwest and northwest will arrive Friday into Saturday, with\nthe potential to produce surf 10 to 14 ft and very strong rip\ncurrents. The combination of surf and astronomical high tides\ncould produce coastal flooding Friday and Saturday mornings."
-  },
-  {
-   "event": "High Surf Advisory",
-   "severity": "Minor",
-   "headline": "High Surf Advisory issued December 31 at 1:50PM PST until January 2 at 4:00PM PST by NWS San Diego CA",
-   "onset": "2026-12-31T13:50:00-08:00",
-   "ends": "2027-01-02T16:00:00-08:00",
-   "expires": "2026-12-31T22:00:00-08:00",
-   "sent": "2026-12-31T13:50:00-08:00",
-   "description": "* WHAT...For the High Surf Advisory, large breaking waves of 5-8\nft, with sets of 10 to 14 ft. Highest surf in Orange County on\nFriday and San Diego County on Saturday. For the Coastal Flood\nAdvisory, minor coastal flooding expected with morning high\ntides.\n\n* WHERE...San Diego County Coastal Areas and Orange County\nCoastal Areas.\n\n* WHEN...For the Coastal Flood Advisory, until 10 AM PST\nSaturday. For the High Surf Advisory, until 4 PM PST Saturday.\n\n* IMPACTS...Flooding of lots, parks, and roads with only\nisolated road closures expected. Dangerous swimming and\nsurfing conditions and localized beach erosion.\n\n* ADDITIONAL DETAILS...Large swells of 10 to 14 feet from the\nsouthwest and northwest will arrive Friday into Saturday, with\nthe potential to produce surf 10 to 14 ft and very strong rip\ncurrents. The combination of surf and astronomical high tides\ncould produce coastal flooding Friday and Saturday mornings."
   },
   {
    "event": "Coastal Flood Advisory",
@@ -86,80 +66,15 @@
    "days": [
     {
      "date": "2027-01-01",
-     "risk": "Moderate",
-     "could_reach": "Moderate",
-     "risk_if_berm_fails": "Moderate",
-     "cause": "ocean",
-     "rain_ponding": true,
-     "rain_day_in": 2.26,
-     "rain_near_tide_in": 0.49,
+     "risk": "Low",
+     "could_reach": "Low",
+     "risk_if_berm_fails": "Low",
+     "cause": "none",
+     "rain_ponding": false,
+     "rain_day_in": 1.03,
+     "rain_near_tide_in": 0.63,
      "rain_chance_pct": 100,
      "rain_hourly": [
-      [
-       "2027-01-01T00:00:00-08:00",
-       0.025,
-       88
-      ],
-      [
-       "2027-01-01T01:00:00-08:00",
-       0.025,
-       88
-      ],
-      [
-       "2027-01-01T02:00:00-08:00",
-       0.025,
-       88
-      ],
-      [
-       "2027-01-01T03:00:00-08:00",
-       0.025,
-       88
-      ],
-      [
-       "2027-01-01T04:00:00-08:00",
-       0.11,
-       99
-      ],
-      [
-       "2027-01-01T05:00:00-08:00",
-       0.11,
-       99
-      ],
-      [
-       "2027-01-01T06:00:00-08:00",
-       0.11,
-       99
-      ],
-      [
-       "2027-01-01T07:00:00-08:00",
-       0.11,
-       99
-      ],
-      [
-       "2027-01-01T08:00:00-08:00",
-       0.11,
-       99
-      ],
-      [
-       "2027-01-01T09:00:00-08:00",
-       0.11,
-       99
-      ],
-      [
-       "2027-01-01T10:00:00-08:00",
-       0.148,
-       100
-      ],
-      [
-       "2027-01-01T11:00:00-08:00",
-       0.148,
-       100
-      ],
-      [
-       "2027-01-01T12:00:00-08:00",
-       0.148,
-       100
-      ],
       [
        "2027-01-01T13:00:00-08:00",
        0.148,
@@ -177,244 +92,219 @@
       ],
       [
        "2027-01-01T16:00:00-08:00",
-       0.087,
+       0.08,
        100
       ],
       [
        "2027-01-01T17:00:00-08:00",
-       0.087,
+       0.08,
        100
       ],
       [
        "2027-01-01T18:00:00-08:00",
-       0.087,
+       0.08,
        100
       ],
       [
        "2027-01-01T19:00:00-08:00",
-       0.087,
+       0.08,
        100
       ],
       [
        "2027-01-01T20:00:00-08:00",
-       0.087,
+       0.08,
        100
       ],
       [
        "2027-01-01T21:00:00-08:00",
-       0.087,
+       0.08,
        100
       ],
       [
        "2027-01-01T22:00:00-08:00",
-       0.047,
-       97
+       0.053,
+       99
       ],
       [
        "2027-01-01T23:00:00-08:00",
-       0.047,
-       97
+       0.053,
+       99
       ]
      ],
-     "worst_time": "2027-01-01T05:00:00-08:00",
-     "bay_peak_ft": 6.44,
-     "bay_peak_time": "2027-01-01T04:24:00-08:00",
+     "worst_time": "2027-01-01T18:00:00-08:00",
+     "bay_peak_ft": 4.21,
+     "bay_peak_time": "2027-01-01T18:00:00-08:00",
      "berm_up": true,
      "berm_may_leak": false,
      "berm_overtopped": false,
-     "properties_below_water": 240,
+     "properties_below_water": 0,
      "properties_reached": 0,
      "properties_if_berm_fails": 0,
-     "stretches_reach_top": 7,
+     "stretches_reach_top": 0,
      "stretches_over": 0,
-     "stretches_reach_top_upper": 7,
+     "stretches_reach_top_upper": 0,
      "wave_height_ft": [
       6.8,
-      9.6
+      8.9
      ],
      "wave_period_s": [
       14,
       17
      ],
      "surf_ft": [
-      12,
-      12
+      11,
+      11
      ],
-     "nws_surf": null,
-     "places_to_watch": [
-      {
-       "point": "D0395",
-       "near": "San Rafael Pl",
-       "margin_ft": 1.1,
-       "over": false,
-       "lon": -117.25444,
-       "lat": 32.78753
-      },
-      {
-       "point": "D0396",
-       "near": "Santa Rita Pl",
-       "margin_ft": 1.2,
-       "over": false,
-       "lon": -117.25475,
-       "lat": 32.78901
-      },
-      {
-       "point": "D0371",
-       "near": "San Fernando Pl",
-       "margin_ft": 1.7,
-       "over": false,
-       "lon": -117.25254,
-       "lat": 32.76675
-      }
-     ],
+     "nws_surf": "7 to 9 feet with sets to 12 feet",
+     "places_to_watch": [],
      "stretches": {
       "D0365": [
-       6.3,
-       "2027-01-01T04:00:00-08:00"
+       8.4,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0366": [
-       2.3,
-       "2027-01-01T04:00:00-08:00"
+       4.4,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0367": [
-       3.6,
-       "2027-01-01T04:00:00-08:00"
+       5.6,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0368": [
-       3.3,
-       "2027-01-01T04:00:00-08:00"
+       5.3,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0369": [
-       4.0,
-       "2027-01-01T04:00:00-08:00"
+       5.8,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0370": [
-       2.3,
-       "2027-01-01T04:00:00-08:00"
+       4.3,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0371": [
-       1.7,
-       "2027-01-01T04:00:00-08:00"
+       3.5,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0372": [
-       1.9,
-       "2027-01-01T05:00:00-08:00"
+       3.6,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0373": [
-       3.7,
-       "2027-01-01T04:00:00-08:00"
+       5.7,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0374": [
-       2.8,
-       "2027-01-01T04:00:00-08:00"
+       4.6,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0375": [
-       2.2,
-       "2027-01-01T05:00:00-08:00"
+       3.9,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0376": [
-       5.0,
-       "2027-01-01T04:00:00-08:00"
+       7.0,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0377": [
-       1.8,
-       "2027-01-01T05:00:00-08:00"
+       3.5,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0378": [
-       3.1,
-       "2027-01-01T04:00:00-08:00"
+       5.0,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0379": [
-       3.4,
-       "2027-01-01T04:00:00-08:00"
+       5.3,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0380": [
-       3.0,
-       "2027-01-01T04:00:00-08:00"
+       5.0,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0381": [
-       1.9,
-       "2027-01-01T04:00:00-08:00"
+       3.9,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0382": [
-       2.2,
-       "2027-01-01T04:00:00-08:00"
+       4.2,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0383": [
-       3.7,
-       "2027-01-01T04:00:00-08:00"
+       5.5,
+       "2027-01-01T17:00:00-08:00"
       ],
       "D0384": [
-       4.2,
-       "2027-01-01T05:00:00-08:00"
+       6.0,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0385": [
-       3.5,
-       "2027-01-01T04:00:00-08:00"
+       5.6,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0386": [
-       1.7,
-       "2027-01-01T05:00:00-08:00"
+       3.5,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0387": [
-       2.2,
-       "2027-01-01T04:00:00-08:00"
+       4.2,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0388": [
-       2.7,
-       "2027-01-01T04:00:00-08:00"
+       4.6,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0389": [
-       3.8,
-       "2027-01-01T04:00:00-08:00"
+       5.6,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0390": [
-       3.8,
-       "2027-01-01T04:00:00-08:00"
+       5.9,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0391": [
-       3.9,
-       "2027-01-01T05:00:00-08:00"
+       5.7,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0392": [
-       3.5,
-       "2027-01-01T05:00:00-08:00"
+       5.3,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0393": [
-       2.7,
-       "2027-01-01T04:00:00-08:00"
+       4.7,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0394": [
-       2.6,
-       "2027-01-01T05:00:00-08:00"
+       4.3,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0395": [
-       1.1,
-       "2027-01-01T05:00:00-08:00"
+       2.8,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0396": [
-       1.2,
-       "2027-01-01T04:00:00-08:00"
+       3.2,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0397": [
-       2.0,
-       "2027-01-01T04:00:00-08:00"
+       4.0,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0398": [
-       3.8,
-       "2027-01-01T04:00:00-08:00"
+       5.8,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0399": [
-       6.8,
-       "2027-01-01T04:00:00-08:00"
+       8.8,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0400": [
-       4.3,
-       "2027-01-01T04:00:00-08:00"
+       6.1,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0401": [
-       3.3,
-       "2027-01-01T04:00:00-08:00"
+       5.3,
+       "2027-01-01T18:00:00-08:00"
       ]
      }
     },
@@ -425,156 +315,156 @@
      "risk_if_berm_fails": "Moderate",
      "cause": "ocean",
      "rain_ponding": false,
-     "rain_day_in": 0.43,
-     "rain_near_tide_in": 0.16,
-     "rain_chance_pct": 97,
+     "rain_day_in": 0.32,
+     "rain_near_tide_in": 0.12,
+     "rain_chance_pct": 99,
      "rain_hourly": [
       [
        "2027-01-02T00:00:00-08:00",
-       0.047,
-       97
+       0.053,
+       99
       ],
       [
        "2027-01-02T01:00:00-08:00",
-       0.047,
-       97
+       0.053,
+       99
       ],
       [
        "2027-01-02T02:00:00-08:00",
-       0.047,
-       97
+       0.053,
+       99
       ],
       [
        "2027-01-02T03:00:00-08:00",
-       0.047,
-       97
+       0.053,
+       99
       ],
       [
        "2027-01-02T04:00:00-08:00",
-       0.023,
-       94
+       0.013,
+       75
       ],
       [
        "2027-01-02T05:00:00-08:00",
-       0.023,
-       94
+       0.013,
+       75
       ],
       [
        "2027-01-02T06:00:00-08:00",
-       0.023,
-       94
+       0.013,
+       75
       ],
       [
        "2027-01-02T07:00:00-08:00",
-       0.023,
-       94
+       0.013,
+       75
       ],
       [
        "2027-01-02T08:00:00-08:00",
-       0.023,
-       94
+       0.013,
+       75
       ],
       [
        "2027-01-02T09:00:00-08:00",
-       0.023,
-       94
+       0.013,
+       75
       ],
       [
        "2027-01-02T10:00:00-08:00",
-       0.017,
-       48
+       0.005,
+       52
       ],
       [
        "2027-01-02T11:00:00-08:00",
-       0.017,
-       48
+       0.005,
+       52
       ],
       [
        "2027-01-02T12:00:00-08:00",
-       0.017,
-       48
+       0.005,
+       52
       ],
       [
        "2027-01-02T13:00:00-08:00",
-       0.017,
-       48
+       0.005,
+       52
       ],
       [
        "2027-01-02T14:00:00-08:00",
-       0.017,
-       48
+       0.005,
+       52
       ],
       [
        "2027-01-02T15:00:00-08:00",
-       0.017,
-       48
+       0.005,
+       52
       ],
       [
        "2027-01-02T16:00:00-08:00",
        0.0,
-       10
+       13
       ],
       [
        "2027-01-02T17:00:00-08:00",
        0.0,
-       10
+       13
       ],
       [
        "2027-01-02T18:00:00-08:00",
        0.0,
-       10
+       13
       ],
       [
        "2027-01-02T19:00:00-08:00",
        0.0,
-       10
+       13
       ],
       [
        "2027-01-02T20:00:00-08:00",
        0.0,
-       10
+       13
       ],
       [
        "2027-01-02T21:00:00-08:00",
        0.0,
-       10
+       13
       ],
       [
        "2027-01-02T22:00:00-08:00",
        0.0,
-       7
+       8
       ],
       [
        "2027-01-02T23:00:00-08:00",
        0.0,
-       7
+       8
       ]
      ],
-     "worst_time": "2027-01-02T05:00:00-08:00",
-     "bay_peak_ft": 6.68,
+     "worst_time": "2027-01-02T06:00:00-08:00",
+     "bay_peak_ft": 6.86,
      "bay_peak_time": "2027-01-02T05:12:00-08:00",
      "berm_up": true,
      "berm_may_leak": false,
      "berm_overtopped": false,
-     "properties_below_water": 365,
+     "properties_below_water": 472,
      "properties_reached": 0,
      "properties_if_berm_fails": 0,
-     "stretches_reach_top": 15,
+     "stretches_reach_top": 14,
      "stretches_over": 1,
-     "stretches_reach_top_upper": 15,
+     "stretches_reach_top_upper": 14,
      "wave_height_ft": [
-      7.6,
-      12.5
+      6.9,
+      11.4
      ],
      "wave_period_s": [
       8,
       17
      ],
      "surf_ft": [
-      14,
-      15
+      12,
+      13
      ],
-     "nws_surf": "7 to 11 feet with sets to 14 feet",
+     "nws_surf": "7 to 11 feet with local sets to 14 feet",
      "places_to_watch": [
       {
        "point": "D0395",
@@ -585,20 +475,20 @@
        "lat": 32.78753
       },
       {
-       "point": "D0396",
-       "near": "Santa Rita Pl",
-       "margin_ft": 0.6,
-       "over": false,
-       "lon": -117.25475,
-       "lat": 32.78901
-      },
-      {
        "point": "D0386",
        "near": "San Juan Pl",
-       "margin_ft": 0.7,
+       "margin_ft": 0.6,
        "over": false,
        "lon": -117.25331,
        "lat": 32.77964
+      },
+      {
+       "point": "D0372",
+       "near": "San Fernando Pl",
+       "margin_ft": 0.7,
+       "over": false,
+       "lon": -117.25258,
+       "lat": 32.76744
       }
      ],
      "stretches": {
@@ -611,7 +501,7 @@
        "2027-01-02T04:00:00-08:00"
       ],
       "D0367": [
-       3.2,
+       3.3,
        "2027-01-02T04:00:00-08:00"
       ],
       "D0368": [
@@ -619,135 +509,135 @@
        "2027-01-02T04:00:00-08:00"
       ],
       "D0369": [
-       3.3,
+       3.4,
        "2027-01-02T04:00:00-08:00"
       ],
       "D0370": [
-       1.5,
+       1.6,
        "2027-01-02T04:00:00-08:00"
       ],
       "D0371": [
-       0.9,
+       1.0,
        "2027-01-02T04:00:00-08:00"
       ],
       "D0372": [
        0.7,
-       "2027-01-02T05:00:00-08:00"
+       "2027-01-02T06:00:00-08:00"
       ],
       "D0373": [
-       2.8,
+       3.0,
        "2027-01-02T04:00:00-08:00"
       ],
       "D0374": [
-       2.0,
-       "2027-01-02T04:00:00-08:00"
-      ],
-      "D0375": [
-       1.4,
-       "2027-01-02T04:00:00-08:00"
-      ],
-      "D0376": [
-       4.1,
-       "2027-01-02T04:00:00-08:00"
-      ],
-      "D0377": [
-       1.0,
-       "2027-01-02T04:00:00-08:00"
-      ],
-      "D0378": [
-       4.1,
-       "2027-01-02T02:00:00-08:00"
-      ],
-      "D0379": [
-       2.5,
-       "2027-01-02T04:00:00-08:00"
-      ],
-      "D0380": [
        2.1,
        "2027-01-02T04:00:00-08:00"
       ],
+      "D0375": [
+       1.6,
+       "2027-01-02T04:00:00-08:00"
+      ],
+      "D0376": [
+       4.3,
+       "2027-01-02T04:00:00-08:00"
+      ],
+      "D0377": [
+       1.1,
+       "2027-01-02T04:00:00-08:00"
+      ],
+      "D0378": [
+       2.3,
+       "2027-01-02T04:00:00-08:00"
+      ],
+      "D0379": [
+       2.6,
+       "2027-01-02T04:00:00-08:00"
+      ],
+      "D0380": [
+       2.2,
+       "2027-01-02T04:00:00-08:00"
+      ],
       "D0381": [
-       1.0,
+       1.1,
        "2027-01-02T04:00:00-08:00"
       ],
       "D0382": [
-       3.2,
-       "2027-01-02T01:00:00-08:00"
-      ],
-      "D0383": [
-       4.8,
-       "2027-01-02T01:00:00-08:00"
-      ],
-      "D0384": [
-       3.5,
-       "2027-01-02T04:00:00-08:00"
-      ],
-      "D0385": [
-       2.8,
-       "2027-01-02T05:00:00-08:00"
-      ],
-      "D0386": [
-       0.7,
-       "2027-01-02T05:00:00-08:00"
-      ],
-      "D0387": [
        1.4,
        "2027-01-02T04:00:00-08:00"
       ],
-      "D0388": [
-       1.9,
-       "2027-01-02T04:00:00-08:00"
-      ],
-      "D0389": [
-       3.0,
-       "2027-01-02T04:00:00-08:00"
-      ],
-      "D0390": [
-       3.0,
-       "2027-01-02T04:00:00-08:00"
-      ],
-      "D0391": [
+      "D0383": [
        2.9,
-       "2027-01-02T05:00:00-08:00"
-      ],
-      "D0392": [
-       2.5,
-       "2027-01-02T05:00:00-08:00"
-      ],
-      "D0393": [
-       1.9,
-       "2027-01-02T05:00:00-08:00"
-      ],
-      "D0394": [
-       1.5,
-       "2027-01-02T05:00:00-08:00"
-      ],
-      "D0395": [
-       -0.1,
-       "2027-01-02T05:00:00-08:00"
-      ],
-      "D0396": [
-       0.6,
        "2027-01-02T04:00:00-08:00"
       ],
-      "D0397": [
-       1.5,
+      "D0384": [
+       3.6,
        "2027-01-02T04:00:00-08:00"
       ],
-      "D0398": [
+      "D0385": [
        3.2,
        "2027-01-02T04:00:00-08:00"
       ],
-      "D0399": [
-       6.2,
+      "D0386": [
+       0.6,
+       "2027-01-02T06:00:00-08:00"
+      ],
+      "D0387": [
+       1.5,
        "2027-01-02T04:00:00-08:00"
       ],
-      "D0400": [
+      "D0388": [
+       2.0,
+       "2027-01-02T04:00:00-08:00"
+      ],
+      "D0389": [
+       2.6,
+       "2027-01-02T06:00:00-08:00"
+      ],
+      "D0390": [
+       2.7,
+       "2027-01-02T06:00:00-08:00"
+      ],
+      "D0391": [
+       2.9,
+       "2027-01-02T06:00:00-08:00"
+      ],
+      "D0392": [
+       2.5,
+       "2027-01-02T06:00:00-08:00"
+      ],
+      "D0393": [
+       1.9,
+       "2027-01-02T06:00:00-08:00"
+      ],
+      "D0394": [
+       1.5,
+       "2027-01-02T06:00:00-08:00"
+      ],
+      "D0395": [
+       -0.1,
+       "2027-01-02T06:00:00-08:00"
+      ],
+      "D0396": [
+       0.8,
+       "2027-01-02T04:00:00-08:00"
+      ],
+      "D0397": [
+       1.7,
+       "2027-01-02T04:00:00-08:00"
+      ],
+      "D0398": [
        3.4,
        "2027-01-02T04:00:00-08:00"
       ],
+      "D0399": [
+       6.4,
+       "2027-01-02T04:00:00-08:00"
+      ],
+      "D0400": [
+       3.6,
+       "2027-01-02T04:00:00-08:00"
+      ],
       "D0401": [
-       2.4,
+       2.5,
        "2027-01-02T04:00:00-08:00"
       ]
      }
@@ -759,29 +649,29 @@
      "risk_if_berm_fails": "Moderate",
      "cause": "ocean",
      "rain_ponding": false,
-     "rain_day_in": 0.03,
+     "rain_day_in": 0.01,
      "rain_near_tide_in": 0.0,
-     "rain_chance_pct": 56,
+     "rain_chance_pct": 65,
      "rain_hourly": [
       [
        "2027-01-03T00:00:00-08:00",
        0.0,
-       7
+       8
       ],
       [
        "2027-01-03T01:00:00-08:00",
        0.0,
-       7
+       8
       ],
       [
        "2027-01-03T02:00:00-08:00",
        0.0,
-       7
+       8
       ],
       [
        "2027-01-03T03:00:00-08:00",
        0.0,
-       7
+       8
       ],
       [
        "2027-01-03T04:00:00-08:00",
@@ -816,89 +706,89 @@
       [
        "2027-01-03T10:00:00-08:00",
        0.0,
-       20
+       18
       ],
       [
        "2027-01-03T11:00:00-08:00",
        0.0,
-       20
+       18
       ],
       [
        "2027-01-03T12:00:00-08:00",
        0.0,
-       20
+       18
       ],
       [
        "2027-01-03T13:00:00-08:00",
        0.0,
-       20
+       18
       ],
       [
        "2027-01-03T14:00:00-08:00",
        0.0,
-       20
+       18
       ],
       [
        "2027-01-03T15:00:00-08:00",
        0.0,
-       20
+       18
       ],
       [
        "2027-01-03T16:00:00-08:00",
-       0.003,
-       35
+       0.0,
+       30
       ],
       [
        "2027-01-03T17:00:00-08:00",
-       0.003,
-       35
+       0.0,
+       30
       ],
       [
        "2027-01-03T18:00:00-08:00",
-       0.003,
-       35
+       0.0,
+       30
       ],
       [
        "2027-01-03T19:00:00-08:00",
-       0.003,
-       35
+       0.0,
+       30
       ],
       [
        "2027-01-03T20:00:00-08:00",
-       0.003,
-       35
+       0.0,
+       30
       ],
       [
        "2027-01-03T21:00:00-08:00",
-       0.003,
-       35
+       0.0,
+       30
       ],
       [
        "2027-01-03T22:00:00-08:00",
-       0.008,
-       56
+       0.007,
+       65
       ],
       [
        "2027-01-03T23:00:00-08:00",
-       0.008,
-       56
+       0.007,
+       65
       ]
      ],
      "worst_time": "2027-01-03T06:00:00-08:00",
-     "bay_peak_ft": 6.88,
+     "bay_peak_ft": 7.07,
      "bay_peak_time": "2027-01-03T05:54:00-08:00",
      "berm_up": true,
      "berm_may_leak": false,
      "berm_overtopped": false,
-     "properties_below_water": 472,
+     "properties_below_water": 585,
      "properties_reached": 0,
      "properties_if_berm_fails": 0,
-     "stretches_reach_top": 6,
+     "stretches_reach_top": 7,
      "stretches_over": 0,
-     "stretches_reach_top_upper": 6,
+     "stretches_reach_top_upper": 7,
      "wave_height_ft": [
       3.6,
-      10.0
+      9.2
      ],
      "wave_period_s": [
       9,
@@ -906,7 +796,7 @@
      ],
      "surf_ft": [
       11,
-      12
+      11
      ],
      "nws_surf": null,
      "places_to_watch": [
@@ -921,31 +811,31 @@
       {
        "point": "D0396",
        "near": "Santa Rita Pl",
-       "margin_ft": 1.5,
+       "margin_ft": 1.4,
        "over": false,
        "lon": -117.25475,
        "lat": 32.78901
       },
       {
-       "point": "D0371",
-       "near": "San Fernando Pl",
-       "margin_ft": 1.7,
+       "point": "D0377",
+       "near": "Ventura Pl",
+       "margin_ft": 1.6,
        "over": false,
-       "lon": -117.25254,
-       "lat": 32.76675
+       "lon": -117.25294,
+       "lat": 32.77151
       }
      ],
      "stretches": {
       "D0365": [
-       6.3,
+       6.2,
        "2027-01-03T06:00:00-08:00"
       ],
       "D0366": [
-       2.3,
+       2.2,
        "2027-01-03T06:00:00-08:00"
       ],
       "D0367": [
-       4.1,
+       4.2,
        "2027-01-03T06:00:00-08:00"
       ],
       "D0368": [
@@ -957,7 +847,7 @@
        "2027-01-03T06:00:00-08:00"
       ],
       "D0370": [
-       2.3,
+       2.2,
        "2027-01-03T06:00:00-08:00"
       ],
       "D0371": [
@@ -965,7 +855,7 @@
        "2027-01-03T06:00:00-08:00"
       ],
       "D0372": [
-       2.1,
+       1.8,
        "2027-01-03T05:00:00-08:00"
       ],
       "D0373": [
@@ -977,39 +867,39 @@
        "2027-01-03T06:00:00-08:00"
       ],
       "D0375": [
-       3.1,
+       3.0,
        "2027-01-03T06:00:00-08:00"
       ],
       "D0376": [
-       5.0,
-       "2027-01-03T05:00:00-08:00"
+       5.1,
+       "2027-01-03T06:00:00-08:00"
       ],
       "D0377": [
-       1.9,
+       1.6,
        "2027-01-03T05:00:00-08:00"
       ],
       "D0378": [
-       3.4,
-       "2027-01-03T06:00:00-08:00"
-      ],
-      "D0379": [
-       3.8,
-       "2027-01-03T06:00:00-08:00"
-      ],
-      "D0380": [
-       3.1,
-       "2027-01-03T05:00:00-08:00"
-      ],
-      "D0381": [
-       1.9,
-       "2027-01-03T06:00:00-08:00"
-      ],
-      "D0382": [
        3.3,
        "2027-01-03T06:00:00-08:00"
       ],
+      "D0379": [
+       3.7,
+       "2027-01-03T06:00:00-08:00"
+      ],
+      "D0380": [
+       2.9,
+       "2027-01-03T06:00:00-08:00"
+      ],
+      "D0381": [
+       1.8,
+       "2027-01-03T06:00:00-08:00"
+      ],
+      "D0382": [
+       2.6,
+       "2027-01-03T06:00:00-08:00"
+      ],
       "D0383": [
-       3.9,
+       3.8,
        "2027-01-03T06:00:00-08:00"
       ],
       "D0384": [
@@ -1021,39 +911,39 @@
        "2027-01-03T06:00:00-08:00"
       ],
       "D0386": [
-       2.0,
+       1.7,
        "2027-01-03T05:00:00-08:00"
       ],
       "D0387": [
-       2.3,
-       "2027-01-03T05:00:00-08:00"
+       2.2,
+       "2027-01-03T06:00:00-08:00"
       ],
       "D0388": [
-       2.8,
-       "2027-01-03T05:00:00-08:00"
+       3.1,
+       "2027-01-03T06:00:00-08:00"
       ],
       "D0389": [
-       3.9,
+       3.8,
        "2027-01-03T06:00:00-08:00"
       ],
       "D0390": [
-       3.9,
+       3.8,
        "2027-01-03T06:00:00-08:00"
       ],
       "D0391": [
-       4.0,
+       3.9,
        "2027-01-03T06:00:00-08:00"
       ],
       "D0392": [
-       3.8,
-       "2027-01-03T06:00:00-08:00"
+       3.6,
+       "2027-01-03T05:00:00-08:00"
       ],
       "D0393": [
        3.0,
        "2027-01-03T05:00:00-08:00"
       ],
       "D0394": [
-       2.8,
+       2.7,
        "2027-01-03T06:00:00-08:00"
       ],
       "D0395": [
@@ -1061,27 +951,27 @@
        "2027-01-03T06:00:00-08:00"
       ],
       "D0396": [
-       1.5,
+       1.4,
        "2027-01-03T05:00:00-08:00"
       ],
       "D0397": [
-       2.3,
+       2.2,
        "2027-01-03T05:00:00-08:00"
       ],
       "D0398": [
-       4.6,
-       "2027-01-03T04:00:00-08:00"
+       3.9,
+       "2027-01-03T05:00:00-08:00"
       ],
       "D0399": [
-       8.0,
+       7.4,
        "2027-01-03T06:00:00-08:00"
       ],
       "D0400": [
-       5.2,
+       4.7,
        "2027-01-03T06:00:00-08:00"
       ],
       "D0401": [
-       3.8,
+       3.5,
        "2027-01-03T06:00:00-08:00"
       ]
      }
@@ -1090,308 +980,308 @@
      "date": "2027-01-04",
      "risk": "Minor",
      "could_reach": "Minor",
-     "risk_if_berm_fails": "Minor",
+     "risk_if_berm_fails": "Major",
      "cause": "bay",
      "rain_ponding": false,
-     "rain_day_in": 0.23,
-     "rain_near_tide_in": 0.05,
-     "rain_chance_pct": 68,
+     "rain_day_in": 0.26,
+     "rain_near_tide_in": 0.11,
+     "rain_chance_pct": 75,
      "rain_hourly": [
       [
        "2027-01-04T00:00:00-08:00",
-       0.008,
-       56
+       0.007,
+       65
       ],
       [
        "2027-01-04T01:00:00-08:00",
-       0.008,
-       56
+       0.007,
+       65
       ],
       [
        "2027-01-04T02:00:00-08:00",
-       0.008,
-       56
+       0.007,
+       65
       ],
       [
        "2027-01-04T03:00:00-08:00",
-       0.008,
-       56
+       0.007,
+       65
       ],
       [
        "2027-01-04T04:00:00-08:00",
-       0.008,
-       68
+       0.018,
+       75
       ],
       [
        "2027-01-04T05:00:00-08:00",
-       0.008,
-       68
+       0.018,
+       75
       ],
       [
        "2027-01-04T06:00:00-08:00",
-       0.008,
-       68
+       0.018,
+       75
       ],
       [
        "2027-01-04T07:00:00-08:00",
-       0.008,
-       68
+       0.018,
+       75
       ],
       [
        "2027-01-04T08:00:00-08:00",
-       0.008,
-       68
+       0.018,
+       75
       ],
       [
        "2027-01-04T09:00:00-08:00",
-       0.008,
-       68
+       0.018,
+       75
       ],
       [
        "2027-01-04T10:00:00-08:00",
-       0.013,
-       61
+       0.015,
+       69
       ],
       [
        "2027-01-04T11:00:00-08:00",
-       0.013,
-       61
+       0.015,
+       69
       ],
       [
        "2027-01-04T12:00:00-08:00",
-       0.013,
-       61
+       0.015,
+       69
       ],
       [
        "2027-01-04T13:00:00-08:00",
-       0.013,
-       61
+       0.015,
+       69
       ],
       [
        "2027-01-04T14:00:00-08:00",
-       0.013,
-       61
+       0.015,
+       69
       ],
       [
        "2027-01-04T15:00:00-08:00",
-       0.013,
-       61
+       0.015,
+       69
       ],
       [
        "2027-01-04T16:00:00-08:00",
-       0.012,
-       49
+       0.005,
+       52
       ],
       [
        "2027-01-04T17:00:00-08:00",
-       0.012,
-       49
+       0.005,
+       52
       ],
       [
        "2027-01-04T18:00:00-08:00",
-       0.012,
-       49
+       0.005,
+       52
       ],
       [
        "2027-01-04T19:00:00-08:00",
-       0.012,
-       49
+       0.005,
+       52
       ],
       [
        "2027-01-04T20:00:00-08:00",
-       0.012,
-       49
+       0.005,
+       52
       ],
       [
        "2027-01-04T21:00:00-08:00",
-       0.012,
-       49
+       0.005,
+       52
       ],
       [
        "2027-01-04T22:00:00-08:00",
        0.002,
-       27
+       32
       ],
       [
        "2027-01-04T23:00:00-08:00",
        0.002,
-       27
+       32
       ]
      ],
      "worst_time": "2027-01-04T06:36:00-08:00",
-     "bay_peak_ft": 7.05,
+     "bay_peak_ft": 7.24,
      "bay_peak_time": "2027-01-04T06:36:00-08:00",
      "berm_up": true,
      "berm_may_leak": false,
      "berm_overtopped": false,
-     "properties_below_water": 585,
+     "properties_below_water": 668,
      "properties_reached": 0,
-     "properties_if_berm_fails": 0,
+     "properties_if_berm_fails": 509,
      "stretches_reach_top": 0,
      "stretches_over": 0,
      "stretches_reach_top_upper": 0,
      "wave_height_ft": [
-      3.3,
-      4.2
+      2.7,
+      4.8
      ],
      "wave_period_s": [
       9,
-      11
+      17
      ],
      "surf_ft": [
-      5,
+      6,
       6
      ],
      "nws_surf": null,
      "places_to_watch": [],
      "stretches": {
       "D0365": [
-       8.1,
-       "2027-01-04T06:00:00-08:00"
+       7.9,
+       "2027-01-04T07:00:00-08:00"
       ],
       "D0366": [
-       4.1,
-       "2027-01-04T06:00:00-08:00"
+       3.9,
+       "2027-01-04T07:00:00-08:00"
       ],
       "D0367": [
-       5.3,
-       "2027-01-04T06:00:00-08:00"
+       5.1,
+       "2027-01-04T07:00:00-08:00"
       ],
       "D0368": [
-       5.1,
-       "2027-01-04T06:00:00-08:00"
+       4.9,
+       "2027-01-04T07:00:00-08:00"
       ],
       "D0369": [
-       5.7,
+       5.5,
        "2027-01-04T06:00:00-08:00"
       ],
       "D0370": [
-       4.3,
-       "2027-01-04T06:00:00-08:00"
-      ],
-      "D0371": [
-       3.8,
-       "2027-01-04T06:00:00-08:00"
-      ],
-      "D0372": [
-       4.3,
-       "2027-01-04T06:00:00-08:00"
-      ],
-      "D0373": [
-       6.0,
-       "2027-01-04T06:00:00-08:00"
-      ],
-      "D0374": [
-       5.0,
-       "2027-01-04T06:00:00-08:00"
-      ],
-      "D0375": [
-       4.2,
-       "2027-01-04T06:00:00-08:00"
-      ],
-      "D0376": [
-       6.9,
-       "2027-01-04T06:00:00-08:00"
-      ],
-      "D0377": [
-       3.8,
-       "2027-01-04T06:00:00-08:00"
-      ],
-      "D0378": [
-       4.9,
-       "2027-01-04T07:00:00-08:00"
-      ],
-      "D0379": [
-       5.3,
-       "2027-01-04T06:00:00-08:00"
-      ],
-      "D0380": [
-       5.1,
-       "2027-01-04T06:00:00-08:00"
-      ],
-      "D0381": [
        4.1,
        "2027-01-04T07:00:00-08:00"
       ],
-      "D0382": [
-       4.3,
+      "D0371": [
+       3.6,
        "2027-01-04T07:00:00-08:00"
       ],
-      "D0383": [
+      "D0372": [
+       4.1,
+       "2027-01-04T07:00:00-08:00"
+      ],
+      "D0373": [
        5.7,
        "2027-01-04T07:00:00-08:00"
       ],
-      "D0384": [
-       6.1,
+      "D0374": [
+       4.7,
+       "2027-01-04T07:00:00-08:00"
+      ],
+      "D0375": [
+       4.0,
+       "2027-01-04T07:00:00-08:00"
+      ],
+      "D0376": [
+       6.7,
+       "2027-01-04T07:00:00-08:00"
+      ],
+      "D0377": [
+       3.6,
        "2027-01-04T06:00:00-08:00"
       ],
-      "D0385": [
-       5.7,
-       "2027-01-04T06:00:00-08:00"
+      "D0378": [
+       4.8,
+       "2027-01-04T07:00:00-08:00"
       ],
-      "D0386": [
+      "D0379": [
+       5.1,
+       "2027-01-04T07:00:00-08:00"
+      ],
+      "D0380": [
+       4.8,
+       "2027-01-04T07:00:00-08:00"
+      ],
+      "D0381": [
        4.0,
        "2027-01-04T06:00:00-08:00"
       ],
+      "D0382": [
+       4.4,
+       "2027-01-04T07:00:00-08:00"
+      ],
+      "D0383": [
+       5.5,
+       "2027-01-04T07:00:00-08:00"
+      ],
+      "D0384": [
+       5.9,
+       "2027-01-04T07:00:00-08:00"
+      ],
+      "D0385": [
+       5.5,
+       "2027-01-04T07:00:00-08:00"
+      ],
+      "D0386": [
+       3.7,
+       "2027-01-04T07:00:00-08:00"
+      ],
       "D0387": [
-       4.3,
-       "2027-01-04T06:00:00-08:00"
+       4.1,
+       "2027-01-04T07:00:00-08:00"
       ],
       "D0388": [
-       4.7,
+       4.5,
        "2027-01-04T06:00:00-08:00"
       ],
       "D0389": [
-       6.0,
+       5.8,
        "2027-01-04T07:00:00-08:00"
       ],
       "D0390": [
-       6.1,
-       "2027-01-04T06:00:00-08:00"
+       5.8,
+       "2027-01-04T07:00:00-08:00"
       ],
       "D0391": [
-       6.0,
-       "2027-01-04T06:00:00-08:00"
+       5.8,
+       "2027-01-04T07:00:00-08:00"
       ],
       "D0392": [
-       6.0,
+       5.7,
        "2027-01-04T07:00:00-08:00"
       ],
       "D0393": [
-       5.4,
+       5.3,
        "2027-01-04T06:00:00-08:00"
       ],
       "D0394": [
-       4.9,
-       "2027-01-04T06:00:00-08:00"
+       4.7,
+       "2027-01-04T07:00:00-08:00"
       ],
       "D0395": [
-       3.8,
+       3.6,
        "2027-01-04T06:00:00-08:00"
       ],
       "D0396": [
-       4.3,
+       4.1,
        "2027-01-04T06:00:00-08:00"
       ],
       "D0397": [
-       4.8,
-       "2027-01-04T06:00:00-08:00"
+       4.6,
+       "2027-01-04T07:00:00-08:00"
       ],
       "D0398": [
-       6.5,
-       "2027-01-04T06:00:00-08:00"
+       6.3,
+       "2027-01-04T07:00:00-08:00"
       ],
       "D0399": [
-       8.7,
+       8.6,
        "2027-01-04T07:00:00-08:00"
       ],
       "D0400": [
-       6.3,
-       "2027-01-04T06:00:00-08:00"
+       6.1,
+       "2027-01-04T07:00:00-08:00"
       ],
       "D0401": [
-       5.4,
-       "2027-01-04T06:00:00-08:00"
+       5.2,
+       "2027-01-04T07:00:00-08:00"
       ]
      }
     }
@@ -1402,80 +1292,15 @@
    "days": [
     {
      "date": "2027-01-01",
-     "risk": "Minor",
-     "could_reach": "Minor",
-     "risk_if_berm_fails": "Minor",
-     "cause": "ocean",
+     "risk": "Low",
+     "could_reach": "Low",
+     "risk_if_berm_fails": "Low",
+     "cause": "none",
      "rain_ponding": false,
-     "rain_day_in": 2.26,
-     "rain_near_tide_in": 0.49,
+     "rain_day_in": 1.03,
+     "rain_near_tide_in": 0.63,
      "rain_chance_pct": 100,
      "rain_hourly": [
-      [
-       "2027-01-01T00:00:00-08:00",
-       0.025,
-       88
-      ],
-      [
-       "2027-01-01T01:00:00-08:00",
-       0.025,
-       88
-      ],
-      [
-       "2027-01-01T02:00:00-08:00",
-       0.025,
-       88
-      ],
-      [
-       "2027-01-01T03:00:00-08:00",
-       0.025,
-       88
-      ],
-      [
-       "2027-01-01T04:00:00-08:00",
-       0.11,
-       99
-      ],
-      [
-       "2027-01-01T05:00:00-08:00",
-       0.11,
-       99
-      ],
-      [
-       "2027-01-01T06:00:00-08:00",
-       0.11,
-       99
-      ],
-      [
-       "2027-01-01T07:00:00-08:00",
-       0.11,
-       99
-      ],
-      [
-       "2027-01-01T08:00:00-08:00",
-       0.11,
-       99
-      ],
-      [
-       "2027-01-01T09:00:00-08:00",
-       0.11,
-       99
-      ],
-      [
-       "2027-01-01T10:00:00-08:00",
-       0.148,
-       100
-      ],
-      [
-       "2027-01-01T11:00:00-08:00",
-       0.148,
-       100
-      ],
-      [
-       "2027-01-01T12:00:00-08:00",
-       0.148,
-       100
-      ],
       [
        "2027-01-01T13:00:00-08:00",
        0.148,
@@ -1493,144 +1318,135 @@
       ],
       [
        "2027-01-01T16:00:00-08:00",
-       0.087,
+       0.08,
        100
       ],
       [
        "2027-01-01T17:00:00-08:00",
-       0.087,
+       0.08,
        100
       ],
       [
        "2027-01-01T18:00:00-08:00",
-       0.087,
+       0.08,
        100
       ],
       [
        "2027-01-01T19:00:00-08:00",
-       0.087,
+       0.08,
        100
       ],
       [
        "2027-01-01T20:00:00-08:00",
-       0.087,
+       0.08,
        100
       ],
       [
        "2027-01-01T21:00:00-08:00",
-       0.087,
+       0.08,
        100
       ],
       [
        "2027-01-01T22:00:00-08:00",
-       0.047,
-       97
+       0.053,
+       99
       ],
       [
        "2027-01-01T23:00:00-08:00",
-       0.047,
-       97
+       0.053,
+       99
       ]
      ],
-     "worst_time": "2027-01-01T04:00:00-08:00",
-     "bay_peak_ft": 6.44,
-     "bay_peak_time": "2027-01-01T04:24:00-08:00",
+     "worst_time": "2027-01-01T18:00:00-08:00",
+     "bay_peak_ft": 4.21,
+     "bay_peak_time": "2027-01-01T18:00:00-08:00",
      "berm_up": true,
      "berm_may_leak": false,
      "berm_overtopped": false,
-     "properties_below_water": 8,
+     "properties_below_water": 0,
      "properties_reached": 0,
-     "properties_if_berm_fails": 2,
-     "stretches_reach_top": 1,
+     "properties_if_berm_fails": 0,
+     "stretches_reach_top": 0,
      "stretches_over": 0,
-     "stretches_reach_top_upper": 1,
+     "stretches_reach_top_upper": 0,
      "wave_height_ft": [
-      5.7,
-      10.1
+      6.1,
+      9.2
      ],
      "wave_period_s": [
-      8,
+      10,
       17
      ],
      "surf_ft": [
-      12,
-      13
+      11,
+      12
      ],
-     "nws_surf": null,
-     "places_to_watch": [
-      {
-       "point": "D0411",
-       "near": "Chalcedony St",
-       "margin_ft": 1.5,
-       "over": false,
-       "lon": -117.25865,
-       "lat": 32.80052
-      }
-     ],
+     "nws_surf": "7 to 9 feet with sets to 12 feet",
+     "places_to_watch": [],
      "stretches": {
       "D0402": [
-       4.2,
-       "2027-01-01T05:00:00-08:00"
+       5.9,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0403": [
-       7.9,
-       "2027-01-01T04:00:00-08:00"
+       9.9,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0404": [
-       11.1,
-       "2027-01-01T04:00:00-08:00"
+       13.0,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0405": [
-       15.3,
-       "2027-01-01T05:00:00-08:00"
+       17.0,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0406": [
-       20.9,
-       "2027-01-01T04:00:00-08:00"
+       22.8,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0407": [
-       28.1,
-       "2027-01-01T05:00:00-08:00"
+       29.8,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0408": [
-       31.7,
-       "2027-01-01T04:00:00-08:00"
+       33.5,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0409": [
-       41.4,
-       "2027-01-01T05:00:00-08:00"
+       43.2,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0410": [
-       48.2,
-       "2027-01-01T04:00:00-08:00"
+       50.2,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0411": [
-       1.5,
-       "2027-01-01T04:00:00-08:00"
+       3.3,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0412": [
-       36.5,
-       "2027-01-01T05:00:00-08:00"
+       38.2,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0413": [
-       41.0,
-       "2027-01-01T04:00:00-08:00"
+       42.9,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0414": [
-       49.5,
-       "2027-01-01T04:00:00-08:00"
+       51.4,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0415": [
-       60.7,
-       "2027-01-01T05:00:00-08:00"
+       62.6,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0416": [
-       9.8,
-       "2027-01-01T04:00:00-08:00"
+       11.6,
+       "2027-01-01T18:00:00-08:00"
       ],
       "D0417": [
-       60.0,
-       "2027-01-01T04:00:00-08:00"
+       61.8,
+       "2027-01-01T18:00:00-08:00"
       ]
      }
     },
@@ -1641,161 +1457,161 @@
      "risk_if_berm_fails": "Minor",
      "cause": "ocean",
      "rain_ponding": false,
-     "rain_day_in": 0.43,
-     "rain_near_tide_in": 0.16,
-     "rain_chance_pct": 97,
+     "rain_day_in": 0.32,
+     "rain_near_tide_in": 0.12,
+     "rain_chance_pct": 99,
      "rain_hourly": [
       [
        "2027-01-02T00:00:00-08:00",
-       0.047,
-       97
+       0.053,
+       99
       ],
       [
        "2027-01-02T01:00:00-08:00",
-       0.047,
-       97
+       0.053,
+       99
       ],
       [
        "2027-01-02T02:00:00-08:00",
-       0.047,
-       97
+       0.053,
+       99
       ],
       [
        "2027-01-02T03:00:00-08:00",
-       0.047,
-       97
+       0.053,
+       99
       ],
       [
        "2027-01-02T04:00:00-08:00",
-       0.023,
-       94
+       0.013,
+       75
       ],
       [
        "2027-01-02T05:00:00-08:00",
-       0.023,
-       94
+       0.013,
+       75
       ],
       [
        "2027-01-02T06:00:00-08:00",
-       0.023,
-       94
+       0.013,
+       75
       ],
       [
        "2027-01-02T07:00:00-08:00",
-       0.023,
-       94
+       0.013,
+       75
       ],
       [
        "2027-01-02T08:00:00-08:00",
-       0.023,
-       94
+       0.013,
+       75
       ],
       [
        "2027-01-02T09:00:00-08:00",
-       0.023,
-       94
+       0.013,
+       75
       ],
       [
        "2027-01-02T10:00:00-08:00",
-       0.017,
-       48
+       0.005,
+       52
       ],
       [
        "2027-01-02T11:00:00-08:00",
-       0.017,
-       48
+       0.005,
+       52
       ],
       [
        "2027-01-02T12:00:00-08:00",
-       0.017,
-       48
+       0.005,
+       52
       ],
       [
        "2027-01-02T13:00:00-08:00",
-       0.017,
-       48
+       0.005,
+       52
       ],
       [
        "2027-01-02T14:00:00-08:00",
-       0.017,
-       48
+       0.005,
+       52
       ],
       [
        "2027-01-02T15:00:00-08:00",
-       0.017,
-       48
+       0.005,
+       52
       ],
       [
        "2027-01-02T16:00:00-08:00",
        0.0,
-       10
+       13
       ],
       [
        "2027-01-02T17:00:00-08:00",
        0.0,
-       10
+       13
       ],
       [
        "2027-01-02T18:00:00-08:00",
        0.0,
-       10
+       13
       ],
       [
        "2027-01-02T19:00:00-08:00",
        0.0,
-       10
+       13
       ],
       [
        "2027-01-02T20:00:00-08:00",
        0.0,
-       10
+       13
       ],
       [
        "2027-01-02T21:00:00-08:00",
        0.0,
-       10
+       13
       ],
       [
        "2027-01-02T22:00:00-08:00",
        0.0,
-       7
+       8
       ],
       [
        "2027-01-02T23:00:00-08:00",
        0.0,
-       7
+       8
       ]
      ],
-     "worst_time": "2027-01-02T04:00:00-08:00",
-     "bay_peak_ft": 6.68,
+     "worst_time": "2027-01-02T06:00:00-08:00",
+     "bay_peak_ft": 6.86,
      "bay_peak_time": "2027-01-02T05:12:00-08:00",
      "berm_up": true,
      "berm_may_leak": false,
      "berm_overtopped": false,
-     "properties_below_water": 10,
+     "properties_below_water": 17,
      "properties_reached": 0,
      "properties_if_berm_fails": 2,
      "stretches_reach_top": 1,
      "stretches_over": 0,
      "stretches_reach_top_upper": 1,
      "wave_height_ft": [
-      7.1,
-      11.7
+      6.0,
+      10.5
      ],
      "wave_period_s": [
       8,
       17
      ],
      "surf_ft": [
-      13,
-      14
+      12,
+      13
      ],
-     "nws_surf": "7 to 11 feet with sets to 14 feet",
+     "nws_surf": "7 to 11 feet with local sets to 14 feet",
      "places_to_watch": [
       {
        "point": "D0411",
        "near": "Chalcedony St",
-       "margin_ft": 0.7,
+       "margin_ft": 0.5,
        "over": false,
        "lon": -117.25865,
        "lat": 32.80052
@@ -1804,30 +1620,30 @@
      "stretches": {
       "D0402": [
        3.1,
-       "2027-01-02T05:00:00-08:00"
+       "2027-01-02T06:00:00-08:00"
       ],
       "D0403": [
-       7.0,
+       7.2,
        "2027-01-02T04:00:00-08:00"
       ],
       "D0404": [
-       10.2,
+       10.3,
        "2027-01-02T04:00:00-08:00"
       ],
       "D0405": [
-       14.5,
+       14.7,
        "2027-01-02T04:00:00-08:00"
       ],
       "D0406": [
-       20.3,
-       "2027-01-02T04:00:00-08:00"
+       20.0,
+       "2027-01-02T06:00:00-08:00"
       ],
       "D0407": [
-       27.3,
-       "2027-01-02T04:00:00-08:00"
+       27.0,
+       "2027-01-02T05:00:00-08:00"
       ],
       "D0408": [
-       30.6,
+       30.7,
        "2027-01-02T05:00:00-08:00"
       ],
       "D0409": [
@@ -1835,35 +1651,35 @@
        "2027-01-02T05:00:00-08:00"
       ],
       "D0410": [
-       47.5,
+       47.6,
        "2027-01-02T05:00:00-08:00"
       ],
       "D0411": [
-       0.7,
-       "2027-01-02T04:00:00-08:00"
+       0.5,
+       "2027-01-02T06:00:00-08:00"
       ],
       "D0412": [
-       37.5,
-       "2027-01-02T05:00:00-08:00"
+       35.7,
+       "2027-01-02T04:00:00-08:00"
       ],
       "D0413": [
-       42.4,
-       "2027-01-02T05:00:00-08:00"
+       40.5,
+       "2027-01-02T04:00:00-08:00"
       ],
       "D0414": [
-       51.0,
-       "2027-01-02T05:00:00-08:00"
+       49.0,
+       "2027-01-02T04:00:00-08:00"
       ],
       "D0415": [
-       61.7,
-       "2027-01-02T05:00:00-08:00"
+       61.9,
+       "2027-01-02T03:00:00-08:00"
       ],
       "D0416": [
-       10.2,
+       10.9,
        "2027-01-02T05:00:00-08:00"
       ],
       "D0417": [
-       60.7,
+       61.0,
        "2027-01-02T05:00:00-08:00"
       ]
      }
@@ -1875,29 +1691,29 @@
      "risk_if_berm_fails": "Minor",
      "cause": "ocean",
      "rain_ponding": false,
-     "rain_day_in": 0.03,
+     "rain_day_in": 0.01,
      "rain_near_tide_in": 0.0,
-     "rain_chance_pct": 56,
+     "rain_chance_pct": 65,
      "rain_hourly": [
       [
        "2027-01-03T00:00:00-08:00",
        0.0,
-       7
+       8
       ],
       [
        "2027-01-03T01:00:00-08:00",
        0.0,
-       7
+       8
       ],
       [
        "2027-01-03T02:00:00-08:00",
        0.0,
-       7
+       8
       ],
       [
        "2027-01-03T03:00:00-08:00",
        0.0,
-       7
+       8
       ],
       [
        "2027-01-03T04:00:00-08:00",
@@ -1932,104 +1748,104 @@
       [
        "2027-01-03T10:00:00-08:00",
        0.0,
-       20
+       18
       ],
       [
        "2027-01-03T11:00:00-08:00",
        0.0,
-       20
+       18
       ],
       [
        "2027-01-03T12:00:00-08:00",
        0.0,
-       20
+       18
       ],
       [
        "2027-01-03T13:00:00-08:00",
        0.0,
-       20
+       18
       ],
       [
        "2027-01-03T14:00:00-08:00",
        0.0,
-       20
+       18
       ],
       [
        "2027-01-03T15:00:00-08:00",
        0.0,
-       20
+       18
       ],
       [
        "2027-01-03T16:00:00-08:00",
-       0.003,
-       35
+       0.0,
+       30
       ],
       [
        "2027-01-03T17:00:00-08:00",
-       0.003,
-       35
+       0.0,
+       30
       ],
       [
        "2027-01-03T18:00:00-08:00",
-       0.003,
-       35
+       0.0,
+       30
       ],
       [
        "2027-01-03T19:00:00-08:00",
-       0.003,
-       35
+       0.0,
+       30
       ],
       [
        "2027-01-03T20:00:00-08:00",
-       0.003,
-       35
+       0.0,
+       30
       ],
       [
        "2027-01-03T21:00:00-08:00",
-       0.003,
-       35
+       0.0,
+       30
       ],
       [
        "2027-01-03T22:00:00-08:00",
-       0.008,
-       56
+       0.007,
+       65
       ],
       [
        "2027-01-03T23:00:00-08:00",
-       0.008,
-       56
+       0.007,
+       65
       ]
      ],
-     "worst_time": "2027-01-03T05:00:00-08:00",
-     "bay_peak_ft": 6.88,
+     "worst_time": "2027-01-03T06:00:00-08:00",
+     "bay_peak_ft": 7.07,
      "bay_peak_time": "2027-01-03T05:54:00-08:00",
      "berm_up": true,
      "berm_may_leak": false,
      "berm_overtopped": false,
-     "properties_below_water": 17,
+     "properties_below_water": 22,
      "properties_reached": 0,
      "properties_if_berm_fails": 2,
      "stretches_reach_top": 1,
      "stretches_over": 0,
      "stretches_reach_top_upper": 1,
      "wave_height_ft": [
-      3.5,
-      9.5
+      3.4,
+      8.9
      ],
      "wave_period_s": [
       8,
       15
      ],
      "surf_ft": [
-      11,
-      12
+      10,
+      11
      ],
      "nws_surf": null,
      "places_to_watch": [
       {
        "point": "D0411",
        "near": "Chalcedony St",
-       "margin_ft": 1.6,
+       "margin_ft": 1.4,
        "over": false,
        "lon": -117.25865,
        "lat": 32.80052
@@ -2037,27 +1853,27 @@
      ],
      "stretches": {
       "D0402": [
-       4.3,
+       4.2,
        "2027-01-03T05:00:00-08:00"
       ],
       "D0403": [
-       8.1,
+       8.6,
        "2027-01-03T06:00:00-08:00"
       ],
       "D0404": [
-       11.3,
+       11.8,
        "2027-01-03T06:00:00-08:00"
       ],
       "D0405": [
-       15.4,
+       15.3,
        "2027-01-03T06:00:00-08:00"
       ],
       "D0406": [
-       21.2,
+       21.0,
        "2027-01-03T05:00:00-08:00"
       ],
       "D0407": [
-       28.3,
+       28.2,
        "2027-01-03T06:00:00-08:00"
       ],
       "D0408": [
@@ -2065,7 +1881,7 @@
        "2027-01-03T06:00:00-08:00"
       ],
       "D0409": [
-       41.7,
+       41.6,
        "2027-01-03T06:00:00-08:00"
       ],
       "D0410": [
@@ -2073,256 +1889,256 @@
        "2027-01-03T06:00:00-08:00"
       ],
       "D0411": [
-       1.6,
-       "2027-01-03T05:00:00-08:00"
+       1.4,
+       "2027-01-03T06:00:00-08:00"
       ],
       "D0412": [
-       36.7,
+       36.6,
        "2027-01-03T06:00:00-08:00"
       ],
       "D0413": [
-       42.0,
-       "2027-01-03T05:00:00-08:00"
+       41.5,
+       "2027-01-03T06:00:00-08:00"
       ],
       "D0414": [
-       50.5,
-       "2027-01-03T05:00:00-08:00"
+       50.1,
+       "2027-01-03T06:00:00-08:00"
       ],
       "D0415": [
-       61.4,
+       61.1,
        "2027-01-03T05:00:00-08:00"
       ],
       "D0416": [
-       10.5,
+       10.3,
        "2027-01-03T05:00:00-08:00"
       ],
       "D0417": [
-       60.7,
-       "2027-01-03T04:00:00-08:00"
+       60.5,
+       "2027-01-03T06:00:00-08:00"
       ]
      }
     },
     {
      "date": "2027-01-04",
-     "risk": "Low",
-     "could_reach": "Low",
+     "risk": "Minor",
+     "could_reach": "Minor",
      "risk_if_berm_fails": "Low",
-     "cause": "none",
+     "cause": "bay",
      "rain_ponding": false,
-     "rain_day_in": 0.23,
-     "rain_near_tide_in": 0.05,
-     "rain_chance_pct": 68,
+     "rain_day_in": 0.26,
+     "rain_near_tide_in": 0.11,
+     "rain_chance_pct": 75,
      "rain_hourly": [
       [
        "2027-01-04T00:00:00-08:00",
-       0.008,
-       56
+       0.007,
+       65
       ],
       [
        "2027-01-04T01:00:00-08:00",
-       0.008,
-       56
+       0.007,
+       65
       ],
       [
        "2027-01-04T02:00:00-08:00",
-       0.008,
-       56
+       0.007,
+       65
       ],
       [
        "2027-01-04T03:00:00-08:00",
-       0.008,
-       56
+       0.007,
+       65
       ],
       [
        "2027-01-04T04:00:00-08:00",
-       0.008,
-       68
+       0.018,
+       75
       ],
       [
        "2027-01-04T05:00:00-08:00",
-       0.008,
-       68
+       0.018,
+       75
       ],
       [
        "2027-01-04T06:00:00-08:00",
-       0.008,
-       68
+       0.018,
+       75
       ],
       [
        "2027-01-04T07:00:00-08:00",
-       0.008,
-       68
+       0.018,
+       75
       ],
       [
        "2027-01-04T08:00:00-08:00",
-       0.008,
-       68
+       0.018,
+       75
       ],
       [
        "2027-01-04T09:00:00-08:00",
-       0.008,
-       68
+       0.018,
+       75
       ],
       [
        "2027-01-04T10:00:00-08:00",
-       0.013,
-       61
+       0.015,
+       69
       ],
       [
        "2027-01-04T11:00:00-08:00",
-       0.013,
-       61
+       0.015,
+       69
       ],
       [
        "2027-01-04T12:00:00-08:00",
-       0.013,
-       61
+       0.015,
+       69
       ],
       [
        "2027-01-04T13:00:00-08:00",
-       0.013,
-       61
+       0.015,
+       69
       ],
       [
        "2027-01-04T14:00:00-08:00",
-       0.013,
-       61
+       0.015,
+       69
       ],
       [
        "2027-01-04T15:00:00-08:00",
-       0.013,
-       61
+       0.015,
+       69
       ],
       [
        "2027-01-04T16:00:00-08:00",
-       0.012,
-       49
+       0.005,
+       52
       ],
       [
        "2027-01-04T17:00:00-08:00",
-       0.012,
-       49
+       0.005,
+       52
       ],
       [
        "2027-01-04T18:00:00-08:00",
-       0.012,
-       49
+       0.005,
+       52
       ],
       [
        "2027-01-04T19:00:00-08:00",
-       0.012,
-       49
+       0.005,
+       52
       ],
       [
        "2027-01-04T20:00:00-08:00",
-       0.012,
-       49
+       0.005,
+       52
       ],
       [
        "2027-01-04T21:00:00-08:00",
-       0.012,
-       49
+       0.005,
+       52
       ],
       [
        "2027-01-04T22:00:00-08:00",
        0.002,
-       27
+       32
       ],
       [
        "2027-01-04T23:00:00-08:00",
        0.002,
-       27
+       32
       ]
      ],
      "worst_time": "2027-01-04T06:36:00-08:00",
-     "bay_peak_ft": 7.05,
+     "bay_peak_ft": 7.24,
      "bay_peak_time": "2027-01-04T06:36:00-08:00",
      "berm_up": true,
      "berm_may_leak": false,
      "berm_overtopped": false,
-     "properties_below_water": 22,
+     "properties_below_water": 26,
      "properties_reached": 0,
      "properties_if_berm_fails": 2,
      "stretches_reach_top": 0,
      "stretches_over": 0,
      "stretches_reach_top_upper": 0,
      "wave_height_ft": [
-      3.1,
-      3.8
+      2.4,
+      4.3
      ],
      "wave_period_s": [
       8,
-      13
+      17
      ],
      "surf_ft": [
-      5,
-      5
+      6,
+      6
      ],
      "nws_surf": null,
      "places_to_watch": [],
      "stretches": {
       "D0402": [
-       6.5,
+       6.3,
        "2027-01-04T06:00:00-08:00"
       ],
       "D0403": [
-       9.7,
+       9.5,
        "2027-01-04T06:00:00-08:00"
       ],
       "D0404": [
-       13.0,
+       12.8,
        "2027-01-04T06:00:00-08:00"
       ],
       "D0405": [
-       17.3,
-       "2027-01-04T06:00:00-08:00"
-      ],
-      "D0406": [
-       23.2,
+       17.1,
        "2027-01-04T07:00:00-08:00"
       ],
-      "D0407": [
-       29.9,
+      "D0406": [
+       23.0,
        "2027-01-04T06:00:00-08:00"
       ],
+      "D0407": [
+       29.6,
+       "2027-01-04T07:00:00-08:00"
+      ],
       "D0408": [
-       33.8,
+       33.6,
        "2027-01-04T06:00:00-08:00"
       ],
       "D0409": [
-       43.5,
-       "2027-01-04T06:00:00-08:00"
-      ],
-      "D0410": [
-       50.4,
-       "2027-01-04T06:00:00-08:00"
-      ],
-      "D0411": [
-       3.1,
-       "2027-01-04T06:00:00-08:00"
-      ],
-      "D0412": [
-       38.8,
-       "2027-01-04T06:00:00-08:00"
-      ],
-      "D0413": [
        43.3,
        "2027-01-04T06:00:00-08:00"
       ],
+      "D0410": [
+       50.3,
+       "2027-01-04T07:00:00-08:00"
+      ],
+      "D0411": [
+       2.9,
+       "2027-01-04T06:00:00-08:00"
+      ],
+      "D0412": [
+       38.6,
+       "2027-01-04T06:00:00-08:00"
+      ],
+      "D0413": [
+       43.1,
+       "2027-01-04T06:00:00-08:00"
+      ],
       "D0414": [
-       51.8,
+       51.6,
        "2027-01-04T06:00:00-08:00"
       ],
       "D0415": [
-       62.6,
+       62.4,
        "2027-01-04T06:00:00-08:00"
       ],
       "D0416": [
-       12.0,
+       11.8,
        "2027-01-04T06:00:00-08:00"
       ],
       "D0417": [
-       61.7,
+       61.4,
        "2027-01-04T06:00:00-08:00"
       ]
      }
@@ -2339,75 +2155,10 @@
      "risk_if_berm_fails": "Low",
      "cause": "none",
      "rain_ponding": false,
-     "rain_day_in": 2.26,
-     "rain_near_tide_in": 0.49,
+     "rain_day_in": 1.03,
+     "rain_near_tide_in": 0.63,
      "rain_chance_pct": 100,
      "rain_hourly": [
-      [
-       "2027-01-01T00:00:00-08:00",
-       0.025,
-       88
-      ],
-      [
-       "2027-01-01T01:00:00-08:00",
-       0.025,
-       88
-      ],
-      [
-       "2027-01-01T02:00:00-08:00",
-       0.025,
-       88
-      ],
-      [
-       "2027-01-01T03:00:00-08:00",
-       0.025,
-       88
-      ],
-      [
-       "2027-01-01T04:00:00-08:00",
-       0.11,
-       99
-      ],
-      [
-       "2027-01-01T05:00:00-08:00",
-       0.11,
-       99
-      ],
-      [
-       "2027-01-01T06:00:00-08:00",
-       0.11,
-       99
-      ],
-      [
-       "2027-01-01T07:00:00-08:00",
-       0.11,
-       99
-      ],
-      [
-       "2027-01-01T08:00:00-08:00",
-       0.11,
-       99
-      ],
-      [
-       "2027-01-01T09:00:00-08:00",
-       0.11,
-       99
-      ],
-      [
-       "2027-01-01T10:00:00-08:00",
-       0.148,
-       100
-      ],
-      [
-       "2027-01-01T11:00:00-08:00",
-       0.148,
-       100
-      ],
-      [
-       "2027-01-01T12:00:00-08:00",
-       0.148,
-       100
-      ],
       [
        "2027-01-01T13:00:00-08:00",
        0.148,
@@ -2425,52 +2176,52 @@
       ],
       [
        "2027-01-01T16:00:00-08:00",
-       0.087,
+       0.08,
        100
       ],
       [
        "2027-01-01T17:00:00-08:00",
-       0.087,
+       0.08,
        100
       ],
       [
        "2027-01-01T18:00:00-08:00",
-       0.087,
+       0.08,
        100
       ],
       [
        "2027-01-01T19:00:00-08:00",
-       0.087,
+       0.08,
        100
       ],
       [
        "2027-01-01T20:00:00-08:00",
-       0.087,
+       0.08,
        100
       ],
       [
        "2027-01-01T21:00:00-08:00",
-       0.087,
+       0.08,
        100
       ],
       [
        "2027-01-01T22:00:00-08:00",
-       0.047,
-       97
+       0.053,
+       99
       ],
       [
        "2027-01-01T23:00:00-08:00",
-       0.047,
-       97
+       0.053,
+       99
       ]
      ],
-     "worst_time": "2027-01-01T04:24:00-08:00",
-     "bay_peak_ft": 6.44,
-     "bay_peak_time": "2027-01-01T04:24:00-08:00",
+     "worst_time": "2027-01-01T18:00:00-08:00",
+     "bay_peak_ft": 4.21,
+     "bay_peak_time": "2027-01-01T18:00:00-08:00",
      "berm_up": true,
      "berm_may_leak": false,
      "berm_overtopped": false,
-     "properties_below_water": 1,
+     "properties_below_water": 0,
      "properties_reached": 0,
      "properties_if_berm_fails": 0,
      "stretches_reach_top": null,
@@ -2490,133 +2241,133 @@
      "risk_if_berm_fails": "Low",
      "cause": "none",
      "rain_ponding": false,
-     "rain_day_in": 0.43,
-     "rain_near_tide_in": 0.16,
-     "rain_chance_pct": 97,
+     "rain_day_in": 0.32,
+     "rain_near_tide_in": 0.12,
+     "rain_chance_pct": 99,
      "rain_hourly": [
       [
        "2027-01-02T00:00:00-08:00",
-       0.047,
-       97
+       0.053,
+       99
       ],
       [
        "2027-01-02T01:00:00-08:00",
-       0.047,
-       97
+       0.053,
+       99
       ],
       [
        "2027-01-02T02:00:00-08:00",
-       0.047,
-       97
+       0.053,
+       99
       ],
       [
        "2027-01-02T03:00:00-08:00",
-       0.047,
-       97
+       0.053,
+       99
       ],
       [
        "2027-01-02T04:00:00-08:00",
-       0.023,
-       94
+       0.013,
+       75
       ],
       [
        "2027-01-02T05:00:00-08:00",
-       0.023,
-       94
+       0.013,
+       75
       ],
       [
        "2027-01-02T06:00:00-08:00",
-       0.023,
-       94
+       0.013,
+       75
       ],
       [
        "2027-01-02T07:00:00-08:00",
-       0.023,
-       94
+       0.013,
+       75
       ],
       [
        "2027-01-02T08:00:00-08:00",
-       0.023,
-       94
+       0.013,
+       75
       ],
       [
        "2027-01-02T09:00:00-08:00",
-       0.023,
-       94
+       0.013,
+       75
       ],
       [
        "2027-01-02T10:00:00-08:00",
-       0.017,
-       48
+       0.005,
+       52
       ],
       [
        "2027-01-02T11:00:00-08:00",
-       0.017,
-       48
+       0.005,
+       52
       ],
       [
        "2027-01-02T12:00:00-08:00",
-       0.017,
-       48
+       0.005,
+       52
       ],
       [
        "2027-01-02T13:00:00-08:00",
-       0.017,
-       48
+       0.005,
+       52
       ],
       [
        "2027-01-02T14:00:00-08:00",
-       0.017,
-       48
+       0.005,
+       52
       ],
       [
        "2027-01-02T15:00:00-08:00",
-       0.017,
-       48
+       0.005,
+       52
       ],
       [
        "2027-01-02T16:00:00-08:00",
        0.0,
-       10
+       13
       ],
       [
        "2027-01-02T17:00:00-08:00",
        0.0,
-       10
+       13
       ],
       [
        "2027-01-02T18:00:00-08:00",
        0.0,
-       10
+       13
       ],
       [
        "2027-01-02T19:00:00-08:00",
        0.0,
-       10
+       13
       ],
       [
        "2027-01-02T20:00:00-08:00",
        0.0,
-       10
+       13
       ],
       [
        "2027-01-02T21:00:00-08:00",
        0.0,
-       10
+       13
       ],
       [
        "2027-01-02T22:00:00-08:00",
        0.0,
-       7
+       8
       ],
       [
        "2027-01-02T23:00:00-08:00",
        0.0,
-       7
+       8
       ]
      ],
      "worst_time": "2027-01-02T05:12:00-08:00",
-     "bay_peak_ft": 6.68,
+     "bay_peak_ft": 6.86,
      "bay_peak_time": "2027-01-02T05:12:00-08:00",
      "berm_up": true,
      "berm_may_leak": false,
@@ -2641,29 +2392,29 @@
      "risk_if_berm_fails": "Low",
      "cause": "none",
      "rain_ponding": false,
-     "rain_day_in": 0.03,
+     "rain_day_in": 0.01,
      "rain_near_tide_in": 0.0,
-     "rain_chance_pct": 56,
+     "rain_chance_pct": 65,
      "rain_hourly": [
       [
        "2027-01-03T00:00:00-08:00",
        0.0,
-       7
+       8
       ],
       [
        "2027-01-03T01:00:00-08:00",
        0.0,
-       7
+       8
       ],
       [
        "2027-01-03T02:00:00-08:00",
        0.0,
-       7
+       8
       ],
       [
        "2027-01-03T03:00:00-08:00",
        0.0,
-       7
+       8
       ],
       [
        "2027-01-03T04:00:00-08:00",
@@ -2698,76 +2449,76 @@
       [
        "2027-01-03T10:00:00-08:00",
        0.0,
-       20
+       18
       ],
       [
        "2027-01-03T11:00:00-08:00",
        0.0,
-       20
+       18
       ],
       [
        "2027-01-03T12:00:00-08:00",
        0.0,
-       20
+       18
       ],
       [
        "2027-01-03T13:00:00-08:00",
        0.0,
-       20
+       18
       ],
       [
        "2027-01-03T14:00:00-08:00",
        0.0,
-       20
+       18
       ],
       [
        "2027-01-03T15:00:00-08:00",
        0.0,
-       20
+       18
       ],
       [
        "2027-01-03T16:00:00-08:00",
-       0.003,
-       35
+       0.0,
+       30
       ],
       [
        "2027-01-03T17:00:00-08:00",
-       0.003,
-       35
+       0.0,
+       30
       ],
       [
        "2027-01-03T18:00:00-08:00",
-       0.003,
-       35
+       0.0,
+       30
       ],
       [
        "2027-01-03T19:00:00-08:00",
-       0.003,
-       35
+       0.0,
+       30
       ],
       [
        "2027-01-03T20:00:00-08:00",
-       0.003,
-       35
+       0.0,
+       30
       ],
       [
        "2027-01-03T21:00:00-08:00",
-       0.003,
-       35
+       0.0,
+       30
       ],
       [
        "2027-01-03T22:00:00-08:00",
-       0.008,
-       56
+       0.007,
+       65
       ],
       [
        "2027-01-03T23:00:00-08:00",
-       0.008,
-       56
+       0.007,
+       65
       ]
      ],
      "worst_time": "2027-01-03T05:54:00-08:00",
-     "bay_peak_ft": 6.88,
+     "bay_peak_ft": 7.07,
      "bay_peak_time": "2027-01-03T05:54:00-08:00",
      "berm_up": true,
      "berm_may_leak": false,
@@ -2792,133 +2543,133 @@
      "risk_if_berm_fails": "Low",
      "cause": "none",
      "rain_ponding": false,
-     "rain_day_in": 0.23,
-     "rain_near_tide_in": 0.05,
-     "rain_chance_pct": 68,
+     "rain_day_in": 0.26,
+     "rain_near_tide_in": 0.11,
+     "rain_chance_pct": 75,
      "rain_hourly": [
       [
        "2027-01-04T00:00:00-08:00",
-       0.008,
-       56
+       0.007,
+       65
       ],
       [
        "2027-01-04T01:00:00-08:00",
-       0.008,
-       56
+       0.007,
+       65
       ],
       [
        "2027-01-04T02:00:00-08:00",
-       0.008,
-       56
+       0.007,
+       65
       ],
       [
        "2027-01-04T03:00:00-08:00",
-       0.008,
-       56
+       0.007,
+       65
       ],
       [
        "2027-01-04T04:00:00-08:00",
-       0.008,
-       68
+       0.018,
+       75
       ],
       [
        "2027-01-04T05:00:00-08:00",
-       0.008,
-       68
+       0.018,
+       75
       ],
       [
        "2027-01-04T06:00:00-08:00",
-       0.008,
-       68
+       0.018,
+       75
       ],
       [
        "2027-01-04T07:00:00-08:00",
-       0.008,
-       68
+       0.018,
+       75
       ],
       [
        "2027-01-04T08:00:00-08:00",
-       0.008,
-       68
+       0.018,
+       75
       ],
       [
        "2027-01-04T09:00:00-08:00",
-       0.008,
-       68
+       0.018,
+       75
       ],
       [
        "2027-01-04T10:00:00-08:00",
-       0.013,
-       61
+       0.015,
+       69
       ],
       [
        "2027-01-04T11:00:00-08:00",
-       0.013,
-       61
+       0.015,
+       69
       ],
       [
        "2027-01-04T12:00:00-08:00",
-       0.013,
-       61
+       0.015,
+       69
       ],
       [
        "2027-01-04T13:00:00-08:00",
-       0.013,
-       61
+       0.015,
+       69
       ],
       [
        "2027-01-04T14:00:00-08:00",
-       0.013,
-       61
+       0.015,
+       69
       ],
       [
        "2027-01-04T15:00:00-08:00",
-       0.013,
-       61
+       0.015,
+       69
       ],
       [
        "2027-01-04T16:00:00-08:00",
-       0.012,
-       49
+       0.005,
+       52
       ],
       [
        "2027-01-04T17:00:00-08:00",
-       0.012,
-       49
+       0.005,
+       52
       ],
       [
        "2027-01-04T18:00:00-08:00",
-       0.012,
-       49
+       0.005,
+       52
       ],
       [
        "2027-01-04T19:00:00-08:00",
-       0.012,
-       49
+       0.005,
+       52
       ],
       [
        "2027-01-04T20:00:00-08:00",
-       0.012,
-       49
+       0.005,
+       52
       ],
       [
        "2027-01-04T21:00:00-08:00",
-       0.012,
-       49
+       0.005,
+       52
       ],
       [
        "2027-01-04T22:00:00-08:00",
        0.002,
-       27
+       32
       ],
       [
        "2027-01-04T23:00:00-08:00",
        0.002,
-       27
+       32
       ]
      ],
      "worst_time": "2027-01-04T06:36:00-08:00",
-     "bay_peak_ft": 7.05,
+     "bay_peak_ft": 7.24,
      "bay_peak_time": "2027-01-04T06:36:00-08:00",
      "berm_up": true,
      "berm_may_leak": false,
@@ -2952,35 +2703,35 @@
     "days": [
      {
       "date": "2027-01-01",
-      "level": "Moderate",
-      "max_6h_in": 0.92,
-      "heaviest_from": "2027-01-01T10:00:00-08:00",
-      "total_in": 2.35,
+      "level": "Minor",
+      "max_6h_in": 0.74,
+      "heaviest_from": "2027-01-01T13:00:00-08:00",
+      "total_in": 1.1,
       "chance_pct": 100
      },
      {
       "date": "2027-01-02",
-      "level": "Minor",
-      "max_6h_in": 0.26,
+      "level": "Low",
+      "max_6h_in": 0.24,
       "heaviest_from": "2027-01-02T00:00:00-08:00",
-      "total_in": 0.43,
-      "chance_pct": 98
+      "total_in": 0.3,
+      "chance_pct": 99
      },
      {
       "date": "2027-01-03",
       "level": "Low",
-      "max_6h_in": 0.11,
-      "heaviest_from": "2027-01-03T22:00:00-08:00",
-      "total_in": 0.05,
-      "chance_pct": 61
+      "max_6h_in": 0.08,
+      "heaviest_from": "2027-01-03T23:00:00-08:00",
+      "total_in": 0.02,
+      "chance_pct": 70
      },
      {
       "date": "2027-01-04",
       "level": "Low",
-      "max_6h_in": 0.1,
-      "heaviest_from": "2027-01-04T10:00:00-08:00",
-      "total_in": 0.3,
-      "chance_pct": 69
+      "max_6h_in": 0.13,
+      "heaviest_from": "2027-01-04T04:00:00-08:00",
+      "total_in": 0.32,
+      "chance_pct": 74
      }
     ]
    },
@@ -2989,10 +2740,10 @@
     "days": [
      {
       "date": "2027-01-01",
-      "level": "Moderate",
-      "max_6h_in": 0.89,
-      "heaviest_from": "2027-01-01T10:00:00-08:00",
-      "total_in": 2.28,
+      "level": "Minor",
+      "max_6h_in": 0.7,
+      "heaviest_from": "2027-01-01T13:00:00-08:00",
+      "total_in": 1.05,
       "chance_pct": 100
      },
      {
@@ -3000,24 +2751,24 @@
       "level": "Low",
       "max_6h_in": 0.24,
       "heaviest_from": "2027-01-02T00:00:00-08:00",
-      "total_in": 0.4,
-      "chance_pct": 98
+      "total_in": 0.32,
+      "chance_pct": 99
      },
      {
       "date": "2027-01-03",
       "level": "Low",
       "max_6h_in": 0.06,
-      "heaviest_from": "2027-01-03T22:00:00-08:00",
-      "total_in": 0.04,
-      "chance_pct": 57
+      "heaviest_from": "2027-01-03T23:00:00-08:00",
+      "total_in": 0.02,
+      "chance_pct": 66
      },
      {
       "date": "2027-01-04",
       "level": "Low",
-      "max_6h_in": 0.09,
-      "heaviest_from": "2027-01-04T10:00:00-08:00",
-      "total_in": 0.25,
-      "chance_pct": 68
+      "max_6h_in": 0.11,
+      "heaviest_from": "2027-01-04T04:00:00-08:00",
+      "total_in": 0.26,
+      "chance_pct": 74
      }
     ]
    },
@@ -3026,35 +2777,35 @@
     "days": [
      {
       "date": "2027-01-01",
-      "level": "Moderate",
-      "max_6h_in": 0.89,
-      "heaviest_from": "2027-01-01T10:00:00-08:00",
-      "total_in": 2.26,
+      "level": "Minor",
+      "max_6h_in": 0.68,
+      "heaviest_from": "2027-01-01T13:00:00-08:00",
+      "total_in": 1.03,
       "chance_pct": 100
      },
      {
       "date": "2027-01-02",
       "level": "Low",
-      "max_6h_in": 0.23,
+      "max_6h_in": 0.24,
       "heaviest_from": "2027-01-02T00:00:00-08:00",
-      "total_in": 0.43,
-      "chance_pct": 97
+      "total_in": 0.32,
+      "chance_pct": 99
      },
      {
       "date": "2027-01-03",
       "level": "Low",
       "max_6h_in": 0.05,
-      "heaviest_from": "2027-01-03T22:00:00-08:00",
-      "total_in": 0.03,
-      "chance_pct": 56
+      "heaviest_from": "2027-01-03T23:00:00-08:00",
+      "total_in": 0.01,
+      "chance_pct": 65
      },
      {
       "date": "2027-01-04",
       "level": "Low",
-      "max_6h_in": 0.08,
-      "heaviest_from": "2027-01-04T10:00:00-08:00",
-      "total_in": 0.23,
-      "chance_pct": 68
+      "max_6h_in": 0.11,
+      "heaviest_from": "2027-01-04T04:00:00-08:00",
+      "total_in": 0.26,
+      "chance_pct": 75
      }
     ]
    }
