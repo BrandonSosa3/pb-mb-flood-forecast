@@ -1,0 +1,15 @@
+{
+  "issued_utc": "2027-01-02T09:29:00+00:00",
+  "zone": "CAZ043",
+  "product_url": "https://api.weather.gov/products/5ef2f62d-674a-4ed9-ac91-bae6dcc1be2c",
+  "days": [
+    {
+      "label": "Today",
+      "surf": "6 to 9 feet. Sets to 11 feet in the morning."
+    },
+    {
+      "label": "Sunday",
+      "surf": "4 to 7 feet."
+    }
+  ]
+}

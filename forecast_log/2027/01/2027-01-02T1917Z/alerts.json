@@ -1,0 +1,12 @@
+[
+  {
+    "event": "High Surf Advisory",
+    "severity": "Minor",
+    "headline": "High Surf Advisory issued January 2 at 1:33AM PST until January 2 at 4:00PM PST by NWS San Diego CA",
+    "onset": "2027-01-02T01:33:00-08:00",
+    "ends": "2027-01-02T16:00:00-08:00",
+    "expires": "2027-01-02T10:15:00-08:00",
+    "sent": "2027-01-02T01:33:00-08:00",
+    "description": "* WHAT...For the High Surf Advisory, large breaking waves of 5- 8\nft, with sets of 10 to 12 ft. Highest surf in San Diego County.\nFor the Coastal Flood Advisory, minor coastal flooding expected\nwith morning high tides.\n\n* WHERE...San Diego County Coastal Areas and Orange County\nCoastal Areas.\n\n* WHEN...For the Coastal Flood Advisory, until 10 AM PST this\nmorning. For the High Surf Advisory, until 4 PM PST today.\n\n* IMPACTS...Flooding of lots, parks, and roads with only\nisolated road closures expected. Dangerous swimming and\nsurfing conditions and localized beach erosion.\n\n* ADDITIONAL DETAILS...Large northwest swells of 10 to 14 ft\ncontinue today, with the potential to produce surf 10 to 12 ft\nand very strong rip currents on west and northwest facing\nbeaches. The combination of surf and astronomical high tides\ncould produce coastal flooding this morning around high tide.\nHigh tides this morning will be around 6.5-6.9 ft. These\npredictions have been adjusted based on recent observations."
+  }
+]
