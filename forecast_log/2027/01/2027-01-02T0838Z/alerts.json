@@ -1,0 +1,42 @@
+[
+  {
+    "event": "Flood Watch",
+    "severity": "Severe",
+    "headline": "Flood Watch issued January 1 at 10:23PM PST until January 2 at 8:00AM PST by NWS San Diego CA",
+    "onset": "2027-01-01T22:23:00-08:00",
+    "ends": "2027-01-02T08:00:00-08:00",
+    "expires": "2027-01-02T08:00:00-08:00",
+    "sent": "2027-01-01T22:23:00-08:00",
+    "description": "* WHAT...Flash flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...A portion of Southwest California, including the following\nareas, Apple and Lucerne Valleys, Coachella Valley, Riverside\nCounty Mountains, San Diego County Coastal Areas, San Diego County\nDeserts, San Diego County Mountains, San Diego County Valleys and\nSan Gorgonio Pass near Banning.\n\n* WHEN...Until 8 AM PST Saturday.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nExtensive street flooding and flooding of creeks and rivers are\npossible. Area creeks and streams are running high and could flood\nwith more heavy rain.\n\n* ADDITIONAL DETAILS...\n- Widespread heavy rainfall has already occurred today with\nrainfall totals of 1 to 4 inches. Additional moderate showers\nthrough Saturday morning will continue the flooding threat.\n- https://www.weather.gov/safety/flood"
+  },
+  {
+    "event": "High Surf Advisory",
+    "severity": "Minor",
+    "headline": "High Surf Advisory issued January 1 at 2:35PM PST until January 2 at 4:00PM PST by NWS San Diego CA",
+    "onset": "2027-01-01T14:35:00-08:00",
+    "ends": "2027-01-02T16:00:00-08:00",
+    "expires": "2027-01-01T22:45:00-08:00",
+    "sent": "2027-01-01T14:35:00-08:00",
+    "description": "* WHAT...For the High Surf Advisory, large breaking waves of 5- 8\nft, with sets of 10 to 12 ft. Highest surf in Orange County today\nand San Diego County on Saturday. For the Coastal Flood\nAdvisory, minor coastal flooding expected with morning high\ntides.\n\n* WHERE...San Diego County Coastal Areas and Orange County\nCoastal Areas.\n\n* WHEN...For the Coastal Flood Advisory, until 10 AM PST\nSaturday. For the High Surf Advisory, until 4 PM PST Saturday.\n\n* IMPACTS...Flooding of lots, parks, and roads with only\nisolated road closures expected. Dangerous swimming and\nsurfing conditions and localized beach erosion.\n\n* ADDITIONAL DETAILS...Large swells of 10 to 14 feet from the\nsouthwest and northwest will arrive Friday into Saturday, with\nthe potential to produce surf 10 to 12 ft and very strong rip\ncurrents. The combination of surf and astronomical high tides\ncould produce coastal flooding this morning and Saturday\nmorning."
+  },
+  {
+    "event": "Coastal Flood Advisory",
+    "severity": "Minor",
+    "headline": "Coastal Flood Advisory issued January 1 at 2:35PM PST until January 2 at 10:00AM PST by NWS San Diego CA",
+    "onset": "2027-01-01T14:35:00-08:00",
+    "ends": "2027-01-02T10:00:00-08:00",
+    "expires": "2027-01-01T22:45:00-08:00",
+    "sent": "2027-01-01T14:35:00-08:00",
+    "description": "* WHAT...For the High Surf Advisory, large breaking waves of 5- 8\nft, with sets of 10 to 12 ft. Highest surf in Orange County today\nand San Diego County on Saturday. For the Coastal Flood\nAdvisory, minor coastal flooding expected with morning high\ntides.\n\n* WHERE...San Diego County Coastal Areas and Orange County\nCoastal Areas.\n\n* WHEN...For the Coastal Flood Advisory, until 10 AM PST\nSaturday. For the High Surf Advisory, until 4 PM PST Saturday.\n\n* IMPACTS...Flooding of lots, parks, and roads with only\nisolated road closures expected. Dangerous swimming and\nsurfing conditions and localized beach erosion.\n\n* ADDITIONAL DETAILS...Large swells of 10 to 14 feet from the\nsouthwest and northwest will arrive Friday into Saturday, with\nthe potential to produce surf 10 to 12 ft and very strong rip\ncurrents. The combination of surf and astronomical high tides\ncould produce coastal flooding this morning and Saturday\nmorning."
+  },
+  {
+    "event": "Coastal Flood Advisory",
+    "severity": "Minor",
+    "headline": "The Coastal Flood Advisory has been cancelled.",
+    "onset": "2026-12-30T22:50:00-08:00",
+    "ends": "2027-01-02T10:00:00-08:00",
+    "expires": "2026-12-30T23:06:01-08:00",
+    "sent": "2026-12-30T22:50:00-08:00",
+    "description": "The Coastal Flood Advisory has been cancelled and is no longer in effect."
+  }
+]
